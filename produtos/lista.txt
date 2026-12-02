@@ -2,32 +2,32 @@
 medicube-zero-pore-pad-2-0|https://d2c3d01lcpw2ui.cloudfront.net/gl/data/item/1718073988/MECUS08TP1785387126304557a64d54e50.webp
 celimax-retinal-shot|https://www.dodoskin.com/cdn/shop/files/84fc9f9d-c189-49eb-90eb-505f3b5c0641_size3840x3840_cropCenter.webp?v=1790927453
 lilyeve-grow-turn-exosome-brush-ampoule-100ml|https://d2c3d01lcpw2ui.cloudfront.net/gl/data/item/1765877816/LIVHS01SR179057184525351cf41127b33.png
-hada-labo-gokujyun-oil-cleansing|Hada Labo Gokujyun Cleansing Oil 200ml
-melano-cc-vitamin-c-essence|Melano CC Vitamin C Essence 20ml
-skin-aqua-super-moisture-gel|Skin Aqua Super Moisture Gel SPF50 110g
-hada-labo-gokujyun-lotion|Hada Labo Gokujyun Hyaluronic Lotion 170ml
-hada-labo-gokujyun-premium-lotion|Hada Labo Gokujyun Premium Hyaluronic Lotion 170ml
-hada-labo-gokujyun-face-wash|Hada Labo Gokujyun Face Wash foam 100g
+hada-labo-gokujyun-oil-cleansing|https://japanesetaste.com/products/rohto-hada-labo-gokujyun-oil-cleansing-200ml
+melano-cc-vitamin-c-essence|https://japanesetaste.com/products/rohto-melano-cc-intensive-anti-spot-essence-20ml
+skin-aqua-super-moisture-gel|https://japanesetaste.com/products/rohto-skin-aqua-super-moisture-gel-spf50-110g
+hada-labo-gokujyun-lotion|https://japanesetaste.com/products/rohto-hada-labo-gokujyun-super-hyaluronic-acid-lotion-170ml
+hada-labo-gokujyun-premium-lotion|https://japanesetaste.com/products/hada-labo-gokujyun-premium-hyaluronic-acid-lotion-170ml
+hada-labo-gokujyun-face-wash|https://japanesetaste.com/collections/cleansers/products/rohto-hada-labo-gokujyun-hyaluronic-foaming-wash-cleanser-tube-100g
 medicube-collagen-night-wrapping-mask|https://www.stylekorean.com/product/collagen-night-wrapping-mask-75ml/1718072002
-biore-uv-aqua-rich-watery-essence|Biore UV Aqua Rich Watery Essence SPF50 50g
-biore-uv-perfect-milk|Biore UV Perfect Milk SPF50
-dr-althea-345-relief-cream|Dr.Althea 345 Relief Cream 50ml
-skin1004-centella-ampoule-55ml|SKIN1004 Madagascar Centella Ampoule 55ml
-skin1004-centella-ampoule-100ml|SKIN1004 Madagascar Centella Ampoule 100ml
-skin1004-light-cleansing-oil|SKIN1004 Madagascar Centella Light Cleansing Oil 200ml
-skin1004-poremizing-fresh-ampoule|SKIN1004 Madagascar Centella Poremizing Fresh Ampoule 100ml
-hada-labo-shirojyun-premium-lotion|Hada Labo Shirojyun Premium Whitening Lotion 170ml
-melano-cc-lotion-moist|Melano CC Vitamin C Lotion Moist 170ml
-medicube-pdrn-pink-peptide-serum|medicube PDRN Pink Peptide Serum 30ml
-numbuzin-no9-nad-retinol|numbuzin No.9 NAD Retinol
-skin-aqua-tone-up-uv-essence|Skin Aqua Tone Up UV Essence SPF50 lavender
-anua-niacinamide-txa-serum|Anua Niacinamide 10% TXA 4% Serum 30ml
-medicube-txa-niacinamide-capsule-cream|medicube TXA Niacinamide Capsule Cream 55g
-beauty-of-joseon-revive-eye-serum|Beauty of Joseon Revive Eye Serum Ginseng Retinal 30ml
-beauty-of-joseon-relief-sun|Beauty of Joseon Relief Sun Rice Probiotics SPF50 50ml
-banila-co-clean-it-zero-original|Banila Co Clean It Zero Cleansing Balm Original 100ml
-lilyeve-grow-turn-black|lilyeve Grow Turn Exosome Brush Ampoule Black
-lilyeve-grow-turn-prime|lilyeve Grow Turn Exosome Brush Ampoule Prime 100ml
-lilyeve-grow-turn-gold-5x|lilyeve Grow Turn Exosome Brush Shot Gold Ampoule 5X
-lilyeve-grow-turn-pink-collagen|lilyeve Grow Turn Pink Collagen Capsule Ampoule 100ml
-lilyeve-grow-turn-blue-hyaluronic|lilyeve Grow Turn Blue Hyaluronic Acid Capsule Ampoule 100ml
+biore-uv-aqua-rich-watery-essence|shopify:japanesetaste.com,dodoskin.com|biore aqua rich watery essence
+biore-uv-perfect-milk|https://japanesetaste.com/products/kao-biore-uv-sarasara-perfect-milk-sunscreen-spf50-40ml
+dr-althea-345-relief-cream|shopify:dodoskin.com|althea 345 relief cream
+skin1004-centella-ampoule-55ml|shopify:dodoskin.com|skin1004 centella ampoule 55ml
+skin1004-centella-ampoule-100ml|shopify:dodoskin.com|skin1004 centella ampoule 100ml
+skin1004-light-cleansing-oil|shopify:dodoskin.com|skin1004 light cleansing oil
+skin1004-poremizing-fresh-ampoule|shopify:dodoskin.com|skin1004 poremizing fresh ampoule
+hada-labo-shirojyun-premium-lotion|https://japanesetaste.com/products/rohto-hada-labo-shirojyun-premium-moisturizing-lotion-170ml
+melano-cc-lotion-moist|https://japanesetaste.com/products/rohto-melano-cc-anti-spot-moisturizing-beauty-lotion-170ml
+medicube-pdrn-pink-peptide-serum|shopify:medicube.us,dodoskin.com|pdrn pink peptide serum
+numbuzin-no9-nad-retinol|shopify:dodoskin.com|numbuzin no.9
+skin-aqua-tone-up-uv-essence|https://japanesetaste.com/products/skin-aqua-tone-up-uv-essence-tinted-sunscreen-lavender-spf50-70g
+anua-niacinamide-txa-serum|shopify:dodoskin.com|anua niacinamide txa serum
+medicube-txa-niacinamide-capsule-cream|shopify:medicube.us,dodoskin.com|txa capsule cream
+beauty-of-joseon-revive-eye-serum|shopify:dodoskin.com|joseon revive eye serum
+beauty-of-joseon-relief-sun|shopify:dodoskin.com|joseon relief sun rice
+banila-co-clean-it-zero-original|shopify:dodoskin.com|banila clean it zero original
+lilyeve-grow-turn-black|shopify:dodoskin.com|lilyeve black
+lilyeve-grow-turn-prime|shopify:dodoskin.com|lilyeve prime
+lilyeve-grow-turn-gold-5x|https://www.stylekorean.com/shop/lilyeve-growturn-exosome-brush-shot-gold-ampoule-5x-100ml/1789020194/
+lilyeve-grow-turn-pink-collagen|https://www.stylekorean.com/product/growturn-pink-collagen-capsule-ampoule-100ml/1789020912
+lilyeve-grow-turn-blue-hyaluronic|https://www.stylekorean.com/shop/lilyeve-growturn-blue-hyaluronic-acid-capsule-ampoule-100ml/1789020585/

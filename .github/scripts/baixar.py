@@ -26,6 +26,28 @@ def ogimage(page):
             if u.startswith("//"): u = "https:" + u
             return u
     return None
+import json
+_cache = {}
+def shopify_find(domains, kws):
+    kws = [k.lower() for k in kws.split()]
+    for d in domains:
+        if d not in _cache:
+            prods = []
+            for page in range(1, 60):
+                try:
+                    j = json.loads(get(f"https://{d}/products.json?limit=250&page={page}"))
+                except Exception as e:
+                    print("shopify falhou", d, e); break
+                if not j.get("products"): break
+                prods += j["products"]
+            _cache[d] = prods
+            print(d, len(prods), "produtos")
+        cands = [p for p in _cache[d] if all(k in (p["title"]+" "+p.get("handle","")).lower() for k in kws) and p.get("images")]
+        if cands:
+            cands.sort(key=lambda p: len(p["title"]))
+            p = cands[0]
+            return f"https://{d}/products/{p['handle']}", p["images"][0]["src"]
+    return "", None
 os.makedirs("produtos/originais", exist_ok=True)
 rel_path = "produtos/relatorio.csv"
 rows = {}
@@ -38,7 +60,10 @@ for line in open("produtos/lista.txt", encoding="utf-8"):
     if any(f.startswith(nome + ".") for f in os.listdir("produtos/originais")): continue
     pagina, img, erro = "", "", ""
     try:
-        if re.search(r"\.(jpe?g|png|webp)(\?|$)", alvo, re.I):
+        if alvo.startswith("shopify:"):
+            doms, kws = alvo[8:].split("|", 1) if "|" in alvo[8:] else (alvo[8:], "")
+            pagina, img = shopify_find(doms.split(","), kws)
+        elif re.search(r"\.(jpe?g|png|webp)(\?|$)", alvo, re.I):
             img = alvo
         else:
             if alvo.startswith("http"):
