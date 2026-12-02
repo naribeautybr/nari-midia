@@ -29,7 +29,9 @@ def ogimage(page):
 import json
 _cache = {}
 def shopify_find(domains, kws):
-    kws = [k.lower() for k in kws.split()]
+    allk = [k.lower() for k in kws.split()]
+    kws = [k for k in allk if not k.startswith("-")]
+    neg = [k[1:] for k in allk if k.startswith("-")] + ["set", "bundle", "duo", "kit", "trial", "sample", "1+1"]
     for d in domains:
         if d not in _cache:
             prods = []
@@ -42,7 +44,7 @@ def shopify_find(domains, kws):
                 prods += j["products"]
             _cache[d] = prods
             print(d, len(prods), "produtos")
-        cands = [p for p in _cache[d] if all(k in (p["title"]+" "+p.get("handle","")).lower() for k in kws) and p.get("images")]
+        cands = [p for p in _cache[d] if all(k in (p["title"]+" "+p.get("handle","")).lower() for k in kws) and not any(n in p["title"].lower() for n in neg) and p.get("images")]
         if cands:
             cands.sort(key=lambda p: len(p["title"]))
             p = cands[0]
@@ -57,7 +59,7 @@ for line in open("produtos/lista.txt", encoding="utf-8"):
     line = line.strip()
     if not line or line.startswith("#"): continue
     nome, alvo = line.split("|", 1)
-    if any(f.startswith(nome + ".") for f in os.listdir("produtos/originais")): continue
+    if any(f.startswith(nome + ".") and os.path.getsize("produtos/originais/"+f) > 1000 for f in os.listdir("produtos/originais")): continue
     pagina, img, erro = "", "", ""
     try:
         if alvo.startswith("shopify:"):
