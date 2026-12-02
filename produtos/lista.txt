@@ -14,7 +14,7 @@ biore-uv-perfect-milk|https://japanesetaste.com/products/kao-biore-uv-sarasara-p
 dr-althea-345-relief-cream|shopify:dodoskin.com|althea 345 relief cream
 skin1004-centella-ampoule-55ml|shopify:dodoskin.com|centella ampoule 55ml -poremizing -probio -hyalu
 skin1004-centella-ampoule-100ml|shopify:dodoskin.com|skin1004 centella ampoule 100ml
-skin1004-light-cleansing-oil|shopify:dodoskin.com|centella light cleansing oil
+skin1004-light-cleansing-oil|PENDENTE
 skin1004-poremizing-fresh-ampoule|shopify:dodoskin.com|skin1004 poremizing fresh ampoule
 hada-labo-shirojyun-premium-lotion|https://japanesetaste.com/products/rohto-hada-labo-shirojyun-premium-moisturizing-lotion-170ml
 melano-cc-lotion-moist|https://japanesetaste.com/products/rohto-melano-cc-anti-spot-moisturizing-beauty-lotion-170ml
@@ -26,8 +26,8 @@ medicube-txa-niacinamide-capsule-cream|shopify:medicube.us,dodoskin.com|txa caps
 beauty-of-joseon-revive-eye-serum|shopify:dodoskin.com|joseon revive eye serum
 beauty-of-joseon-relief-sun|shopify:dodoskin.com|joseon relief sun rice
 banila-co-clean-it-zero-original|shopify:dodoskin.com|clean it zero original 100ml
-lilyeve-grow-turn-black|shopify:dodoskin.com|lilyeve black ampoule -shampoo
-lilyeve-grow-turn-prime|shopify:dodoskin.com|lilyeve brush ampoule prime
+lilyeve-grow-turn-black|shopify:dodoskin.com|lilyeve brush ampoule prime
+lilyeve-grow-turn-prime|PENDENTE
 lilyeve-grow-turn-gold-5x|https://www.stylekorean.com/shop/lilyeve-growturn-exosome-brush-shot-gold-ampoule-5x-100ml/1789020194/
 lilyeve-grow-turn-pink-collagen|shopify:dodoskin.com|lilyeve pink collagen
 lilyeve-grow-turn-blue-hyaluronic|https://www.stylekorean.com/shop/lilyeve-growturn-blue-hyaluronic-acid-capsule-ampoule-100ml/1789020585/

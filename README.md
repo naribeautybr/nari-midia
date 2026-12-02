@@ -19,3 +19,4 @@ Guia do time e skills do Claude para o projeto: [CLAUDE.md](CLAUDE.md).
 | `pub/stories-serie` | Stories | Série | 5 telas |
 | `pub/fichas-bolso` | Fichas | Resumo por produto | 5 fichas |
 | `pub/ref` | Referências | Logo, capa Facebook, PDRN Pink | 3 arquivos |
+| `produtos/originais` | Fotos de produtos | Fotos dos produtos da planilha comercial (fonte em `produtos/relatorio.csv`) | 26 fotos |
