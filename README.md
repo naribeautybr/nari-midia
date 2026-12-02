@@ -1,2 +1,21 @@
 # nari-midia
-Nari-midia
+
+Mídias da **Nari Beauty** (@naribeautybr): skincare coreano, decodificado.
+
+Guia do time e skills do Claude para o projeto: [CLAUDE.md](CLAUDE.md).
+
+## Inventário
+
+| Pasta | Tipo | Tema | Peças |
+|---|---|---|---|
+| `pub/d01-retinal-shot` | Carrossel | Celimax Retinal Shot | 8 slides |
+| `pub/d02-pore-dark-spot` | Carrossel | Pore Dark Spot | 8 slides |
+| `pub/d03-zero-pore-pad` | Carrossel | Zero Pore Pad | 8 slides |
+| `pub/d04-pdrn-pink` | Carrossel | Medicube PDRN Pink | 8 slides |
+| `pub/d05-centella` | Carrossel | Centella | 8 slides |
+| `pub/d06-5-coreanos` | Carrossel | 5 coreanos | 7 slides |
+| `pub/r01-retinal-retinol` | Reel | Retinal × retinol | reel + capa |
+| `pub/s01-origem` | Série | Origem | 5 slides |
+| `pub/stories-serie` | Stories | Série | 5 telas |
+| `pub/fichas-bolso` | Fichas | Resumo por produto | 5 fichas |
+| `pub/ref` | Referências | Logo, capa Facebook, PDRN Pink | 3 arquivos |
