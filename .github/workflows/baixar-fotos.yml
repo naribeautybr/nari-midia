@@ -11,20 +11,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Baixar
-        run: |
-          mkdir -p produtos/originais
-          while IFS='|' read -r nome url; do
-            [ -z "$nome" ] && continue
-            case "$nome" in \#*) continue;; esac
-            ext="${url%%\?*}"; ext="${ext##*.}"
-            out="produtos/originais/$nome.$ext"
-            [ -f "$out" ] && continue
-            curl -sSL --fail -A "Mozilla/5.0" -o "$out" "$url" || echo "FALHOU: $nome $url"
-          done < produtos/lista.txt
+        run: python3 .github/scripts/baixar.py
       - name: Salvar
         run: |
           git config user.name "nari-bot"
           git config user.email "nari-bot@users.noreply.github.com"
-          git add produtos/originais
+          git add produtos
           git diff --cached --quiet || git commit -m "Fotos de produtos baixadas"
           git push
