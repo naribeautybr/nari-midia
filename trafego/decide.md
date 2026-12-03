@@ -6,7 +6,7 @@ Todas as skills leem o perfil antes de julgar.
 
 | Campo | Padrão | Significado |
 |---|---|---|
-| `objective` | `compras` | Resultado que importa: `compras`, `leads` ou `mensagens` |
+| `objective` | `compras` | Resultado que importa: `compras`, `leads`, `mensagens` ou `cliques` (clique no link para a loja, ex.: Shopee) |
 | `cpaMax` | 40 | Teto de custo por resultado (R$) |
 | `roasMin` | 2.5 | Piso de ROAS (só para `compras`; 0 desliga) |
 | `minSpend` | 60 | Amostra mínima: gasto na janela (R$) |
@@ -29,7 +29,7 @@ senão                                                → MANTER (com o motivo)
 Métricas: CPA/CPL = gasto ÷ resultados; ROAS = receita ÷ gasto; CPM = gasto ÷ impressões × 1000;
 CTR = cliques ÷ impressões; CPC = gasto ÷ cliques; frequência = impressões ÷ alcance.
 Resultados: compras (`purchase`/`offsite_conversion.fb_pixel_purchase`), leads (`lead`, formulário
-instantâneo e pixel somados) ou conversas iniciadas (`onsite_conversion.messaging_conversation_started_7d`),
+instantâneo e pixel somados) conversas iniciadas (`onsite_conversion.messaging_conversation_started_7d`) ou cliques no link (`inline_link_clicks`),
 um tipo só por perfil, sem contar duas vezes Pixel e CAPI.
 
 Todo veredito sai com a frase do motivo, com números.

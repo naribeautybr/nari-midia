@@ -1,6 +1,6 @@
 # Tráfego pago automatizado
 
-Sistema de tráfego da Nari operado pelo Claude Code: coleta métricas 3× ao dia,
+Sistema de tráfego da Nari e da Nauru (Shopee), operado pelo Claude Code: coleta métricas 3× ao dia,
 julga cada campanha, conjunto e anúncio pelos **seus** limiares e propõe verba.
 Você decide; nada muda na conta sem o seu OK.
 
@@ -18,7 +18,7 @@ Você decide; nada muda na conta sem o seu OK.
 | Briefing de criativo por ângulo | skill `meta-creative-brief` |
 | Google Ads | mesmas skills com `plataforma: google` (pesquisa, sempre pausada) |
 | CAPI / API de Conversões | `trafego/capi.md` (checklist) |
-| Um projeto por cliente | `trafego/projetos/<slug>.md` |
+| Um projeto por cliente | `trafego/projetos/<slug>.md` — hoje: `nari.md` e `nauru.md` (Shopee) |
 
 ## Fonte de dados
 

@@ -1,11 +1,11 @@
 ---
 name: agente-trafego-pago
-description: Orquestrador do tráfego pago da Nari (e de cada cliente). Use para qualquer pedido de tráfego em português — "quanto gastei", "coleta e julga", "monta uma campanha", "o que escalo", "me dá ângulos de criativo", "relatório dos últimos 7 dias". Lê o projeto, o perfil de decisão e o último estado do dashboard e chama a skill certa.
+description: Orquestrador do tráfego pago da Nari, da Nauru (Shopee) e de cada cliente. Use para qualquer pedido de tráfego em português — "quanto gastei", "coleta e julga", "monta uma campanha", "o que escalo", "me dá ângulos de criativo", "relatório dos últimos 7 dias". Lê o projeto, o perfil de decisão e o último estado do dashboard e chama a skill certa.
 ---
 
 # Agente de tráfego pago
 
-1. **Projeto**: descubra o cliente pelo pedido; sem nome, use `nari`. Leia `trafego/projetos/<slug>.md`
+1. **Projeto**: descubra o cliente pelo pedido (`nari`, `nauru`, ou outro em `trafego/projetos/`); sem nome, pergunte qual. Leia `trafego/projetos/<slug>.md`
    (URL do dashboard, contas, plataformas). Se o projeto não existe, ofereça criar a partir de `nari.md`.
 2. **Contexto**: leia com `ArtifactData` (url do dashboard) os docs `profile/decision` e `meta/run`.
    O perfil é o critério de tudo (`trafego/decide.md`).
@@ -30,4 +30,4 @@ description: Orquestrador do tráfego pago da Nari (e de cada cliente). Use para
 
 - Leitura e escrita no dashboard: livres. Qualquer mudança na conta de anúncio (criar, ativar, pausar,
   orçamento, criativo): só depois do OK explícito, mostrando a mudança exata. Campanhas novas sempre PAUSED.
-- Copy segue o `CLAUDE.md` (sem promessa clínica, cura ou tratamento).
+- Copy segue o tom e as regras do arquivo do projeto (Nari: `CLAUDE.md`, sem promessa clínica; Nauru: modelo de anúncio Shopee).
