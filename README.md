@@ -3,6 +3,7 @@
 Mídias da **Nari Beauty** (@naribeautybr): skincare coreano, decodificado.
 
 Guia do time e skills do Claude para o projeto: [CLAUDE.md](CLAUDE.md).
+Tráfego pago automatizado: [trafego/README.md](trafego/README.md).
 
 ## Inventário
 

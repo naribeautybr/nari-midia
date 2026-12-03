@@ -24,6 +24,7 @@ Este repositório guarda as mídias publicadas e as referências de marca.
 | `pub/fichas-bolso/` | Fichas-resumo por produto |
 | `pub/ref/` | Logo, capa de Facebook e referências visuais |
 | `teste/` | Rascunhos — não publicar |
+| `trafego/` | Sistema de tráfego pago: perfil de decisão, CAPI, um arquivo por cliente/projeto |
 
 Novas peças seguem o mesmo padrão de nome (próximo número livre, slug em minúsculas com hífens).
 
@@ -43,6 +44,7 @@ Use estas skills (instaladas na conta) conforme a etapa:
 | Publicar / agendar | `windsor-ai:publish-post` |
 | SEO e visibilidade em IA | `marketing:seo-audit`, `small-business:seo-ai-visibility` |
 | E-mail / loja | `marketing:email-sequence`, conectores Klaviyo e Shopify |
+| Tráfego pago (Meta/Google Ads) | `agente-trafego-pago` (orquestra `meta-metrics-fetcher`, `meta-performance-analyzer`, `meta-budget-optimizer`, `meta-campaign-launcher`, `meta-creative-brief`) — ver `trafego/README.md` |
 
 ## Regras de trabalho
 
