@@ -21,3 +21,4 @@ Tráfego pago automatizado: [trafego/README.md](trafego/README.md).
 | `pub/fichas-bolso` | Fichas | Resumo por produto | 5 fichas |
 | `pub/ref` | Referências | Logo, capa Facebook, PDRN Pink | 3 arquivos |
 | `produtos/originais` | Fotos de produtos | Fotos dos produtos da planilha comercial (fonte em `produtos/relatorio.csv`) | 26 fotos |
+| `fichas/` | Página | Página pública das Fichas de Bolso (link da bio, via GitHub Pages) | 1 página |
