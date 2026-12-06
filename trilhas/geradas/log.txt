@@ -1,0 +1,75 @@
+nari-afrohouse-120: ERRO
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/site-packages/torchaudio/_torchcodec.py", line 246, in save_with_torchcodec
+    from torchcodec.encoders import AudioEncoder
+ModuleNotFoundError: No module named 'torchcodec'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/work/nari-midia/nari-midia/.github/scripts/gerar_trilhas.py", line 16, in <module>
+    pipe(format='wav', audio_duration=float(seg), prompt=tags, lyrics='[instrumental]', infer_step=27,
+  File "/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/site-packages/acestep/pipeline_ace_step.py", line 1677, in __call__
+    output_paths = self.latents2audio(
+  File "/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/site-packages/acestep/cpu_offload.py", line 32, in wrapper
+    return func(self, *args, **kwargs)
+  File "/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/site-packages/acestep/pipeline_ace_step.py", line 1380, in latents2audio
+    output_audio_path = self.save_wav_file(
+  File "/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/site-packages/acestep/pipeline_ace_step.py", line 1413, in save_wav_file
+    torchaudio.save(
+  File "/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/site-packages/torchaudio/__init__.py", line 178, in save
+    return save_with_torchcodec(
+  File "/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/site-packages/torchaudio/_torchcodec.py", line 248, in save_with_torchcodec
+    raise ImportError(
+ImportError: TorchCodec is required for save_with_torchcodec. Please install torchcodec to use this function.
+
+nari-poplofi-120: ERRO
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/site-packages/torchaudio/_torchcodec.py", line 246, in save_with_torchcodec
+    from torchcodec.encoders import AudioEncoder
+ModuleNotFoundError: No module named 'torchcodec'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/work/nari-midia/nari-midia/.github/scripts/gerar_trilhas.py", line 16, in <module>
+    pipe(format='wav', audio_duration=float(seg), prompt=tags, lyrics='[instrumental]', infer_step=27,
+  File "/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/site-packages/acestep/pipeline_ace_step.py", line 1677, in __call__
+    output_paths = self.latents2audio(
+  File "/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/site-packages/acestep/cpu_offload.py", line 32, in wrapper
+    return func(self, *args, **kwargs)
+  File "/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/site-packages/acestep/pipeline_ace_step.py", line 1380, in latents2audio
+    output_audio_path = self.save_wav_file(
+  File "/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/site-packages/acestep/pipeline_ace_step.py", line 1413, in save_wav_file
+    torchaudio.save(
+  File "/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/site-packages/torchaudio/__init__.py", line 178, in save
+    return save_with_torchcodec(
+  File "/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/site-packages/torchaudio/_torchcodec.py", line 248, in save_with_torchcodec
+    raise ImportError(
+ImportError: TorchCodec is required for save_with_torchcodec. Please install torchcodec to use this function.
+
+nari-bossahouse-120: ERRO
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/site-packages/torchaudio/_torchcodec.py", line 246, in save_with_torchcodec
+    from torchcodec.encoders import AudioEncoder
+ModuleNotFoundError: No module named 'torchcodec'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/work/nari-midia/nari-midia/.github/scripts/gerar_trilhas.py", line 16, in <module>
+    pipe(format='wav', audio_duration=float(seg), prompt=tags, lyrics='[instrumental]', infer_step=27,
+  File "/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/site-packages/acestep/pipeline_ace_step.py", line 1677, in __call__
+    output_paths = self.latents2audio(
+  File "/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/site-packages/acestep/cpu_offload.py", line 32, in wrapper
+    return func(self, *args, **kwargs)
+  File "/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/site-packages/acestep/pipeline_ace_step.py", line 1380, in latents2audio
+    output_audio_path = self.save_wav_file(
+  File "/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/site-packages/acestep/pipeline_ace_step.py", line 1413, in save_wav_file
+    torchaudio.save(
+  File "/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/site-packages/torchaudio/__init__.py", line 178, in save
+    return save_with_torchcodec(
+  File "/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/site-packages/torchaudio/_torchcodec.py", line 248, in save_with_torchcodec
+    raise ImportError(
+ImportError: TorchCodec is required for save_with_torchcodec. Please install torchcodec to use this function.
+
