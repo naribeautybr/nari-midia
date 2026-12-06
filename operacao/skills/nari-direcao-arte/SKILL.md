@@ -21,6 +21,21 @@ Peças que a pessoa entende em 2 segundos no celular, que parecem campanha de ma
 - **Selo "✓ PROVA DE PELE":** usar enquanto a cliente não decidir o cartão `identidade-prova-de-pele`. Se ela decidir diferente, siga a decisão.
 - **Layout:** variar de peça para peça. Espaço negativo é permitido e desejado quando dá foco; o critério é a intenção, não preencher tudo.
 
+## Tamanhos mínimos de leitura (conforto no celular)
+O post aparece com cerca de 375 px de largura no celular, um terço do tamanho original. Nenhum texto fica abaixo destes mínimos:
+
+| Elemento | Carrossel 1080×1350 | Reel e Story 1080×1920 |
+| --- | --- | --- |
+| Título ou frase principal | 96 px | 100 px |
+| Texto principal | 44 px | 56 px |
+| Texto de apoio (subtítulo, legenda de produto) | 36 px | 56 px |
+| Rótulos (marca, etiqueta, contador, selo, rodapé) | 28 px | 32 a 44 px |
+| Fonte e aviso legal | 24 px, cor #6f625c | não usar em vídeo |
+
+- Uma ideia por tela; texto de apoio em no máximo 2 linhas no Reel.
+- Texto nunca encosta em produto, foto ou rodapé: deixe pelo menos 40 px livres.
+- Os scripts aplicam o piso automaticamente (`piso()` em `reel_lib.py`) e `operacao/scripts/audit_tamanhos.py` confere: rode o script nos HTML da peça e corrija tudo o que ele listar antes da revisão.
+
 ## Entradas
 - Tarefa: roteiro de slides, gancho, objetivo, CTA e textos da `nari-copy`.
 - Pacote liberado: `produtos/originais` e `tratadas`, mais os packshots recortados (`*_soft.png`). Só arquivos com registro "completo" no manifesto.

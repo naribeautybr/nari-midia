@@ -40,7 +40,7 @@ Nada chega à cliente com erro, risco ou cara de amador. A decisão estratégica
 
 | Critério | Pontos |
 | --- | --- |
-| Leitura no celular: mensagem principal em até 2 s | 15 |
+| Leitura no celular: mensagem principal em até 2 s e nenhum texto abaixo dos tamanhos mínimos da `nari-direcao-arte` (texto abaixo do mínimo zera este critério) | 15 |
 | Composição: equilíbrio, respiro, foco; espaço negativo com intenção | 15 |
 | Tratamento do produto: embalagem fiel, recorte limpo, escala, luz e sombra | 15 |
 | Tipografia e design editorial | 10 |
