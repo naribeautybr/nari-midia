@@ -63,6 +63,7 @@ A régua é o padrão editorial de campanhas internacionais de skincare (Sulwhas
    - Suba os arquivos para o **artefato privado de origem**, slug `908b4bcf-b0a9-4df0-a131-9e7755c1dd4b`, nos caminhos `pub/<id>/...`. Use `publish_files` em modo patch e chame `list_files` antes. Esse artefato é privado: o repositório público só recebe a peça depois da aprovação, pelo Publicador.
    - Crie `approvals/<id>` com `{from: "Revisor de Qualidade", gate: "G4", order, title: "<data hora> · <formato> \"<gancho>\"", summary (o que é e por quê, mais a legenda), notaTecnica, notaVisual, publish: {type, files, caption, altText, scheduledAt}}`, sem `decision` e sem `source`. Sem `source`, o Publicador busca os arquivos no artefato privado.
    - Stories não levam `publish`: a cliente posta pelo app.
+   - **Prévia obrigatória:** acrescente o post à página de prévias do artefato privado (`index.html`, um bloco por post com `id="<id do cartão>"`, no formato do Instagram: carrossel deslizável, vídeo com capa, Story em 9:16 e a legenda) e grave no cartão `link: "https://claude.ai/artifact/JrEnRdK2j9Sxuemk87ajMt#<id>"`. É esse link que aparece como **abrir** no Escritório. Cartão sem prévia não vai para a cliente.
    - na tarefa: `cartao: "approvals/<id>"` e `etapa: "aguardando"`.
 7. **Nível 3 (estratégico):** não é pontuado aqui. Se houver uma observação estratégica, ela vai em `observacaoParaComandante`.
 8. Registre no `log`. Pode usar `marketing:brand-review` como segunda leitura do texto.
