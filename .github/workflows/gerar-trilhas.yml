@@ -1,0 +1,32 @@
+name: Gerar trilhas (ACE-Step, Apache 2.0)
+on:
+  push:
+    paths: ['trilhas/pedidos.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: trilhas
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.10'}
+      - name: Instalar
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q torch torchaudio torchvision --index-url https://download.pytorch.org/whl/cpu
+          pip install -q git+https://github.com/ace-step/ACE-Step
+      - name: Gerar
+        run: python3 .github/scripts/gerar_trilhas.py
+      - name: Salvar
+        if: always()
+        run: |
+          git config user.name "nari-bot"
+          git config user.email "nari-bot@users.noreply.github.com"
+          git pull -q --rebase || true
+          git add trilhas
+          git diff --cached --quiet || git commit -m "Trilhas geradas"
+          git push
