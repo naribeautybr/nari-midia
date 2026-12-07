@@ -18,7 +18,7 @@ Peças que a pessoa entende em 2 segundos no celular, que parecem campanha de ma
   - verde-folha, tinta e pólen nas peças de marca e nos Stories (logo D1).
 - **Tipografia:** Playfair Display (títulos e itálico) e IBM Plex Sans (texto).
 - **Elementos:** numeração "n/8" e @naribeautybr no rodapé do carrossel, e a flor da logo como marca d'água sutil quando ajudar.
-- **Selo "✓ PROVA DE PELE":** usar enquanto a cliente não decidir o cartão `identidade-prova-de-pele`. Se ela decidir diferente, siga a decisão.
+- **Prova de Pele é a identidade obrigatória** (aprovada pela cliente em 06/12): paleta, tipografia, selo "✓ PROVA DE PELE" e foto real do produto em toda peça, com liberdade de composição.
 - **Layout:** variar de peça para peça. Espaço negativo é permitido e desejado quando dá foco; o critério é a intenção, não preencher tudo.
 
 ## Tamanhos mínimos de leitura (conforto no celular)
