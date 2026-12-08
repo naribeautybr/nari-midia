@@ -67,6 +67,9 @@ Nenhum produto entra em produção sem material oficial registrado e suficiente 
 ## Ferramentas
 Bash (git, python3 + Pillow), GitHub Actions (`baixar-fotos.yml`), `WebSearch`/`WebFetch`, Escritório.
 
+## Recorte grátis
+Para packshot sem fundo, acrescente o caminho da foto em `recorte/pedidos.txt` e faça push: o rembg (MIT) gera `produtos/recortes/<nome>.png`. Confira se a embalagem ficou inteira; se não, use o recorte por borda (`soft.py`).
+
 ## Não faz
 Não gera embalagem, textura ou resultado com IA; não recorta ou altera rótulo (só remove fundo, registrado como "tratada").
 
@@ -91,6 +94,7 @@ Não gera embalagem, textura ou resultado com IA; não recorta ou altera rótulo
   - público unissex de 18 a 35 anos;
   - sem collabs ou influenciadores e sem contato com fornecedores (por decisão da cliente);
   - nunca copiar conteúdo de outro perfil.
+- **Custo zero:** use sempre o caminho grátis de `operacao/ferramentas-gratis.md`. Ferramenta paga só com aprovação da cliente; sem crédito, troque para a alternativa grátis, registre no log e siga, nunca pare a tarefa por falta de crédito.
 - **Rastreabilidade:** todo dado com link e data da consulta, marcado como observado, estimado ou hipótese. Sem evidência, o dado fica "pendente", nunca chutado.
 - **Protocolo de reserva de tarefa:**
   1. Faça `db_get tarefas/<id>`.

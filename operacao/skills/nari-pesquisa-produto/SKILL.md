@@ -88,6 +88,7 @@ Não contata marca nem fornecedor, não estima margem por conta própria (pede �
   - público unissex de 18 a 35 anos;
   - sem collabs ou influenciadores e sem contato com fornecedores (por decisão da cliente);
   - nunca copiar conteúdo de outro perfil.
+- **Custo zero:** use sempre o caminho grátis de `operacao/ferramentas-gratis.md`. Ferramenta paga só com aprovação da cliente; sem crédito, troque para a alternativa grátis, registre no log e siga, nunca pare a tarefa por falta de crédito.
 - **Rastreabilidade:** todo dado com link e data da consulta, marcado como observado, estimado ou hipótese. Sem evidência, o dado fica "pendente", nunca chutado.
 - **Protocolo de reserva de tarefa:**
   1. Faça `db_get tarefas/<id>`.

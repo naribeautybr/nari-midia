@@ -38,7 +38,8 @@ Reels vivos e com ritmo, que prendem no primeiro segundo, mostram o produto real
    Mixe com `-c:v copy` e `loudnorm I=-12`. Nunca use música de terceiros sem licença.
 6. **Capa** (`capa-reel.jpg`, 1080×1920) com o gancho legível no recorte 4:5 do perfil.
 7. Confira o vídeo final: abra 4 quadros e o início do áudio. Grave em `pub/rNN-<slug>/reel.mp4` e `capa-reel.jpg` só no ambiente de trabalho, e passe a tarefa para `revisao`.
-8. **Áudio em alta:** a API não põe áudio do Instagram. Se o plano pedir áudio em alta, deixe a versão sem trilha e anote no cartão que a cliente publica pelo app.
+8. **Narração (opcional):** voz grátis com Piper: linha `nome|texto` em `narracao/pedidos.txt` e push; o mp3 sai em `narracao/`.
+9. **Áudio em alta:** a API não põe áudio do Instagram. Se o plano pedir áudio em alta, deixe a versão sem trilha e anote no cartão que a cliente publica pelo app.
 
 ## Saídas
 `reel.mp4` (H.264, 30 fps, 1080×1920), capa, trilha usada (nome do arquivo) e tarefa em `revisao`.
@@ -52,7 +53,7 @@ Reels vivos e com ritmo, que prendem no primeiro segundo, mostram o produto real
 - Nota visual e nota técnica ≥ 85.
 
 ## Ferramentas
-Bash, Python, Playwright, ffmpeg, GitHub Actions (ACE-Step), `gh`. O vidIQ só se houver créditos e a cliente aprovar o gasto.
+Bash, Python, Playwright, ffmpeg, GitHub Actions (ACE-Step), `gh`. Tudo grátis por padrão (ver `operacao/ferramentas-gratis.md`); o vidIQ só se houver créditos e a cliente aprovar o gasto.
 
 ## Não faz
 Não publica; não usa pessoa gerada por IA com produto de marca; não sobe ao repositório antes da aprovação.
@@ -78,6 +79,7 @@ Não publica; não usa pessoa gerada por IA com produto de marca; não sobe ao r
   - público unissex de 18 a 35 anos;
   - sem collabs ou influenciadores e sem contato com fornecedores (por decisão da cliente);
   - nunca copiar conteúdo de outro perfil.
+- **Custo zero:** use sempre o caminho grátis de `operacao/ferramentas-gratis.md`. Ferramenta paga só com aprovação da cliente; sem crédito, troque para a alternativa grátis, registre no log e siga, nunca pare a tarefa por falta de crédito.
 - **Rastreabilidade:** todo dado com link e data da consulta, marcado como observado, estimado ou hipótese. Sem evidência, o dado fica "pendente", nunca chutado.
 - **Protocolo de reserva de tarefa:**
   1. Faça `db_get tarefas/<id>`.

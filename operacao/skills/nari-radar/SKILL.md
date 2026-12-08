@@ -17,23 +17,26 @@ Dizer, com exemplos verificáveis, o que está funcionando agora no nicho: temas
 
 ## Passos
 1. Leia `radar-config` e as pautas publicadas nas últimas 4 semanas (`approvals` com `publishedAt`).
-2. **Outliers dos últimos 7 dias**, no máximo 12 chamadas pagas por execução:
+2. **Base grátis primeiro:** leia `radar/tendencias-<data mais recente>.md` (Google Trends Brasil e Google News, gerado toda segunda 06h pelo GitHub Actions) e use os termos em alta como sinais. Se faltar um termo, acrescente em `radar/termos.txt` (o push dispara nova coleta).
+3. **Outliers dos últimos 7 dias**, no máximo 12 chamadas pagas por execução:
    - (a) K-beauty e J-beauty, produtos e ativos, Brasil;
    - (b) skincare masculino, Brasil;
    - (c) ganchos de skincare;
    - (d) formatos de skincare educativo;
    - (e) uma busca internacional, sem filtro de país, para tendência que ainda não chegou.
-3. Reels recentes de até 5 perfis de referência: marque os que passaram de **3x a mediana do perfil**.
-4. Uma busca de áudios em alta para beleza e skincare no Brasil.
-5. **Concorrência:** para cada concorrente lido, registre o que mudou (novo formato, produto, série, frequência), com link.
-6. **Síntese** com a regra "padrão só com 2+ exemplos". Liste:
+
+   Sem créditos no vidIQ, faça as mesmas 5 buscas na web (Instagram e TikTok públicos, rankings Olive Young e @cosme, listas de áudios em alta) e diga no resumo que foi o caminho grátis.
+4. Reels recentes de até 5 perfis de referência: marque os que passaram de **3x a mediana do perfil**.
+5. Uma busca de áudios em alta para beleza e skincare no Brasil.
+6. **Concorrência:** para cada concorrente lido, registre o que mudou (novo formato, produto, série, frequência), com link.
+7. **Síntese** com a regra "padrão só com 2+ exemplos". Liste:
    - temas e produtos em alta;
    - ganchos (texto da tela);
    - formatos e duração observada;
    - padrão de CTA;
    - datas da semana;
    - sinais de tendência para o score (dimensão "Tendência internacional"), com link e data.
-7. **5 pautas** para a NARI, pelo menos 2 boas para o público masculino ou para os dois. Cada uma traz:
+8. **5 pautas** para a NARI, pelo menos 2 boas para o público masculino ou para os dois. Cada uma traz:
    - produto ou ativo;
    - gancho;
    - formato;
@@ -42,8 +45,8 @@ Dizer, com exemplos verificáveis, o que está funcionando agora no nicho: temas
    - link do exemplo.
 
    Não repita produto publicado nas últimas 4 semanas.
-8. Grave `approvals/radar-<AAAA-MM-DD>` com `{from: "Radar de Tendências", gate: "G3", order: 59, title, summary (3 linhas), temas, ganchos, formatos, audios, concorrentes, sinaisScore, pautas, fontes}`, sem `decision`. Registre no `log`.
-9. Para cada produto novo com sinal forte (2+ exemplos), crie `tarefas/desc-<slug>` com `etapa "descoberta"` e `responsavel "Pesquisador de Produtos"`, se ainda não existir.
+9. Grave `approvals/radar-<AAAA-MM-DD>` com `{from: "Radar de Tendências", gate: "G3", order: 59, title, summary (3 linhas), temas, ganchos, formatos, audios, concorrentes, sinaisScore, pautas, fontes}`, sem `decision`. Registre no `log`.
+10. Para cada produto novo com sinal forte (2+ exemplos), crie `tarefas/desc-<slug>` com `etapa "descoberta"` e `responsavel "Pesquisador de Produtos"`, se ainda não existir.
 
 ## Saídas
 - O cartão `radar-<data>`.
@@ -83,6 +86,7 @@ Não segue, não curte, não comenta, não publica, não contata perfis.
   - público unissex de 18 a 35 anos;
   - sem collabs ou influenciadores e sem contato com fornecedores (por decisão da cliente);
   - nunca copiar conteúdo de outro perfil.
+- **Custo zero:** use sempre o caminho grátis de `operacao/ferramentas-gratis.md`. Ferramenta paga só com aprovação da cliente; sem crédito, troque para a alternativa grátis, registre no log e siga, nunca pare a tarefa por falta de crédito.
 - **Rastreabilidade:** todo dado com link e data da consulta, marcado como observado, estimado ou hipótese. Sem evidência, o dado fica "pendente", nunca chutado.
 - **Protocolo de reserva de tarefa:**
   1. Faça `db_get tarefas/<id>`.
