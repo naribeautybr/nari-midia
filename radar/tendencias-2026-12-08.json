@@ -1,0 +1,558 @@
+{
+ "data": "2026-12-08",
+ "fonte": "Google Trends (pytrends) + Google News RSS",
+ "trends": {
+  "skincare coreano": {
+   "ultimas4semanas": 25.2,
+   "anteriores4": 20.0,
+   "pico": 100
+  },
+  "protetor solar coreano": {
+   "ultimas4semanas": 17.5,
+   "anteriores4": 18.2,
+   "pico": 23
+  },
+  "sérum coreano": {
+   "ultimas4semanas": 2.5,
+   "anteriores4": 4.2,
+   "pico": 76
+  },
+  "máscara facial coreana": {
+   "ultimas4semanas": 4.8,
+   "anteriores4": 3.2,
+   "pico": 9
+  },
+  "skincare masculino": {
+   "ultimas4semanas": 6.0,
+   "anteriores4": 4.0,
+   "pico": 66
+  },
+  "PDRN": {
+   "ultimas4semanas": 28.8,
+   "anteriores4": 29.8,
+   "pico": 61
+  },
+  "niacinamida": {
+   "ultimas4semanas": 30.5,
+   "anteriores4": 36.0,
+   "pico": 55
+  },
+  "centella": {
+   "ultimas4semanas": 18.2,
+   "anteriores4": 17.5,
+   "pico": 61
+  },
+  "retinal": {
+   "ultimas4semanas": 24.5,
+   "anteriores4": 26.0,
+   "pico": 100
+  },
+  "ácido tranexâmico": {
+   "ultimas4semanas": 12.0,
+   "anteriores4": 14.5,
+   "pico": 19
+  },
+  "Anua": {
+   "ultimas4semanas": 5.5,
+   "anteriores4": 5.2,
+   "pico": 11
+  },
+  "Medicube": {
+   "ultimas4semanas": 57.8,
+   "anteriores4": 56.2,
+   "pico": 100
+  },
+  "Beauty of Joseon": {
+   "ultimas4semanas": 2.0,
+   "anteriores4": 2.0,
+   "pico": 7
+  },
+  "COSRX": {
+   "ultimas4semanas": 1.5,
+   "anteriores4": 1.0,
+   "pico": 7
+  },
+  "Skin1004": {
+   "ultimas4semanas": 3.0,
+   "anteriores4": 2.8,
+   "pico": 6
+  },
+  "Hada Labo": {
+   "ultimas4semanas": 41.2,
+   "anteriores4": 42.8,
+   "pico": 100
+  },
+  "Bioré protetor": {
+   "ultimas4semanas": 18.5,
+   "anteriores4": 18.0,
+   "pico": 54
+  },
+  "Skin Aqua": {
+   "ultimas4semanas": 21.5,
+   "anteriores4": 22.8,
+   "pico": 77
+  },
+  "Tsubaki shampoo": {
+   "ultimas4semanas": 32.2,
+   "anteriores4": 30.2,
+   "pico": 78
+  },
+  "Aestura": {
+   "ultimas4semanas": 6.0,
+   "anteriores4": 5.2,
+   "pico": 8
+  }
+ },
+ "relacionadas_em_alta": {
+  "skincare coreano": [
+   {
+    "query": "skin care coreano",
+    "value": 60
+   }
+  ],
+  "PDRN": [
+   {
+    "query": "cicatribem",
+    "value": 94000
+   },
+   {
+    "query": "pdrn cicatribem",
+    "value": 92550
+   },
+   {
+    "query": "pads de mentol com pdrn",
+    "value": 19750
+   },
+   {
+    "query": "hidrabene",
+    "value": 800
+   },
+   {
+    "query": "medicube pdrn pink collagen volume multi balm 10g",
+    "value": 200
+   },
+   {
+    "query": "ghkcu",
+    "value": 190
+   },
+   {
+    "query": "ghk-cu",
+    "value": 170
+   },
+   {
+    "query": "ghk cu",
+    "value": 140
+   }
+  ],
+  "niacinamida": [
+   {
+    "query": "cicaplast baume b5",
+    "value": 400
+   },
+   {
+    "query": "cerave, gel de limpeza facial para pele oleosa, com ácido hialurônico e niacinamida",
+    "value": 180
+   },
+   {
+    "query": "niacinamida clareia a pele",
+    "value": 80
+   },
+   {
+    "query": "niacinamida 4–5%",
+    "value": 80
+   }
+  ],
+  "centella": [
+   {
+    "query": "antiinflamatório centella",
+    "value": 650
+   },
+   {
+    "query": "antiinflamatório com centella",
+    "value": 600
+   },
+   {
+    "query": "anti inflamatório que contem centella",
+    "value": 350
+   },
+   {
+    "query": "anti inflamatório centella",
+    "value": 350
+   },
+   {
+    "query": "anti inflamatório com centella",
+    "value": 300
+   },
+   {
+    "query": "creme anti inflamatório com centella",
+    "value": 250
+   },
+   {
+    "query": "cha de centella asiatica",
+    "value": 250
+   },
+   {
+    "query": "creme anti inflamatório com centella asiatica",
+    "value": 250
+   }
+  ],
+  "retinal": [
+   {
+    "query": "medicube vita a retinal volume booster",
+    "value": 14850
+   },
+   {
+    "query": "retinal shot celimax para que serve",
+    "value": 200
+   },
+   {
+    "query": "retinal shot dual cream",
+    "value": 130
+   },
+   {
+    "query": "retinal shot tightening dual cream",
+    "value": 120
+   },
+   {
+    "query": "celimax the vita a retinal shot tightening booster 15ml",
+    "value": 100
+   },
+   {
+    "query": "celimax retinal shot tightening booster",
+    "value": 70
+   },
+   {
+    "query": "retinal shot tightening booster",
+    "value": 70
+   },
+   {
+    "query": "celimax the vita a retinal shot tightening booster",
+    "value": 60
+   }
+  ],
+  "ácido tranexâmico": [
+   {
+    "query": "ácido tranexâmico referência",
+    "value": 1950
+   },
+   {
+    "query": "para que serve ácido tranexâmico 250mg",
+    "value": 50
+   }
+  ],
+  "Anua": [
+   {
+    "query": "anua visibly firming collagen retinol",
+    "value": 62100
+   },
+   {
+    "query": "anua heartleaf pore control cleansing oil 200ml",
+    "value": 30650
+   },
+   {
+    "query": "anua azelaic acid 10%",
+    "value": 26450
+   },
+   {
+    "query": "anua collagen retinol refining gua sha cream",
+    "value": 150
+   },
+   {
+    "query": "anua peach 70 niacin serum",
+    "value": 110
+   },
+   {
+    "query": "serum anua niacinamida",
+    "value": 100
+   },
+   {
+    "query": "345 relief cream",
+    "value": 90
+   },
+   {
+    "query": "anua spray pdrn",
+    "value": 80
+   }
+  ],
+  "Medicube": [
+   {
+    "query": "desodorante medicube",
+    "value": 140
+   },
+   {
+    "query": "medicube age r booster pro x2",
+    "value": 110
+   },
+   {
+    "query": "bastao medicube",
+    "value": 100
+   },
+   {
+    "query": "medicube pdrn pink collagen volume multi balm",
+    "value": 100
+   },
+   {
+    "query": "medicube mascara facial",
+    "value": 80
+   },
+   {
+    "query": "345 relief cream",
+    "value": 70
+   },
+   {
+    "query": "mascara facial",
+    "value": 70
+   },
+   {
+    "query": "medicube gua sha",
+    "value": 60
+   }
+  ],
+  "Beauty of Joseon": [
+   {
+    "query": "beauty of joseon milk toner",
+    "value": 94500
+   },
+   {
+    "query": "beauty of joseon ground rice and honey glow mask",
+    "value": 61350
+   },
+   {
+    "query": "beauty of joseon radiance cleansing balm",
+    "value": 57250
+   },
+   {
+    "query": "345 relief cream",
+    "value": 350
+   },
+   {
+    "query": "beauty of joseon cleansing oil",
+    "value": 60
+   }
+  ],
+  "COSRX": [
+   {
+    "query": "sephora",
+    "value": 225650
+   },
+   {
+    "query": "round lab 1025 dokdo cleanser",
+    "value": 109500
+   },
+   {
+    "query": "cosrx the alpha-arbutin 2 discoloration care serum",
+    "value": 12650
+   },
+   {
+    "query": "cosrx ultra light invisible sunscreen",
+    "value": 6600
+   },
+   {
+    "query": "cosrx vitamin c 13",
+    "value": 350
+   },
+   {
+    "query": "cosrx the peptide collagen hydrogel eye patch",
+    "value": 120
+   },
+   {
+    "query": "cosrx the retinol 0.1 cream",
+    "value": 80
+   },
+   {
+    "query": "cosrx the vitamin c 23 serum",
+    "value": 70
+   }
+  ],
+  "Skin1004": [
+   {
+    "query": "aestura atobarrier 365 cream",
+    "value": 5950
+   },
+   {
+    "query": "skin1004 madagascar centella azelaic acid 10 ampoule",
+    "value": 3500
+   },
+   {
+    "query": "round lab 1025 dokdo cleanser",
+    "value": 2250
+   },
+   {
+    "query": "sephora",
+    "value": 250
+   },
+   {
+    "query": "cosrx bha blackhead power liquid",
+    "value": 250
+   },
+   {
+    "query": "dr althea 345",
+    "value": 200
+   },
+   {
+    "query": "skin1004 madagascar centella poremizing light gel cream",
+    "value": 170
+   },
+   {
+    "query": "skin 1004",
+    "value": 130
+   }
+  ],
+  "Hada Labo": [
+   {
+    "query": "protetor solar",
+    "value": 50
+   },
+   {
+    "query": "vitamina c",
+    "value": 40
+   }
+  ],
+  "Bioré protetor": [
+   {
+    "query": "protetor solar bioré pele oleosa",
+    "value": 90
+   }
+  ],
+  "Skin Aqua": [
+   {
+    "query": "skin aqua uv super moisture milk",
+    "value": 180
+   },
+   {
+    "query": "skin aqua serum",
+    "value": 50
+   },
+   {
+    "query": "skin aqua milk",
+    "value": 50
+   },
+   {
+    "query": "skin aqua super moisture milk",
+    "value": 50
+   }
+  ],
+  "Aestura": [
+   {
+    "query": "aestura moisturizer",
+    "value": 407200
+   },
+   {
+    "query": "creme aestura",
+    "value": 140
+   }
+  ]
+ },
+ "noticias": {
+  "skincare coreano": [
+   {
+    "titulo": "Celimax explica o que torna o Brasil estratégico para o skincare coreano - Globo",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcjFVMHdJOVY4bmJfRmtfRGNZMDJmZGk1bVNqZkhCdkc1WkN2Y3ZHNmFjRHYzZjhfZUhPVzV4MnI2VWJ1MzJTRHp2QWdmMkg3Q0lNNzJNcVNtajBZb1ViMFJDaFBoZFdPWFJWdWFOYVpVYzlMN1hGbHJNclZPRDdIT3R6ZWU3SkFoUXExWWF4clRwSnpJd3p3TktSbURmZ2NMc0luZGU5NW1VeDhwcHgtTzllWWZyMW1iRTlsVGhvTk1FT3Y2VG9pckhIQVpCRlB0cFRVd9IB4wFBVV95cUxNTlhWdWxpbTRnUUZ0aVV5cVM5d29JMmkyaXQwbTlBUXNleGctX2lkX2JCTGFlRkt5c2JZWXoyRGhNSXdBd25Xb3d0aDBOSDZEczk3b0xpQ1VrRHhlVThXX2pIdlNyODRhWXNJUWM3QU9TbVU0UW1fY3Z2UEl3LVM5WG96TkJwY0drV2hqc2ZfdkRYTFlTbEl6R3FpTWRLbUM4eEl0TEVVMThHbXhycGF6QlZTZWxYazg5clczbDlrOU5talVXa0lBaG9PWDV5NDk0NkMzTjhNdDFvSThBcTBXLUlKTQ?oc=5",
+    "data": "Tue, 08 Dec 2026 09:02:00 GMT"
+   },
+   {
+    "titulo": "#SempreComVocê | Conexão Coreia e Brasil: os segredos do skincare coreano! 🇰🇷 - TNH1",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObEJLZldWM2ZxaWJ2Mk5YVFQzRzV0cDgxenZDQVRuOEMyU3ZWUnltWUlCUFRLVnBtM20tbzl1U3Z1bWdud1AwVHNZQzJqTkRRUnFidXl6OEYzZVpQdmV5LWU3cnBzNXBZR1lLeG43Mkh0bGx1OGdGVWNMQ3pWcjhQTlNHWEdOOXY3ZXozYmdqTzhQWXQ5czdHSndITWRiS1NkRGhDaFNDbE4yVDRnRzdNQnlGMER4WHpfeEREalFfejJ2ZW1zbS1ldVFhRVlUUQ?oc=5",
+    "data": "Sat, 05 Dec 2026 14:30:01 GMT"
+   },
+   {
+    "titulo": "Vale a pena? Testamos o kit Payot Essencial inspirado no skincare coreano - UOL",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQ3JoRWVELVI3RE55VldFOWd0Z2RvTklpMnFMZmdERUFPOWtQcDFGQ1FPVEI4RmttSkJab29valcyVGNtakxmbF9jX0FSdXB2ZlNKeVNIcmFwN3Y3eDBDMEd6SGJBVVl6cjVJNjlFTnI1MWJwd2tyQU5VdjdoT3FHNWV0TnBIRkgyRjJ6dTdQbWFKb1hjSjR3QUhtZFhYcHNHcm9ENG80NHpueUhnSUVxZnBBZ3BndmNicTlwdm9QbDVEeml6aVd2ZUpUOXZLVUs3UlM5S085VQ?oc=5",
+    "data": "Tue, 08 Dec 2026 08:30:00 GMT"
+   },
+   {
+    "titulo": "Beleza na Web fecha exclusividade de seis meses com duas marcas de K-Beauty - E-Commerce Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPalJ4OGVvajktOGtiaS1EbkFkQW00REQyMXR1TU4yVTF4aVFBejM2Nks1M2V5N0lyUXlxSjVKY0NMeXNYT3lvOW5HdXM0RXM5dE1oZGFudF92ZkFqTXB5ZEVXZ2JBQnZvUTZ5cEllb2pYQnV2VGVtcVM0aEprMFlsT0tzTnppaUktRlB0VlNTTEZUY19WaTlqRVlTaUR3ZDdselVWMmpqcDg1a1BDSVA2OEpyUWktMVZEQ3lF?oc=5",
+    "data": "Mon, 07 Dec 2026 14:29:57 GMT"
+   },
+   {
+    "titulo": "K-beauty inspira novos cosméticos no mercado brasileiro - Correio do Povo",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdVBsdURPZ3hNcHotTHIzZnVReFJfWkdaNVdEblNMR056RWg4d1liWm9wOHNuYWlIYzdPYWUwYTFIYTlmVmtxSEhWaGNkcmZCY01GUzJEeEp2bC1XQTlLeFlLX2ktWjF2elg0a2NkU2VHTTR3empWSllkRUw5MUZ2akNPZW44WndkbWdfOURaeTVicHJOYlhaRTVHU3doRWdJTTQwY1VTUHBzTEhIVTE5bkMteDQ1cnZYZVowSQ?oc=5",
+    "data": "Thu, 03 Dec 2026 11:02:48 GMT"
+   },
+   {
+    "titulo": "[LISTA] Seis presentes de Natal para quem gosta de cultura coreana - Revista KoreaIN",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTlRsZE5hQldaYW4yNFpNTjAyZldpZXczZ3czTnBPd1NGbXN3SnY0TktxUFV2aDktclpUel9UekVRSVNCaG1XMTV0TFBlYjNMU2pZbVZvWkNVM3FiUkpfTkRka0RoZm95RnFScWczVVR2VnFOSWszUl96MmIxbVQzSlZfRnNzZzcycVNpWTRCaHNxRnFJU3psNThuUU11djRIZXVqVFJn0gGuAUFVX3lxTFBZdE1Ib0NoN2M1MzFvMl8zckotS2Z4VExqbmYtdnJ0X1kySndwNWpCTUNVZ3JYUzB1NENVVG9HUWxVYWRNXzRlbzFUMlB1dUJzcHZoUmNsV3NNNmM1YTR2VGk2YTR6YnBGbVlXZGFJLWhTdjhQNjMyV3RQQjVlMHN3SnlkS2RYRklhbzlMTnhOem5IenBEcV9VWlR4TkNuU1RpNGFGMU1scVFhdTVoUQ?oc=5",
+    "data": "Fri, 04 Dec 2026 17:26:15 GMT"
+   }
+  ],
+  "k-beauty Brasil": [
+   {
+    "titulo": "Beleza na Web fecha exclusividade de seis meses com duas marcas de K-Beauty - E-Commerce Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPalJ4OGVvajktOGtiaS1EbkFkQW00REQyMXR1TU4yVTF4aVFBejM2Nks1M2V5N0lyUXlxSjVKY0NMeXNYT3lvOW5HdXM0RXM5dE1oZGFudF92ZkFqTXB5ZEVXZ2JBQnZvUTZ5cEllb2pYQnV2VGVtcVM0aEprMFlsT0tzTnppaUktRlB0VlNTTEZUY19WaTlqRVlTaUR3ZDdselVWMmpqcDg1a1BDSVA2OEpyUWktMVZEQ3lF?oc=5",
+    "data": "Mon, 07 Dec 2026 14:29:57 GMT"
+   },
+   {
+    "titulo": "K-beauty inspira novos cosméticos no mercado brasileiro - Correio do Povo",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdVBsdURPZ3hNcHotTHIzZnVReFJfWkdaNVdEblNMR056RWg4d1liWm9wOHNuYWlIYzdPYWUwYTFIYTlmVmtxSEhWaGNkcmZCY01GUzJEeEp2bC1XQTlLeFlLX2ktWjF2elg0a2NkU2VHTTR3empWSllkRUw5MUZ2akNPZW44WndkbWdfOURaeTVicHJOYlhaRTVHU3doRWdJTTQwY1VTUHBzTEhIVTE5bkMteDQ1cnZYZVowSQ?oc=5",
+    "data": "Thu, 03 Dec 2026 11:02:48 GMT"
+   },
+   {
+    "titulo": "Celimax explica o que torna o Brasil estratégico para o skincare coreano - Globo",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcjFVMHdJOVY4bmJfRmtfRGNZMDJmZGk1bVNqZkhCdkc1WkN2Y3ZHNmFjRHYzZjhfZUhPVzV4MnI2VWJ1MzJTRHp2QWdmMkg3Q0lNNzJNcVNtajBZb1ViMFJDaFBoZFdPWFJWdWFOYVpVYzlMN1hGbHJNclZPRDdIT3R6ZWU3SkFoUXExWWF4clRwSnpJd3p3TktSbURmZ2NMc0luZGU5NW1VeDhwcHgtTzllWWZyMW1iRTlsVGhvTk1FT3Y2VG9pckhIQVpCRlB0cFRVd9IB4wFBVV95cUxNTlhWdWxpbTRnUUZ0aVV5cVM5d29JMmkyaXQwbTlBUXNleGctX2lkX2JCTGFlRkt5c2JZWXoyRGhNSXdBd25Xb3d0aDBOSDZEczk3b0xpQ1VrRHhlVThXX2pIdlNyODRhWXNJUWM3QU9TbVU0UW1fY3Z2UEl3LVM5WG96TkJwY0drV2hqc2ZfdkRYTFlTbEl6R3FpTWRLbUM4eEl0TEVVMThHbXhycGF6QlZTZWxYazg5clczbDlrOU5talVXa0lBaG9PWDV5NDk0NkMzTjhNdDFvSThBcTBXLUlKTQ?oc=5",
+    "data": "Tue, 08 Dec 2026 09:02:00 GMT"
+   },
+   {
+    "titulo": "Como a Coreia do Sul está transformando o mercado brasileiro - Terra",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNDJINzEyeVdWQVZZMFJRcmNZbkVUWFJlMF83TzUybnE2ajV3MHdwMjRMNXBlYmI0NXo4N0NQN3ljR1E3VVM5YUJYN0V0Uy1jX2RGNE5McFVIeVE2WDY2Xy1ybzFEekZrdUlwcEZmSWIyQ2FSQlhWQVFtTzRJSkJ3TjVFOXZyYnl2RE14QjlJVlNLa1hWTjdBU2NVRlE0aUE4S2xtckFWamVMLXhURGt5Z2RMUDZWRmJ1cHdxYTJpZ09UaGswU1QtX1c2Y2hMZnFVN3I5UTk3dw?oc=5",
+    "data": "Fri, 04 Dec 2026 17:36:00 GMT"
+   },
+   {
+    "titulo": "Cosméticos e cuidados pessoais ganham novo patamar no varejo farmacêutico - Brazil Beauty News",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX0R5THlpTVFTbWFabEpNcmxQUzFSRTdDejBjemFocEVBcXM5RTF2VXF1V1VOZEN4bmh3cUEtZm1OZG0zTW9wTTM4QzJ3RU5fT05FLTJneEx3QU90dk5SQ2lvbjMyTWlvZ244Mm1KWjhJc0lLRVJTSGdaY19UZE0yeHh5bnJPQ0E?oc=5",
+    "data": "Tue, 08 Dec 2026 10:45:31 GMT"
+   },
+   {
+    "titulo": "K-cultura: Escritoras que são referência na ficção científica coreana fazem debates grátis em SP - Folha de S.Paulo",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZkZFMkY4eVU2YWcwdHZMcFNZNV90RzdWZnhWbktkcXViSEdVc1lrRzRCX1FFdDM1T1NuZTlidXRHYXFzZkVqbmRiRTVodVM2UXhVZmFMQmZoYTk5TVpjc1AybjBJdWl6c21pWlpLX0gtbF9UMmxGN2h5VW1BcjRucDFyMmxUdzVNc3FIakgtUkEzLXE3aFdRYXR4WHAtdFpTeU94REpNTUE1c01NS1BsUTdtTlViLUtqdmtlVUVLTVJLTFdOeWlBRlBKd0lsSUhZdWZZd2puaDQzd3dQenc?oc=5",
+    "data": "Thu, 03 Dec 2026 20:50:00 GMT"
+   }
+  ],
+  "skincare japonês": [
+   {
+    "titulo": "CLASSYS' SHURINK HOME Expands Brand Presence as Word of Mouth Spreads on Social Media - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQTJlaGFqTk9sSkpGTXR0VE1BNGJyUlNqYnNtdUh2UEcxRHQ5Z21RbW52UUJWSHRsRFBXbENsc044TnNMQ0NtcS1TMXNVMTVReFR6d3IzY2Y1Y3lrVjVnOTRFVERzOGNUNjd6VDFzelRVY2hheVlTcTBpZWo1cU5NRXJEM2xwd29scENNQlVKc0FTZC1oOFVKbkkzUDJrSmZ4VGU4ZHBvN3VXaXhudE43NjF2REtHTld2TGZJUllqd2Mwa0JmUmlzbVl0aWVMTnZYZ19KQjVQTDIwS3Qt?oc=5",
+    "data": "Mon, 07 Dec 2026 01:00:00 GMT"
+   },
+   {
+    "titulo": "Daiso Japan chega ao RN em 2027 com primeira loja no Natal Shopping - Ponta Negra News",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM2pWVThmN3BUMUxPYXF2dy1CUGlQaHRnWUpmVndKQmpvajFzM3ZEZHl0Nm5sazQya2lyY21pZU9XVnc5V0QwaGxCX3NhNXVDYjBJTTBDN0EweV8tbXVGZENmTTZPRXEySjFjWlQzOEc1amZpZmZhaS1rZGZZUmt2WVRPMHBMczNMSm16cjI1QWRvVUHSAZMBQVVfeXFMTjNqVlU4ZjdwVDFMT2FxdnctQlBpUGh0Z1lKZlZ3SkJqb2oxczN2RGR5dDZubGs0MmtpcmNtaWVPV1Z3OVdEMGhsQl9zYTV1Q2IwSU0wQzdBMHlfLW11RmRDZk02T0VxMkoxY1pUMzhHNWpmaWZmYWkta2RmWVJrdllUTzBwTHMzTEptenIyNUFkb1VB?oc=5",
+    "data": "Fri, 04 Dec 2026 19:23:47 GMT"
+   }
+  ],
+  "cosmético coreano Anvisa": [],
+  "protetor solar coreano": [
+   {
+    "titulo": "Vale a pena? Testamos o kit Payot Essencial inspirado no skincare coreano - UOL",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQ3JoRWVELVI3RE55VldFOWd0Z2RvTklpMnFMZmdERUFPOWtQcDFGQ1FPVEI4RmttSkJab29valcyVGNtakxmbF9jX0FSdXB2ZlNKeVNIcmFwN3Y3eDBDMEd6SGJBVVl6cjVJNjlFTnI1MWJwd2tyQU5VdjdoT3FHNWV0TnBIRkgyRjJ6dTdQbWFKb1hjSjR3QUhtZFhYcHNHcm9ENG80NHpueUhnSUVxZnBBZ3BndmNicTlwdm9QbDVEeml6aVd2ZUpUOXZLVUs3UlM5S085VQ?oc=5",
+    "data": "Tue, 08 Dec 2026 08:30:00 GMT"
+   },
+   {
+    "titulo": "[LISTA] Seis presentes de Natal para quem gosta de cultura coreana - Revista KoreaIN",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTlRsZE5hQldaYW4yNFpNTjAyZldpZXczZ3czTnBPd1NGbXN3SnY0TktxUFV2aDktclpUel9UekVRSVNCaG1XMTV0TFBlYjNMU2pZbVZvWkNVM3FiUkpfTkRka0RoZm95RnFScWczVVR2VnFOSWszUl96MmIxbVQzSlZfRnNzZzcycVNpWTRCaHNxRnFJU3psNThuUU11djRIZXVqVFJn0gGuAUFVX3lxTFBZdE1Ib0NoN2M1MzFvMl8zckotS2Z4VExqbmYtdnJ0X1kySndwNWpCTUNVZ3JYUzB1NENVVG9HUWxVYWRNXzRlbzFUMlB1dUJzcHZoUmNsV3NNNmM1YTR2VGk2YTR6YnBGbVlXZGFJLWhTdjhQNjMyV3RQQjVlMHN3SnlkS2RYRklhbzlMTnhOem5IenBEcV9VWlR4TkNuU1RpNGFGMU1scVFhdTVoUQ?oc=5",
+    "data": "Fri, 04 Dec 2026 17:26:15 GMT"
+   },
+   {
+    "titulo": "Entre sol e trovoada: o tempo muda de rosto em Manaus nesta quarta - Portal do Holanda",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQlpfZGZSTEtqNnBaM19FRjd5SjJIcmlqNHc0eTJXTGFYUkNQNUN0WkxRa3lHY0U2NlE4NTRJTmY2OGVHbUtWZTcyNHVQNzduX0Q1U3N6azRZUDRwX0dERnhFR2k0QWNOdjlNT2FISWUtZDlUS3lJRlRYcGJmMDJyczl0blJUTXJfZXhvQUFJOFl4U1NRZXZYTUlwdG5mbVppRWUtVkVnRmRVYnJYbnQ1QWVMVFk?oc=5",
+    "data": "Wed, 02 Dec 2026 05:10:00 GMT"
+   },
+   {
+    "titulo": "Produto coreano para os olhos ganha destaque em dica de skincare para as mãos - Fato Paulista",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zVXBhcTBNcGNCN204UDh0NTRNM1U5cUZUQVdFYUM4bjhRYWJCZ2xmSElaXzczT21KeFFiaDRwWGVKNk9temx1dWx6ekdrVmJVT0hrQTNQaEQwQkFQODI5OFFEdUJ2dnVnelVvX1JNRWtzdw?oc=5",
+    "data": "Mon, 07 Dec 2026 19:38:51 GMT"
+   },
+   {
+    "titulo": "Clima para amanhã em Recife: sol predomina até o fim da tarde, quando chegam pancadas isoladas - Portal do Holanda",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQc29BSkZsZWNVZlRJNUZrX3ZPVDRYSlNsZFpfVTJzUE5DTEREX3ZDZkJOTUtrSkpjQUlJTnhnUXFscUVaTV9vSm5oMFY3SEpMUWI3ZHd2SmdfZVJXRndRT2luYUlJVHJDUGYyckVxT0V4WDdXamhjTHNuQ2xZdGUtZU9FUzQ4emNESDVyOUZweWpYVEZhMkprWGFaU0NBU2F0RkRzcGxoSndYYVJVWDVWeEpFdG9jZ05fZFlKSW03WWF2VEt5MGJZTkVldGZwSEEybDZVRlhn?oc=5",
+    "data": "Wed, 02 Dec 2026 18:13:00 GMT"
+   },
+   {
+    "titulo": "Clima para amanhã em Salvador: nebulosidade em alternância com sol e baixa chance de chuva - Portal do Holanda",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSzdwbzVrT1JsZDd2YXIyUFh2b1lxWFZMelRLVWtJbkFOeFBXN0t2dG51VHNiRmw3elpSZWpUSkhNN09IdEFWZmhxZ1RDUFlyRjdnVnVhTXZuSGhrTnREREhNdC1nVG1ucWZXd2paNWJEZzh6ckR1QUdSaWVyWWJ1SzZlMm53a3YyVWpZZk05U3V5VWtuVVc4WGVxOUJLNUdzRkpUOEZfMTJtUENmSmQxUGZPM05pRGVjeDRrSDFZcDFwc2J5LTd6aXdXUFlDWVRUdlZDYw?oc=5",
+    "data": "Wed, 02 Dec 2026 18:14:00 GMT"
+   }
+  ]
+ },
+ "erros": []
+}
