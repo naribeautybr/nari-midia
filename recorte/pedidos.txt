@@ -1,2 +1,8 @@
 # caminho da foto em produtos/originais (uma por linha)
 produtos/originais/beauty-of-joseon-relief-sun.jpg
+produtos/originais/medicube-collagen-night-wrapping-mask.jpg
+produtos/originais/hada-labo-gokujyun-lotion.jpg
+produtos/originais/skin1004-poremizing-fresh-ampoule.png
+produtos/originais/biore-uv-perfect-milk.jpg
+produtos/originais/biodance-bio-collagen-real-deep-mask.jpg
+produtos/originais/vt-pdrn-hydrogel-mask.jpg
