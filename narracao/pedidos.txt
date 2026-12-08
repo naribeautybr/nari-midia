@@ -1,0 +1,2 @@
+# nome|texto (uma narração por linha)
+teste-voz|Tsubaki quer dizer camélia. E não é só o nome.

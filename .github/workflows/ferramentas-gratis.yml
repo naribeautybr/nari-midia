@@ -1,0 +1,61 @@
+name: Ferramentas grátis (tendências, narração, recorte)
+on:
+  schedule:
+    - cron: '0 9 * * 1'   # segunda 06h Belém: tendências para o radar
+  push:
+    paths: ['radar/termos.txt', 'narracao/pedidos.txt', 'recorte/pedidos.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: ferramentas
+jobs:
+  rodar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - name: O que mudou
+        id: m
+        run: |
+          ch=$(git diff --name-only HEAD~1 HEAD 2>/dev/null || true)
+          ev="${{ github.event_name }}"
+          t=false; n=false; r=false
+          if [ "$ev" != "push" ]; then t=true; n=true; r=true; fi
+          echo "$ch" | grep -q '^radar/termos.txt' && t=true
+          echo "$ch" | grep -q '^narracao/pedidos.txt' && n=true
+          echo "$ch" | grep -q '^recorte/pedidos.txt' && r=true
+          echo "t=$t" >> $GITHUB_OUTPUT; echo "n=$n" >> $GITHUB_OUTPUT; echo "r=$r" >> $GITHUB_OUTPUT
+      - name: Tendências (Google Trends + Google News)
+        if: steps.m.outputs.t == 'true'
+        continue-on-error: true
+        run: |
+          pip install -q pytrends feedparser "urllib3<2"
+          python3 .github/scripts/tendencias.py
+      - name: Narração (Piper TTS, pt_BR)
+        if: steps.m.outputs.n == 'true'
+        continue-on-error: true
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q piper-tts
+          mkdir -p voz
+          curl -sL -o voz/pt_BR-faber-medium.onnx https://huggingface.co/rhasspy/piper-voices/resolve/main/pt/pt_BR/faber/medium/pt_BR-faber-medium.onnx
+          curl -sL -o voz/pt_BR-faber-medium.onnx.json https://huggingface.co/rhasspy/piper-voices/resolve/main/pt/pt_BR/faber/medium/pt_BR-faber-medium.onnx.json
+          python3 .github/scripts/narracao.py
+      - name: Recorte de fundo (rembg)
+        if: steps.m.outputs.r == 'true'
+        continue-on-error: true
+        run: |
+          pip install -q "rembg[cpu]" pillow
+          python3 .github/scripts/recorte.py
+      - name: Salvar
+        if: always()
+        run: |
+          git config user.name "nari-bot"
+          git config user.email "nari-bot@users.noreply.github.com"
+          git add radar narracao produtos/recortes 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Ferramentas grátis: resultados"
+          for i in 1 2 3; do git pull -q --rebase && git push && break; sleep 5; done

@@ -1,0 +1,2 @@
+# caminho da foto em produtos/originais (uma por linha)
+produtos/originais/beauty-of-joseon-relief-sun.jpg
