@@ -1,0 +1,481 @@
+[
+ {
+  "id": "01-celimax-retinal-shot",
+  "img": "cut/celimax-retinal-shot-dual-cream.png",
+  "marca": "Celimax",
+  "nome": "Retinal Shot Tightening Dual Cream",
+  "spec": "Creme, 50 ml",
+  "rotulo": "Retinal 0,05%, pantenol 5% e Matrixyl 3000 3%.",
+  "uso": "À noite. Comece 2 a 3 vezes por semana e use protetor solar de dia.",
+  "legenda": "*Celimax Retinal Shot Tightening Dual Cream*\nCreme, 50 ml · Coreia do Sul\n\nNo rótulo: Retinal 0,05%, pantenol 5% e Matrixyl 3000 3%.\nComo usar: À noite. Comece 2 a 3 vezes por semana e use protetor solar de dia.\n\nQuer saber se combina com a sua rotina? Responda esta mensagem.\n\nNari Beauty · skincare coreano decodificado\nInformação geral, não é prescrição.",
+  "beneficio": "Creme noturno de retinal para pele mais firme e textura mais lisa.",
+  "checks": [
+   "Retinal suave para a noite",
+   "Pele mais firme",
+   "Textura mais lisa",
+   "Pantenol para conforto"
+  ],
+  "chips": [
+   "Retinal 0,05%",
+   "Pantenol 5%",
+   "Matrixyl 3000 3%"
+  ],
+  "serve": "Creme de noite com retinal para pele sem firmeza e com textura irregular."
+ },
+ {
+  "id": "02-anua-gua-sha-cream",
+  "img": "cut/anua-collagen-retinol-gua-sha-cream.png",
+  "marca": "Anua",
+  "nome": "Collagen Retinol Gua Sha Cream",
+  "spec": "Creme com aplicador gua sha, 80 ml",
+  "rotulo": "Colágeno e retinol, com ponta de massagem gua sha.",
+  "uso": "À noite, do maxilar ao pescoço, de baixo pra cima.",
+  "legenda": "*Anua Collagen Retinol Gua Sha Cream*\nCreme com aplicador gua sha, 80 ml · Coreia do Sul\n\nNo rótulo: Colágeno e retinol, com ponta de massagem gua sha.\nComo usar: À noite, do maxilar ao pescoço, de baixo pra cima.\n\nQuer saber se combina com a sua rotina? Responda esta mensagem.\n\nNari Beauty · skincare coreano decodificado\nInformação geral, não é prescrição.",
+  "beneficio": "Firmeza no contorno do rosto e do pescoço, com massageador gua sha na ponta.",
+  "checks": [
+   "Firmeza no contorno do rosto",
+   "Massageador gua sha na ponta",
+   "Uso noturno"
+  ],
+  "chips": [
+   "Colágeno",
+   "Retinol"
+  ],
+  "serve": "Creme firmador para rosto e pescoço, aplicado com massagem gua sha."
+ },
+ {
+  "id": "03-lilyeve-brush-ampoule",
+  "img": "cut/lilyeve-grow-turn-exosome-brush-ampoule-100ml.png",
+  "marca": "Lilyeve Grow:Turn",
+  "nome": "Exosome Brush Ampoule",
+  "spec": "Couro cabeludo, 100 ml",
+  "rotulo": "3 exossomos vegetais e aplicador em pincel.",
+  "uso": "Agite, aplique no couro cabeludo e massageie.",
+  "legenda": "*Lilyeve Grow:Turn Exosome Brush Ampoule*\nCouro cabeludo, 100 ml · Coreia do Sul\n\nNo rótulo: 3 exossomos vegetais e aplicador em pincel.\nComo usar: Agite, aplique no couro cabeludo e massageie.\n\nQuer saber se combina com a sua rotina? Responda esta mensagem.\n\nNari Beauty · skincare coreano decodificado\nInformação geral, não é prescrição.",
+  "beneficio": "Queda e fios ralos? Cuidado diário que ajuda a reduzir a queda e revitaliza o couro cabeludo.",
+  "checks": [
+   "Ajuda a reduzir a queda",
+   "Revitaliza o couro cabeludo",
+   "Aplicador em pincel",
+   "Manhã e noite"
+  ],
+  "chips": [
+   "3 exossomos vegetais"
+  ],
+  "serve": "Ampola para o couro cabeludo de quem tem queda e fios ralos."
+ },
+ {
+  "id": "04-lilyeve-spicule-3000",
+  "img": "cut/lilyeve-grow-turn-spicule-3000.png",
+  "marca": "Lilyeve Grow:Turn",
+  "nome": "Exosome Spicule Ampoule 3000",
+  "spec": "Couro cabeludo, 10 ml",
+  "rotulo": "Exossomos e espículas, com ponta de silicone.",
+  "uso": "1 a 2 pumps na raiz. Comece 1 vez por semana.",
+  "h": 440,
+  "wmax": 520,
+  "legenda": "*Lilyeve Grow:Turn Exosome Spicule Ampoule 3000*\nCouro cabeludo, 10 ml · Coreia do Sul\n\nNo rótulo: Exossomos e espículas, com ponta de silicone.\nComo usar: 1 a 2 pumps na raiz. Comece 1 vez por semana.\n\nQuer saber se combina com a sua rotina? Responda esta mensagem.\n\nNari Beauty · skincare coreano decodificado\nInformação geral, não é prescrição.",
+  "beneficio": "Entradas e topo da cabeça ralos? Cuidado intensivo que ajuda a reduzir a queda nessas áreas.",
+  "checks": [
+   "Foco nas entradas e no topo",
+   "Ajuda a reduzir a queda",
+   "Ponta de silicone",
+   "Comece 1 vez por semana"
+  ],
+  "chips": [
+   "Exossomos",
+   "Espículas"
+  ],
+  "serve": "Ampola intensiva para entradas e topo da cabeça com fios ralos."
+ },
+ {
+  "id": "05-lilyeve-lash-serum",
+  "img": "cut/lilyeve-grow-turn-lash-serum.png",
+  "marca": "Lilyeve Grow:Turn",
+  "nome": "Exosome Dual Lash Serum",
+  "spec": "Cílios, 8 ml",
+  "rotulo": "Sérum com exossomos, feito para cílios finos.",
+  "uso": "À noite, rente à raiz dos cílios, com o rosto limpo. Evite os olhos.",
+  "h": 460,
+  "legenda": "*Lilyeve Grow:Turn Exosome Dual Lash Serum*\nCílios, 8 ml · Coreia do Sul\n\nNo rótulo: Sérum com exossomos, feito para cílios finos.\nComo usar: À noite, rente à raiz dos cílios, com o rosto limpo. Evite os olhos.\n\nQuer saber se combina com a sua rotina? Responda esta mensagem.\n\nNari Beauty · skincare coreano decodificado\nInformação geral, não é prescrição.",
+  "beneficio": "Cílios finos e ralos? Sérum noturno que cuida da raiz e deixa os fios mais fortes.",
+  "checks": [
+   "Para cílios finos e ralos",
+   "Cuida da raiz dos fios",
+   "Uso noturno",
+   "Tamanho de bolso"
+  ],
+  "chips": [
+   "Exossomos"
+  ],
+  "serve": "Sérum para cílios finos, ralos e frágeis."
+ },
+ {
+  "id": "06-dr-althea-345",
+  "img": "cut/dr-althea-345-relief-cream.png",
+  "marca": "Dr.Althea",
+  "nome": "345 Relief Cream",
+  "spec": "Creme, 50 ml",
+  "rotulo": "Ceramida NP, pantenol, niacinamida, centella e PDRN de arroz.",
+  "uso": "Último passo da rotina, de manhã e à noite.",
+  "h": 480,
+  "wmax": 420,
+  "legenda": "*Dr.Althea 345 Relief Cream*\nCreme, 50 ml · Coreia do Sul\n\nNo rótulo: Ceramida NP, pantenol, niacinamida, centella e PDRN de arroz.\nComo usar: Último passo da rotina, de manhã e à noite.\n\nQuer saber se combina com a sua rotina? Responda esta mensagem.\n\nNari Beauty · skincare coreano decodificado\nInformação geral, não é prescrição.",
+  "beneficio": "Hidrata e acalma a pele sensível ou com tendência a espinhas.",
+  "checks": [
+   "Hidrata e acalma",
+   "Cuida da pele com espinhas",
+   "Para todos os tipos de pele",
+   "Último passo, manhã e noite"
+  ],
+  "chips": [
+   "Ceramida NP",
+   "Pantenol",
+   "Niacinamida",
+   "Centella",
+   "PDRN de arroz"
+  ],
+  "serve": "Creme hidratante e calmante para pele sensível ou com espinhas."
+ },
+ {
+  "id": "07-axis-y-glow-serum",
+  "img": "cut/axis-y-dark-spot-glow-serum.png",
+  "marca": "Axis-Y",
+  "nome": "Dark Spot Correcting Glow Serum",
+  "spec": "Sérum, 50 ml, vegano",
+  "rotulo": "Niacinamida 5%, esqualano vegetal e espinheiro-marítimo.",
+  "uso": "Depois do tônico, de manhã ou à noite. De dia, protetor solar.",
+  "legenda": "*Axis-Y Dark Spot Correcting Glow Serum*\nSérum, 50 ml, vegano · Coreia do Sul\n\nNo rótulo: Niacinamida 5%, esqualano vegetal e espinheiro-marítimo.\nComo usar: Depois do tônico, de manhã ou à noite. De dia, protetor solar.\n\nQuer saber se combina com a sua rotina? Responda esta mensagem.\n\nNari Beauty · skincare coreano decodificado\nInformação geral, não é prescrição.",
+  "beneficio": "Para manchinhas e pele opaca: uniformiza o tom e devolve o viço.",
+  "checks": [
+   "Uniformiza o tom",
+   "Devolve o viço",
+   "Hidrata com esqualano",
+   "Fórmula vegana"
+  ],
+  "chips": [
+   "Niacinamida 5%",
+   "Esqualano",
+   "Espinheiro-marítimo"
+  ],
+  "serve": "Sérum para manchinhas, tom desigual e pele sem viço."
+ },
+ {
+  "id": "08-medicube-vita-c-pad",
+  "img": "cut/medicube-deep-vita-c-pad.png",
+  "marca": "Medicube",
+  "nome": "Deep Vita C Pad",
+  "spec": "70 discos, 150 g",
+  "rotulo": "Água vitaminada, derivado de vitamina C e niacinamida 2%.",
+  "uso": "No rosto limpo, no lugar do tônico. De dia, protetor solar.",
+  "h": 400,
+  "wmax": 440,
+  "legenda": "*Medicube Deep Vita C Pad*\n70 discos, 150 g · Coreia do Sul\n\nNo rótulo: Água vitaminada, derivado de vitamina C e niacinamida 2%.\nComo usar: No rosto limpo, no lugar do tônico. De dia, protetor solar.\n\nQuer saber se combina com a sua rotina? Responda esta mensagem.\n\nNari Beauty · skincare coreano decodificado\nInformação geral, não é prescrição.",
+  "beneficio": "Vitamina C em disco: pele mais luminosa em um passo só.",
+  "checks": [
+   "Pele mais luminosa",
+   "Vitamina C prática",
+   "Substitui o tônico",
+   "De dia, use protetor"
+  ],
+  "chips": [
+   "Água vitaminada",
+   "Derivado de vitamina C",
+   "Niacinamida 2%"
+  ],
+  "serve": "Disco com vitamina C para pele opaca e sem brilho."
+ },
+ {
+  "id": "09-medicube-vita-c-cream",
+  "img": "cut/medicube-deep-vita-c-capsule-cream.png",
+  "marca": "Medicube",
+  "nome": "Deep Vita C Capsule Cream",
+  "spec": "Creme com cápsulas, 55 g",
+  "rotulo": "Água vitaminada 50%, derivados de vitamina C e niacinamida 5%.",
+  "uso": "Último passo da rotina. De dia, protetor solar por cima.",
+  "h": 400,
+  "wmax": 470,
+  "legenda": "*Medicube Deep Vita C Capsule Cream*\nCreme com cápsulas, 55 g · Coreia do Sul\n\nNo rótulo: Água vitaminada 50%, derivados de vitamina C e niacinamida 5%.\nComo usar: Último passo da rotina. De dia, protetor solar por cima.\n\nQuer saber se combina com a sua rotina? Responda esta mensagem.\n\nNari Beauty · skincare coreano decodificado\nInformação geral, não é prescrição.",
+  "beneficio": "Creme de vitamina C para iluminar e uniformizar o tom da pele.",
+  "checks": [
+   "Ilumina a pele",
+   "Uniformiza o tom",
+   "Cápsulas de vitamina C",
+   "De dia, use protetor"
+  ],
+  "chips": [
+   "Água vitaminada 50%",
+   "Derivados de vitamina C",
+   "Niacinamida 5%"
+  ],
+  "serve": "Creme de vitamina C para pele opaca e tom desigual."
+ },
+ {
+  "id": "10-medicube-zero-pore-mild",
+  "img": "cut/medicube-zero-pore-pad-mild.png",
+  "marca": "Medicube",
+  "nome": "Zero Pore Pad Mild",
+  "spec": "70 discos, 155 g",
+  "rotulo": "PHA, ácido hialurônico, pantenol e madecassosídeo.",
+  "uso": "No rosto limpo, nas áreas de poros. Comece em dias alternados.",
+  "h": 400,
+  "wmax": 440,
+  "legenda": "*Medicube Zero Pore Pad Mild*\n70 discos, 155 g · Coreia do Sul\n\nNo rótulo: PHA, ácido hialurônico, pantenol e madecassosídeo.\nComo usar: No rosto limpo, nas áreas de poros. Comece em dias alternados.\n\nQuer saber se combina com a sua rotina? Responda esta mensagem.\n\nNari Beauty · skincare coreano decodificado\nInformação geral, não é prescrição.",
+  "beneficio": "Esfoliação suave para poros e textura, sem agredir a pele.",
+  "checks": [
+   "Esfoliação suave",
+   "Cuida de poros e textura",
+   "Hidrata enquanto esfolia",
+   "Use em dias alternados"
+  ],
+  "chips": [
+   "PHA",
+   "Ácido hialurônico",
+   "Pantenol",
+   "Madecassosídeo"
+  ],
+  "serve": "Disco esfoliante suave para poros dilatados e textura irregular."
+ },
+ {
+  "id": "11-medicube-pdrn-gel-mask",
+  "img": "cut/medicube-pdrn-pink-collagen-gel-mask.png",
+  "marca": "Medicube",
+  "nome": "PDRN Pink Collagen Gel Mask",
+  "spec": "Máscara de gel, 28 g",
+  "rotulo": "Sodium DNA (PDRN), niacinamida e colágeno hidrolisado.",
+  "uso": "No rosto limpo, pelo tempo da embalagem. Espalhe o que sobrar.",
+  "h": 440,
+  "wmax": 400,
+  "legenda": "*Medicube PDRN Pink Collagen Gel Mask*\nMáscara de gel, 28 g · Coreia do Sul\n\nNo rótulo: Sodium DNA (PDRN), niacinamida e colágeno hidrolisado.\nComo usar: No rosto limpo, pelo tempo da embalagem. Espalhe o que sobrar.\n\nQuer saber se combina com a sua rotina? Responda esta mensagem.\n\nNari Beauty · skincare coreano decodificado\nInformação geral, não é prescrição.",
+  "beneficio": "Hidratação intensa e pele com mais elasticidade em uma aplicação.",
+  "checks": [
+   "Hidratação intensa",
+   "Mais elasticidade",
+   "Gel que adere ao rosto",
+   "Espalhe o que sobrar"
+  ],
+  "chips": [
+   "PDRN",
+   "Niacinamida",
+   "Colágeno hidrolisado"
+  ],
+  "serve": "Máscara de gel para pele desidratada e sem elasticidade."
+ },
+ {
+  "id": "12-medicube-vita-coating-mask",
+  "img": "cut/medicube-pdrn-pink-vita-coating-mask.png",
+  "marca": "Medicube",
+  "nome": "PDRN Pink Vita Coating Mask",
+  "spec": "Máscara, 22 g",
+  "rotulo": "PDRN (sodium DNA), vitamina B12 e colágeno.",
+  "uso": "No rosto limpo, pelo tempo da embalagem. Espalhe o que sobrar.",
+  "h": 480,
+  "wmax": 420,
+  "legenda": "*Medicube PDRN Pink Vita Coating Mask*\nMáscara, 22 g · Coreia do Sul\n\nNo rótulo: PDRN (sodium DNA), vitamina B12 e colágeno.\nComo usar: No rosto limpo, pelo tempo da embalagem. Espalhe o que sobrar.\n\nQuer saber se combina com a sua rotina? Responda esta mensagem.\n\nNari Beauty · skincare coreano decodificado\nInformação geral, não é prescrição.",
+  "beneficio": "Pele hidratada, com brilho e elasticidade em uma aplicação.",
+  "checks": [
+   "Hidratação em um uso",
+   "Pele com brilho saudável",
+   "Mais elasticidade",
+   "Espalhe o que sobrar"
+  ],
+  "chips": [
+   "PDRN",
+   "Vitamina B12",
+   "Colágeno"
+  ],
+  "serve": "Máscara de uso único para pele ressecada e sem brilho."
+ },
+ {
+  "id": "13-medicube-kojic-mist",
+  "img": "cut/medicube-kojic-turmeric-jelly-mist.png",
+  "marca": "Medicube",
+  "nome": "Kojic Acid Turmeric Vita Jelly Mist Serum",
+  "spec": "Bruma-sérum, 100 ml",
+  "rotulo": "Água vitaminada 74,5%, ácido kójico e cúrcuma.",
+  "uso": "Agite. De perto, vira sérum; de longe, bruma.",
+  "h": 470,
+  "wmax": 560,
+  "legenda": "*Medicube Kojic Acid Turmeric Vita Jelly Mist Serum*\nBruma-sérum, 100 ml · Coreia do Sul\n\nNo rótulo: Água vitaminada 74,5%, ácido kójico e cúrcuma.\nComo usar: Agite. De perto, vira sérum; de longe, bruma.\n\nQuer saber se combina com a sua rotina? Responda esta mensagem.\n\nNari Beauty · skincare coreano decodificado\nInformação geral, não é prescrição.",
+  "beneficio": "Ilumina a pele opaca e hidrata a qualquer hora do dia.",
+  "checks": [
+   "Ilumina a pele opaca",
+   "Hidrata a qualquer hora",
+   "De perto, sérum; de longe, bruma"
+  ],
+  "chips": [
+   "Água vitaminada 74,5%",
+   "Ácido kójico",
+   "Cúrcuma",
+   "Vitamina C"
+  ],
+  "serve": "Bruma-sérum para pele opaca e desidratada, a qualquer hora."
+ },
+ {
+  "id": "14-medicube-multi-balm",
+  "img": "cut/medicube-pdrn-volume-multi-balm.png",
+  "marca": "Medicube",
+  "nome": "PDRN Pink Collagen Volume Multi Balm",
+  "spec": "Bastão, 10 g",
+  "rotulo": "Volufiline 5%, PDRN e colágeno.",
+  "uso": "Em olheiras, lábios e pescoço, quando quiser.",
+  "h": 470,
+  "legenda": "*Medicube PDRN Pink Collagen Volume Multi Balm*\nBastão, 10 g · Coreia do Sul\n\nNo rótulo: Volufiline 5%, PDRN e colágeno.\nComo usar: Em olheiras, lábios e pescoço, quando quiser.\n\nQuer saber se combina com a sua rotina? Responda esta mensagem.\n\nNari Beauty · skincare coreano decodificado\nInformação geral, não é prescrição.",
+  "beneficio": "Hidrata e preenche o aspecto de olheiras, lábios e linhas finas.",
+  "checks": [
+   "Aspecto mais preenchido",
+   "Olheiras, lábios e linhas finas",
+   "Hidratação de bolso",
+   "Use ao longo do dia"
+  ],
+  "chips": [
+   "Volufiline 5%",
+   "PDRN",
+   "Colágeno"
+  ],
+  "serve": "Bastão hidratante para olheiras, lábios ressecados e linhas finas."
+ },
+ {
+  "id": "15-medicube-peptide-serum",
+  "img": "cut/medicube-pdrn-pink-peptide-serum.png",
+  "marca": "Medicube",
+  "nome": "PDRN Pink Peptide Serum",
+  "spec": "Sérum, 30 ml",
+  "rotulo": "PDRN (sodium DNA) 1% e 5 tipos de peptídeos.",
+  "uso": "Depois do tônico, de manhã e à noite. Batidinhas até absorver.",
+  "h": 470,
+  "legenda": "*Medicube PDRN Pink Peptide Serum*\nSérum, 30 ml · Coreia do Sul\n\nNo rótulo: PDRN (sodium DNA) 1% e 5 tipos de peptídeos.\nComo usar: Depois do tônico, de manhã e à noite. Batidinhas até absorver.\n\nQuer saber se combina com a sua rotina? Responda esta mensagem.\n\nNari Beauty · skincare coreano decodificado\nInformação geral, não é prescrição.",
+  "beneficio": "Sérum para pele com mais elasticidade e viço, manhã e noite.",
+  "checks": [
+   "Mais elasticidade",
+   "Mais viço",
+   "Manhã e noite",
+   "Batidinhas até absorver"
+  ],
+  "chips": [
+   "PDRN 1%",
+   "5 peptídeos"
+  ],
+  "serve": "Sérum para pele sem elasticidade e sem viço."
+ },
+ {
+  "id": "16-medicube-exosome-shot",
+  "img": "cut/medicube-pdrn-exosome-shot-7500.png",
+  "marca": "Medicube",
+  "nome": "PDRN Pink Collagen Exosome Shot 7500",
+  "spec": "Sérum com espículas, 30 ml",
+  "rotulo": "PDRN de salmão, exossomos e colágeno.",
+  "uso": "Primeiro passo, no rosto limpo. Evite olhos e lábios.",
+  "legenda": "*Medicube PDRN Pink Collagen Exosome Shot 7500*\nSérum com espículas, 30 ml · Coreia do Sul\n\nNo rótulo: PDRN de salmão, exossomos e colágeno.\nComo usar: Primeiro passo, no rosto limpo. Evite olhos e lábios.\n\nQuer saber se combina com a sua rotina? Responda esta mensagem.\n\nNari Beauty · skincare coreano decodificado\nInformação geral, não é prescrição.",
+  "beneficio": "Melhora textura, poros e viço com espículas que ajudam a absorção.",
+  "checks": [
+   "Melhora a textura",
+   "Poros e viço",
+   "Espículas ajudam a absorção",
+   "Evite olhos e lábios"
+  ],
+  "chips": [
+   "PDRN de salmão",
+   "Exossomos",
+   "Colágeno"
+  ],
+  "serve": "Sérum com espículas para poros, textura irregular e pele sem viço."
+ },
+ {
+  "id": "17-medicube-jelly-cream",
+  "img": "cut/medicube-collagen-jelly-cream.png",
+  "marca": "Medicube",
+  "nome": "Collagen Jelly Cream",
+  "spec": "Gel-creme, 110 ml",
+  "rotulo": "Colágeno, colágeno solúvel e colágeno hidrolisado.",
+  "uso": "Último passo da rotina, de manhã e à noite.",
+  "h": 420,
+  "wmax": 440,
+  "legenda": "*Medicube Collagen Jelly Cream*\nGel-creme, 110 ml · Coreia do Sul\n\nNo rótulo: Colágeno, colágeno solúvel e colágeno hidrolisado.\nComo usar: Último passo da rotina, de manhã e à noite.\n\nQuer saber se combina com a sua rotina? Responda esta mensagem.\n\nNari Beauty · skincare coreano decodificado\nInformação geral, não é prescrição.",
+  "beneficio": "Gel-creme leve de colágeno: hidratação com efeito glow.",
+  "checks": [
+   "Hidratação leve",
+   "Efeito glow",
+   "Textura gel-creme",
+   "Manhã e noite"
+  ],
+  "chips": [
+   "Colágeno",
+   "Colágeno solúvel",
+   "Colágeno hidrolisado"
+  ],
+  "serve": "Gel-creme hidratante para pele desidratada que pede efeito glow."
+ },
+ {
+  "id": "18-dr-althea-cleansing-balm",
+  "img": "cut/dr-althea-pure-grinding-cleansing-balm.png",
+  "marca": "Dr.Althea",
+  "nome": "Pure Grinding Cleansing Balm",
+  "spec": "Bálsamo de limpeza, 50 ml",
+  "rotulo": "Óleos de chá-verde e de uva, com centella.",
+  "uso": "No rosto seco: massageie, emulsione e enxágue.",
+  "h": 380,
+  "wmax": 360,
+  "legenda": "*Dr.Althea Pure Grinding Cleansing Balm*\nBálsamo de limpeza, 50 ml · Coreia do Sul\n\nNo rótulo: Óleos de chá-verde e de uva, com centella.\nComo usar: No rosto seco: massageie, emulsione e enxágue.\n\nQuer saber se combina com a sua rotina? Responda esta mensagem.\n\nNari Beauty · skincare coreano decodificado\nInformação geral, não é prescrição.",
+  "beneficio": "Tira maquiagem e protetor solar sem ressecar a pele.",
+  "checks": [
+   "Tira maquiagem e protetor",
+   "Não resseca a pele",
+   "Primeiro passo da dupla limpeza"
+  ],
+  "chips": [
+   "Óleo de chá-verde",
+   "Óleo de uva",
+   "Centella",
+   "Madecassosídeo"
+  ],
+  "serve": "Bálsamo de limpeza que remove maquiagem e protetor solar."
+ },
+ {
+  "id": "19-numbuzin-eye-cream",
+  "img": "cut/numbuzin-no9-eye-cream.png",
+  "marca": "Numbuzin",
+  "nome": "No.9 NAD+ Retinol Volumetox Eye Cream",
+  "spec": "Olhos, 10 ml",
+  "rotulo": "NAD+, retinol e 50 peptídeos.",
+  "uso": "À noite, ao redor dos olhos, com batidinhas.",
+  "legenda": "*Numbuzin No.9 NAD+ Retinol Volumetox Eye Cream*\nOlhos, 10 ml · Coreia do Sul\n\nNo rótulo: NAD+, retinol e 50 peptídeos.\nComo usar: À noite, ao redor dos olhos, com batidinhas.\n\nQuer saber se combina com a sua rotina? Responda esta mensagem.\n\nNari Beauty · skincare coreano decodificado\nInformação geral, não é prescrição.",
+  "h": 480,
+  "wmax": 520,
+  "beneficio": "Cuidado da área dos olhos para linhas finas, olheiras e firmeza.",
+  "checks": [
+   "Linhas finas e olheiras",
+   "Firmeza ao redor dos olhos",
+   "Uso noturno",
+   "Pouca quantidade basta"
+  ],
+  "chips": [
+   "NAD+",
+   "Retinol",
+   "50 peptídeos"
+  ],
+  "serve": "Creme para a área dos olhos com linhas finas, olheiras e flacidez."
+ },
+ {
+  "id": "20-numbuzin-lifting-essence",
+  "img": "cut/numbuzin-no9-lifting-essence.png",
+  "marca": "Numbuzin",
+  "nome": "No.9 NAD+ Bio Lifting-sil Essence",
+  "spec": "Essência, 50 ml",
+  "rotulo": "NAD+ e 50 peptídeos, em textura elástica que forma fios.",
+  "uso": "Depois do tônico, manhã e noite, com batidinhas.",
+  "legenda": "*Numbuzin No.9 NAD+ Bio Lifting-sil Essence*\nEssência, 50 ml · Coreia do Sul\n\nNo rótulo: NAD+ e 50 peptídeos, em textura elástica que forma fios.\nComo usar: Depois do tônico, manhã e noite, com batidinhas.\n\nQuer saber se combina com a sua rotina? Responda esta mensagem.\n\nNari Beauty · skincare coreano decodificado\nInformação geral, não é prescrição.",
+  "beneficio": "Firmeza e elasticidade para a pele que perdeu o viço.",
+  "checks": [
+   "Firmeza e elasticidade",
+   "Devolve o viço",
+   "Textura que forma fios",
+   "Manhã e noite"
+  ],
+  "chips": [
+   "NAD+",
+   "50 peptídeos"
+  ],
+  "serve": "Essência para pele com perda de firmeza e de viço."
+ }
+]

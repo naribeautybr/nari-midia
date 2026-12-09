@@ -5,10 +5,13 @@ Mídias da **Nari Beauty** (@naribeautybr): skincare coreano, decodificado.
 Guia do time e skills do Claude para o projeto: [CLAUDE.md](CLAUDE.md).
 Tráfego pago automatizado: [trafego/README.md](trafego/README.md).
 
+Modelo de status do WhatsApp para venda: [operacao/status-whatsapp/LEIAME.md](operacao/status-whatsapp/LEIAME.md).
+
 ## Inventário
 
 | Pasta | Tipo | Tema | Peças |
 |---|---|---|---|
+| `operacao/status-whatsapp/saida` | Status WhatsApp (venda) | 20 produtos com entrega imediata + capa e abertura | 23 imagens 1080×1920 |
 | `pub/d01-retinal-shot` | Carrossel | Celimax Retinal Shot | 8 slides |
 | `pub/d02-pore-dark-spot` | Carrossel | Pore Dark Spot | 8 slides |
 | `pub/d03-zero-pore-pad` | Carrossel | Zero Pore Pad | 8 slides |

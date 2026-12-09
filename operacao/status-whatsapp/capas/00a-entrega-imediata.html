@@ -1,0 +1,40 @@
+<html><head><meta charset='utf-8'><style>@font-face{font-family:J;src:url(../fontes/jost-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:J;src:url(../fontes/jost-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:J;src:url(../fontes/jost-latin-600-normal.woff2);font-weight:600}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;font-family:J;color:#F5F4EF;background:#306B57;position:relative;overflow:hidden}
+.cena{position:absolute;left:0;top:0;width:1080px;height:770px;overflow:hidden;
+ background:radial-gradient(760px 520px at 60% 32%,#3D7C66 0%,#306B57 60%,#285E4B 100%)}
+.luz{position:absolute;inset:-200px;background:repeating-linear-gradient(115deg,rgba(255,252,246,.0) 0 70px,rgba(255,250,235,.22) 70px 150px,rgba(255,252,246,0) 150px 230px);filter:blur(16px);opacity:.75;mix-blend-mode:soft-light}
+.sombra-faixas{position:absolute;inset:-200px;background:repeating-linear-gradient(115deg,rgba(120,100,80,0) 0 120px,rgba(10,40,28,.16) 120px 165px);filter:blur(10px)}
+.prateleira{position:absolute;left:0;right:0;bottom:0;height:140px;background:linear-gradient(180deg,#2B6150 0,#234F40 100%);box-shadow:0 -1px 0 rgba(255,255,255,.15) inset}
+.prateleira::before{content:'';position:absolute;left:0;right:0;top:0;height:2px;background:rgba(245,244,239,.28)}
+.prod{position:absolute;bottom:80px;left:50%;transform:translateX(-50%);filter:drop-shadow(18px 22px 18px rgba(8,30,22,.45)) drop-shadow(0 4px 4px rgba(8,30,22,.4))}
+.contato{position:absolute;bottom:64px;left:50%;transform:translateX(-50%);height:36px;border-radius:50%;background:radial-gradient(closest-side,rgba(60,44,30,.38),rgba(60,44,30,0));}
+.logo{position:absolute;left:52px;top:64px;height:100px}
+.carimbo{position:absolute;right:30px;top:150px;transform:rotate(-13deg);filter:drop-shadow(0 10px 16px rgba(8,30,22,.35))}
+.pais{position:absolute;right:56px;top:96px;font:500 34px J;color:#5B5F63}
+.txt{position:absolute;left:64px;right:64px;top:804px}
+.marca{font:500 42px J;color:#E2A33A}
+.nome{font:500 var(--fs,100px)/1.0 J;letter-spacing:-.015em;margin-top:10px;color:#F5F4EF}
+.spec{font:400 44px J;color:#5B5F63;margin-top:16px}
+.ben{font:500 58px/1.16 J;color:#E2A33A;margin-top:30px;border-top:2px solid rgba(245,244,239,.22);padding-top:30px;text-wrap:pretty}
+.grid{display:grid;grid-template-columns:1fr;gap:30px;margin-top:34px}
+.grid h3{font:500 40px J;color:#E2A33A;margin-bottom:10px}
+.grid p{font:400 56px/1.2 J;color:#F5F4EF}
+.rod{position:absolute;left:64px;right:64px;bottom:186px;display:flex;justify-content:space-between;font:400 28px J;white-space:nowrap;color:rgba(245,244,239,.7)}
+.cta{position:absolute;left:0;right:0;bottom:0;height:160px;background:#F5F4EF;color:#245343;display:flex;align-items:center;padding:0 64px;font:400 50px/1.2 J}
+.rod b{font-weight:500;color:#F5F4EF}
+
+.cena{height:1040px}.prateleira{height:170px}
+.carimbo{top:120px;right:36px;z-index:30}
+.t{position:absolute;left:64px;right:64px;top:1090px}
+.k{font:500 42px J;color:#E2A33A}
+.h{font:500 112px/1.0 J;letter-spacing:-.02em;margin-top:18px;color:#F5F4EF;text-wrap:balance}
+.sub{font:400 56px/1.22 J;color:rgba(245,244,239,.85);margin-top:34px;text-wrap:pretty}
+.logo{position:absolute;left:56px;top:64px;display:flex;align-items:center;gap:20px;z-index:40}.logo img{height:96px}.logo b{display:block;font:500 64px/0.9 J;letter-spacing:.06em;color:#F5F4EF}.logo span{display:block;font:500 20px J;letter-spacing:.42em;color:#E2A33A;margin-top:8px}</style></head><body>
+<div class='cena'><div class='sombra-faixas'></div><div class='luz'></div><div class='prateleira'></div><img src='../recortes/celimax-retinal-shot-dual-cream.png' style='position:absolute;left:60px;bottom:150px;height:470px;z-index:10;filter:drop-shadow(14px 18px 14px rgba(8,30,22,.45)) drop-shadow(0 3px 3px rgba(8,30,22,.4))'><img src='../recortes/axis-y-dark-spot-glow-serum.png' style='position:absolute;left:192px;bottom:150px;height:430px;z-index:11;filter:drop-shadow(14px 18px 14px rgba(8,30,22,.45)) drop-shadow(0 3px 3px rgba(8,30,22,.4))'><img src='../recortes/medicube-deep-vita-c-capsule-cream.png' style='position:absolute;left:276px;bottom:120px;height:270px;z-index:20;filter:drop-shadow(14px 18px 14px rgba(8,30,22,.45)) drop-shadow(0 3px 3px rgba(8,30,22,.4))'><img src='../recortes/numbuzin-no9-lifting-essence.png' style='position:absolute;left:518px;bottom:150px;height:500px;z-index:12;filter:drop-shadow(14px 18px 14px rgba(8,30,22,.45)) drop-shadow(0 3px 3px rgba(8,30,22,.4))'><img src='../recortes/medicube-collagen-jelly-cream.png' style='position:absolute;left:631px;bottom:120px;height:290px;z-index:20;filter:drop-shadow(14px 18px 14px rgba(8,30,22,.45)) drop-shadow(0 3px 3px rgba(8,30,22,.4))'><img src='../recortes/lilyeve-grow-turn-exosome-brush-ampoule-100ml.png' style='position:absolute;left:809px;bottom:150px;height:360px;z-index:10;filter:drop-shadow(14px 18px 14px rgba(8,30,22,.45)) drop-shadow(0 3px 3px rgba(8,30,22,.4))'><div class='logo'><img src='../flor.png'><div><b>NARI</b><span>BEAUTY</span></div></div><svg class='carimbo' viewBox='0 0 300 300' width='300' height='300'><circle cx='150' cy='150' r='146' fill='#FFC72C'/><circle cx='150' cy='150' r='124' fill='none' stroke='#1F4E3E' stroke-width='3'/><text x='150' y='143' text-anchor='middle' font-family='J' font-weight='600' font-size='50' fill='#1F4E3E'>Entrega</text><text x='150' y='195' text-anchor='middle' font-family='J' font-weight='600' font-size='50' fill='#1F4E3E'>imediata</text></svg></div>
+<div class='t'><div class='k'>Skincare coreano original</div><div class='h'>20 produtos com entrega imediata</div>
+<div class='sub'>Já estão aqui com a gente. Você escolhe hoje e recebe sem esperar importação.</div></div>
+<div class='rod'><span><b>@naribeautybr</b></span><span>Informação geral, não é prescrição.</span></div>
+<div class='cta'><span>Toque na tela e veja <b style='font-weight:600'>produto por produto.</b></span></div></body></html>
