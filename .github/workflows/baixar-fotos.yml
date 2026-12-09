@@ -1,7 +1,7 @@
 name: Baixar fotos de produtos
 on:
   push:
-    paths: ['produtos/lista.txt']
+    paths: ['produtos/lista.txt', 'produtos/variantes.txt']
   workflow_dispatch:
 permissions:
   contents: write
@@ -12,6 +12,9 @@ jobs:
       - uses: actions/checkout@v4
       - name: Baixar
         run: python3 .github/scripts/baixar.py
+      - name: Variantes (todas as fotos do produto)
+        if: hashFiles('produtos/variantes.txt') != ''
+        run: TODAS=1 LISTA=produtos/variantes.txt python3 .github/scripts/baixar.py
       - name: Salvar
         run: |
           git config user.name "nari-bot"

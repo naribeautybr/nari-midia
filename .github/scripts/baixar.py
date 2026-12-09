@@ -48,6 +48,8 @@ def shopify_find(domains, kws):
         if cands:
             cands.sort(key=lambda p: len(p["title"]))
             p = cands[0]
+            if os.environ.get("TODAS"):
+                return f"https://{d}/products/{p['handle']}", [i["src"] for i in p["images"][:8]]
             return f"https://{d}/products/{p['handle']}", p["images"][0]["src"]
     return "", None
 os.makedirs("produtos/originais", exist_ok=True)
@@ -55,11 +57,11 @@ rel_path = "produtos/relatorio.csv"
 rows = {}
 if os.path.exists(rel_path):
     for r in csv.DictReader(open(rel_path, encoding="utf-8")): rows[r["nome"]] = r
-for line in open("produtos/lista.txt", encoding="utf-8"):
+for line in open(os.environ.get("LISTA","produtos/lista.txt"), encoding="utf-8"):
     line = line.strip()
     if not line or line.startswith("#"): continue
     nome, alvo = line.split("|", 1)
-    if any(f.startswith(nome + ".") and os.path.getsize("produtos/originais/"+f) > 1000 for f in os.listdir("produtos/originais")): continue
+    if not os.environ.get("TODAS") and any(f.startswith(nome + ".") and os.path.getsize("produtos/originais/"+f) > 1000 for f in os.listdir("produtos/originais")): continue
     pagina, img, erro = "", "", ""
     try:
         if alvo.startswith("shopify:"):
@@ -76,7 +78,14 @@ for line in open("produtos/lista.txt", encoding="utf-8"):
                     if res: pagina = res[0]; break
                     time.sleep(2)
             if pagina: img = ogimage(pagina)
-        if img:
+        if isinstance(img, list):
+            os.makedirs("produtos/variantes", exist_ok=True)
+            for k, u in enumerate(img):
+                e2 = re.sub(r"\?.*", "", u).rsplit(".", 1)[-1].lower()
+                if e2 not in ("jpg", "jpeg", "png", "webp"): e2 = "jpg"
+                open(f"produtos/variantes/{nome}-{k+1}.{e2}", "wb").write(get(u, True))
+            img = img[0]
+        elif img:
             ext = re.sub(r"\?.*", "", img).rsplit(".", 1)[-1].lower()
             if ext not in ("jpg", "jpeg", "png", "webp"): ext = "jpg"
             open(f"produtos/originais/{nome}.{ext}", "wb").write(get(img, True))

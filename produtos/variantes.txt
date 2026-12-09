@@ -1,0 +1,6 @@
+# nome|shopify:dominios|palavras  (baixa até 8 fotos do produto em produtos/variantes/)
+v-lilyeve-brush|shopify:dodoskin.com|lilyeve exosome brush ampoule -black -prime -gold -pink -blue -spicule
+v-axis-y-glow|shopify:dodoskin.com|axis-y dark spot correcting glow serum
+v-medicube-exosome-7500|shopify:medicube.us,dodoskin.com|pdrn exosome shot
+v-numbuzin-essence|shopify:dodoskin.com|numbuzin 9 nad lifting essence -mask -toner
+v-numbuzin-eye|shopify:dodoskin.com|numbuzin eye cream
