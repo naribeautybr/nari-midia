@@ -1,5 +1,7 @@
 # Nari Beauty — guia do projeto para o Claude e o time
 
+> Comece por [`operacao/CEREBRO.md`](operacao/CEREBRO.md): índice curto do que existe, onde está e o que está em andamento.
+
 Nari Beauty (@naribeautybr) — **skincare coreano · decodificado**.
 Este repositório guarda as mídias publicadas e as referências de marca.
 
