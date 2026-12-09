@@ -37,6 +37,12 @@ vt-pdrn-hydrogel-mask|shopify:dodoskin.com|vt pdrn hydrogel mask -set
 tsubaki-premium-moist-repair-shampoo|shopify:japanesetaste.com|tsubaki premium moist repair shampoo -conditioner -set
 tsubaki-premium-ex-damage-care-shampoo|shopify:japanesetaste.com|tsubaki premium ex shampoo -conditioner -set
 fino-premium-touch-hair-mask|shopify:japanesetaste.com|fino premium touch hair mask -oil -set
-hada-labo-gokujyun-alpha-lotion|shopify:japanesetaste.com|hada labo gokujyun alpha lotion -refill -milk
+hada-labo-gokujyun-alpha-lotion|shopify:japanesetaste.com,dodoskin.com|gokujyun alpha
 some-by-mi-aha-bha-pha-toner|shopify:dodoskin.com|some by mi aha bha pha 30 days miracle toner -mini -set
 anua-heartleaf-77-toner|shopify:dodoskin.com|anua heartleaf 77 soothing toner -pad -mini -set
+medicube-pdrn-pink-collagen-gel-mask|shopify:medicube.us,dodoskin.com|pdrn pink collagen gel mask
+aestura-atobarrier365-cream|shopify:dodoskin.com|aestura atobarrier365 cream -mist -lotion -set
+orbis-the-cleansing-oil|shopify:japanesetaste.com|orbis cleansing oil
+anua-pdrn-hyaluronic-acid-100-serum|shopify:dodoskin.com|anua pdrn hyaluronic -toner -mask -cream
+torriden-dive-in-serum|shopify:dodoskin.com|torriden dive-in serum -set -mask
+round-lab-birch-juice-sunscreen|shopify:dodoskin.com|round lab birch juice sun cream -set
