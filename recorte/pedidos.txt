@@ -6,3 +6,4 @@ produtos/originais/skin1004-poremizing-fresh-ampoule.png
 produtos/originais/biore-uv-perfect-milk.jpg
 produtos/originais/biodance-bio-collagen-real-deep-mask.jpg
 produtos/originais/vt-pdrn-hydrogel-mask.jpg
+produtos/originais/aestura-atobarrier365-cream-frontal.png
