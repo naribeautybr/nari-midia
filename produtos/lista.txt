@@ -19,7 +19,6 @@ skin1004-poremizing-fresh-ampoule|shopify:dodoskin.com|skin1004 poremizing fresh
 hada-labo-shirojyun-premium-lotion|https://japanesetaste.com/products/rohto-hada-labo-shirojyun-premium-moisturizing-lotion-170ml
 melano-cc-lotion-moist|https://japanesetaste.com/products/rohto-melano-cc-anti-spot-moisturizing-beauty-lotion-170ml
 medicube-pdrn-pink-peptide-serum|shopify:medicube.us,dodoskin.com|pdrn pink peptide serum
-numbuzin-no9-nad-retinol|shopify:dodoskin.com|numbuzin 9 -mask -eye -kit -pad
 skin-aqua-tone-up-uv-essence|https://japanesetaste.com/products/skin-aqua-tone-up-uv-essence-tinted-sunscreen-lavender-spf50-70g
 anua-niacinamide-txa-serum|shopify:dodoskin.com|anua niacinamide txa serum -mask -pad
 medicube-txa-niacinamide-capsule-cream|shopify:medicube.us,dodoskin.com|txa capsule cream
@@ -60,5 +59,5 @@ medicube-pdrn-volume-multi-balm|shopify:medicube.us,dodoskin.com|pdrn volume mul
 medicube-pdrn-exosome-shot-7500|shopify:dodoskin.com,medicube.us|pdrn exosome shot 7500
 medicube-collagen-jelly-cream|shopify:medicube.us,dodoskin.com|collagen jelly cream -pdrn -night
 dr-althea-pure-grinding-cleansing-balm|shopify:dodoskin.com|althea pure grinding cleansing balm
-numbuzin-no9-eye-cream|shopify:dodoskin.com,numbuzin.com,numbuzin.us|volumetox eye
+numbuzin-no9-eye-cream|shopify:shopmissa.com,wcosmetics.com.au,vitacost.com|numbuzin volumetox eye
 numbuzin-no9-lifting-essence|shopify:dodoskin.com|numbuzin 9 lifting essence -mask -toner
