@@ -42,7 +42,23 @@ some-by-mi-aha-bha-pha-toner|shopify:dodoskin.com|some by mi aha bha pha 30 days
 anua-heartleaf-77-toner|shopify:dodoskin.com|anua heartleaf 77 soothing toner -pad -mini -set
 medicube-pdrn-pink-collagen-gel-mask|shopify:medicube.us,dodoskin.com|pdrn pink collagen gel mask
 aestura-atobarrier365-cream|shopify:dodoskin.com|aestura atobarrier365 cream -mist -lotion -set
-orbis-the-cleansing-oil|shopify:japanesetaste.com|orbis cleansing oil
-anua-pdrn-hyaluronic-acid-100-serum|shopify:dodoskin.com|anua pdrn hyaluronic -toner -mask -cream
-torriden-dive-in-serum|shopify:dodoskin.com|torriden dive-in serum -set -mask
+orbis-the-cleansing-oil|shopify:japanesetaste.com|orbis cleansing oil -liquid
+anua-pdrn-hyaluronic-acid-100-serum|shopify:dodoskin.com|anua pdrn hyaluronic serum -toner -mask -cream -pad
+torriden-dive-in-serum|shopify:dodoskin.com|torriden dive-in low molecular hyaluronic serum -sun -mask -set
 round-lab-birch-juice-sunscreen|shopify:dodoskin.com|round lab birch juice sun cream -set
+celimax-retinal-shot-dual-cream|shopify:dodoskin.com|celimax retinal shot dual cream
+anua-collagen-retinol-gua-sha-cream|shopify:dodoskin.com|anua gua sha cream
+lilyeve-grow-turn-spicule-3000|shopify:dodoskin.com|lilyeve spicule 3000
+lilyeve-grow-turn-lash-serum|shopify:dodoskin.com|lilyeve lash serum
+axis-y-dark-spot-glow-serum|shopify:dodoskin.com|axis-y dark spot correcting glow serum
+medicube-deep-vita-c-pad|shopify:medicube.us,dodoskin.com|deep vita c pad
+medicube-deep-vita-c-capsule-cream|shopify:medicube.us,dodoskin.com|deep vita c capsule cream
+medicube-zero-pore-pad-mild|shopify:medicube.us,dodoskin.com|zero pore pad mild
+medicube-pdrn-pink-vita-coating-mask|shopify:medicube.us,dodoskin.com|pdrn pink vita coating mask
+medicube-kojic-turmeric-jelly-mist|shopify:medicube.us,dodoskin.com|kojic turmeric jelly mist
+medicube-pdrn-volume-multi-balm|shopify:medicube.us,dodoskin.com|pdrn volume multi balm
+medicube-pdrn-exosome-shot-7500|shopify:dodoskin.com,medicube.us|pdrn exosome shot 7500
+medicube-collagen-jelly-cream|shopify:medicube.us,dodoskin.com|collagen jelly cream -pdrn -night
+dr-althea-pure-grinding-cleansing-balm|shopify:dodoskin.com|althea pure grinding cleansing balm
+numbuzin-no9-eye-cream|shopify:dodoskin.com|numbuzin 9 eye cream
+numbuzin-no9-lifting-essence|shopify:dodoskin.com|numbuzin 9 lifting essence -mask -toner
