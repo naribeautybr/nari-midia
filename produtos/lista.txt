@@ -60,5 +60,5 @@ medicube-pdrn-volume-multi-balm|shopify:medicube.us,dodoskin.com|pdrn volume mul
 medicube-pdrn-exosome-shot-7500|shopify:dodoskin.com,medicube.us|pdrn exosome shot 7500
 medicube-collagen-jelly-cream|shopify:medicube.us,dodoskin.com|collagen jelly cream -pdrn -night
 dr-althea-pure-grinding-cleansing-balm|shopify:dodoskin.com|althea pure grinding cleansing balm
-numbuzin-no9-eye-cream|shopify:dodoskin.com|numbuzin 9 eye cream
+numbuzin-no9-eye-cream|shopify:dodoskin.com,numbuzin.com,numbuzin.us|volumetox eye
 numbuzin-no9-lifting-essence|shopify:dodoskin.com|numbuzin 9 lifting essence -mask -toner
