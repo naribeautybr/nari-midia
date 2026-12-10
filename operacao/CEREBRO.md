@@ -43,6 +43,6 @@
 Uma mensagem com todos os ajustes · dizer o número da peça · mudança visual testada em 1 amostra · entregar só o ZIP · uma conversa nova por lote, começando por este arquivo.
 
 ## Em andamento (atualizar ao fim de cada lote)
-- Semana 50: carrossel d10 (protetores) corrigido aguarda nova aprovação; r12, r13 e d11 aguardam aprovação no Escritório.
-- Semana 51: validação de produtos do radar (Aestura, Anua PDRN 100, ORBIS, Torriden, Round Lab) pelo Pesquisador; fotos certas de Anua PDRN, Torriden e ORBIS ainda pendentes.
+- Semana 50: d10 publicado (09/12); r12 (11/12 12h30), r13 (12/12 12h30) e d11 (12/12 19h30) aprovados e no repositório, aguardando os publicadores.
+- Semana 51: Aestura, Anua PDRN 100, Torriden e Round Lab validados; ORBIS sem venda no Brasil. Cartão `troca-orbis-semana51` propõe o Dr.Althea Cleansing Balm nos Reels s51-r03 e s51-r07 (aguardando decisão).
 - Status do WhatsApp: 23 imagens prontas em `operacao/status-whatsapp/saida/` (lote de 09/12).
