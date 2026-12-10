@@ -11,6 +11,9 @@ Modelo de status do WhatsApp para venda: [operacao/status-whatsapp/LEIAME.md](op
 
 | Pasta | Tipo | Tema | Peças |
 |---|---|---|---|
+| `pub/r12-mascara-transparente` | Reel | Biodance: a máscara que fica transparente | reel + capa |
+| `pub/r13-pele-oleosa` | Reel | Pele que brilha também pede hidratação | reel + capa |
+| `pub/d11-mascaras` | Carrossel | Colágeno, PDRN ou noturna? | 8 slides |
 | `operacao/status-whatsapp/saida` | Status WhatsApp (venda) | 20 produtos com entrega imediata + capa e abertura | 23 imagens 1080×1920 |
 | `pub/d01-retinal-shot` | Carrossel | Celimax Retinal Shot | 8 slides |
 | `pub/d02-pore-dark-spot` | Carrossel | Pore Dark Spot | 8 slides |
