@@ -29,3 +29,4 @@ Modelo de status do WhatsApp para venda: [operacao/status-whatsapp/LEIAME.md](op
 | `produtos/originais` | Fotos de produtos | Fotos dos produtos da planilha comercial (fonte em `produtos/relatorio.csv`) | 26 fotos |
 | `fichas/` | Página | Página pública das Fichas de Bolso (link da bio, via GitHub Pages) | 1 página |
 | `fichas/ficha-tecnica-5-coreanos.pdf` | PDF | Ficha técnica dos 5 coreanos (capa + 5 Fichas de Bolso), entregue no direct pela automação FICHA do ChatFyre | 6 páginas |
+| `fichas/ficha-tecnica-3-mascaras.pdf` | PDF | Ficha técnica das 3 máscaras do carrossel d11 (capa + slides 2 a 7), entregue no direct pela automação FICHA do ChatFyre | 7 páginas |
