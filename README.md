@@ -25,6 +25,7 @@ Modelo de status do WhatsApp para venda: [operacao/status-whatsapp/LEIAME.md](op
 | `pub/s01-origem` | Série | Origem | 5 slides |
 | `pub/stories-serie` | Stories | Série | 5 telas |
 | `pub/fichas-bolso` | Fichas | Resumo por produto | 5 fichas |
+| `pub/fichas-bolso/pdf` | Fichas em PDF | Ficha A4 por produto de Reel, para enviar a quem pedir (sem preço, importador ou contato) | 5 fichas (r08 a r12) |
 | `pub/ref` | Referências | Logo, capa Facebook, PDRN Pink | 3 arquivos |
 | `produtos/originais` | Fotos de produtos | Fotos dos produtos da planilha comercial (fonte em `produtos/relatorio.csv`) | 26 fotos |
 | `fichas/` | Página | Página pública das Fichas de Bolso (link da bio, via GitHub Pages) | 1 página |
