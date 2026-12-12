@@ -84,6 +84,7 @@ Não envia respostas nem publica; não cria alegação que o fabricante não pub
   - público unissex de 18 a 35 anos;
   - sem collabs ou influenciadores e sem contato com fornecedores (por decisão da cliente);
   - nunca copiar conteúdo de outro perfil.
+  - todo Reel de produto precisa ter a ficha do produto em PDF pronta, para envio caso alguém peça (sem preço, importador nem contato); sem o PDF, o cartão do Reel fica com pendência.
 - **Custo zero:** use sempre o caminho grátis de `operacao/ferramentas-gratis.md`. Ferramenta paga só com aprovação da cliente; sem crédito, troque para a alternativa grátis, registre no log e siga, nunca pare a tarefa por falta de crédito.
 - **Rastreabilidade:** todo dado com link e data da consulta, marcado como observado, estimado ou hipótese. Sem evidência, o dado fica "pendente", nunca chutado.
 - **Protocolo de reserva de tarefa:**
