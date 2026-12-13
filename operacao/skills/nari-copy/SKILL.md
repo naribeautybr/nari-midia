@@ -38,7 +38,11 @@ Uma peça, um CTA principal. Em experimento de CTA, siga a variante da tarefa.
 4. **Texto alternativo:** descreva o que se vê, slide a slide, em uma frase cada, com o nome do produto.
 5. **Respostas** (Community Manager):
    - até 2 frases, tom de conversa;
-   - preço ou onde comprar: "a loja está sendo preparada e quem segue fica sabendo primeiro";
+   - preço ou onde comprar (regra aprovada em 12/12/2026; o preço só vai no direct, passado pela cliente):
+     - comentário: "Temos com entrega imediata em Manaus e Belém! Te chamei no direct 💌";
+     - direct: "Oi! Esse tem com entrega imediata em Manaus e Belém. Me diz sua cidade que eu te passo valor e entrega 😊";
+     - fora de Manaus e Belém: "Por enquanto a entrega é só em Manaus e Belém. Quer que a gente te avise quando chegar na sua cidade?";
+     - marque sinalComercial: true;
    - pedido de FICHA: mandar a ficha no direct;
    - reação na pele, gravidez ou reclamação: alerta para a cliente, nunca resposta automática.
 6. Rode a autochecagem abaixo antes de entregar.
