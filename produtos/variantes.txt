@@ -1,4 +1,4 @@
 # nome|shopify:dominios|palavras  (baixa até 8 fotos do produto em produtos/variantes/)
-# lote 13/12 (2ª passada): o que faltou na primeira
-v2-toun28-blue-peptide|shopify:dodoskin.com,shopmissa.com,koreanskincare.com.au,beautyboxkorea.com,wcosmetics.com.au|toun28 peptide
-v2-roundlab-soybean|shopify:shopmissa.com,dodoskin.com,wcosmetics.com.au,ohlolly.com,roundlab.us|round lab soybean cream -hand -set -mini
+# lote 13/12 (3ª passada)
+v2-toun28-blue-peptide|shopify:global.toun28.com,kiokii.com,stylekorean.com|blue cica
+v2-roundlab-soybean|shopify:kiokii.com|soybean nourishing cream
