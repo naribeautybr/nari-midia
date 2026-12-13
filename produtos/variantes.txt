@@ -1,6 +1,11 @@
 # nome|shopify:dominios|palavras  (baixa até 8 fotos do produto em produtos/variantes/)
-v-lilyeve-brush|shopify:dodoskin.com|lilyeve exosome brush ampoule -black -prime -gold -pink -blue -spicule
-v-axis-y-glow|shopify:dodoskin.com|axis-y dark spot correcting glow serum
-v-medicube-exosome-7500|shopify:medicube.us,dodoskin.com|pdrn exosome shot
-v-numbuzin-essence|shopify:dodoskin.com|numbuzin 9 nad lifting essence -mask -toner
-v-numbuzin-eye|shopify:dodoskin.com|numbuzin eye cream
+# lote 13/12: busca nova em alta resolução (pedido do Gelcimar)
+v2-axis-y-glow|shopify:axis-y.com,shopmissa.com,wcosmetics.com.au,ohlolly.com,beautyboxkorea.com|dark spot correcting glow serum
+v2-numbuzin-essence|shopify:shopmissa.com,wcosmetics.com.au,ohlolly.com,numbuzin.com,beautyboxkorea.com|numbuzin lifting essence -mask -toner -pad
+v2-toun28-blue-peptide|shopify:global.toun28.com,toun28.com,shopmissa.com,ohlolly.com|blue peptide serum
+v2-medicube-pdrn-eye|shopify:medicube.us,shopmissa.com,wcosmetics.com.au,ohlolly.com|pdrn eye cream
+v2-vt-reedle-hair|shopify:vtcosmetics.us,shopmissa.com,dodoskin.com,ohlolly.com,wcosmetics.com.au|reedle shot scalp
+v2-roundlab-dokdo|shopify:roundlab.us,shopmissa.com,wcosmetics.com.au,ohlolly.com,dodoskin.com|dokdo toner -set -mini
+v2-roundlab-birch|shopify:roundlab.us,shopmissa.com,wcosmetics.com.au,ohlolly.com,dodoskin.com|birch juice toner -set -mini
+v2-roundlab-soybean|shopify:roundlab.us,shopmissa.com,wcosmetics.com.au,ohlolly.com,dodoskin.com|soybean cream -set -mini
+v2-roundlab-mugwort|shopify:roundlab.us,shopmissa.com,wcosmetics.com.au,ohlolly.com,dodoskin.com|mugwort toner -set -mini
