@@ -43,8 +43,9 @@
 Uma mensagem com todos os ajustes · dizer o número da peça · mudança visual testada em 1 amostra · entregar só o ZIP · uma conversa nova por lote, começando por este arquivo.
 
 ## Em andamento (atualizar ao fim de cada lote)
-- Decisões de 12/12: resposta de preço/onde comprar = convite para o direct com entrega imediata em Manaus e Belém (nari-copy e tarefa de comentários); 5 kits de Natal aprovados; selo POUCAS UNIDADES vale para todos os produtos; concurso cultural "pior presente de amigo secreto" de 15 a 22/12 (produto do prêmio a definir pela cliente); pautas do Espião e do radar entram no plano de 14–20/12.
+- Decisões de 12/12: resposta de preço/onde comprar = convite para o direct com entrega imediata em Manaus e Belém (nari-copy e tarefa de comentários); 5 kits de Natal aprovados; selo POUCAS UNIDADES vale para todos os produtos; pautas do Espião e do radar entram no plano de 14–20/12.
 - Plano semanal 14–20/12 chega no domingo 13/12 até 10h com prévia visual (Estrategista Editorial).
 - Semana 51: ORBIS trocado pelo Dr.Althea Cleansing Balm em s51-r03 e s51-r07 (aprovado 10/12); s51-r01 Aestura ainda precisa de recorte limpo.
 - Status do WhatsApp: 23 imagens prontas em `operacao/status-whatsapp/saida/` (lote de 09/12).
 - Antigos sem decisão de arquivar: vídeo da Hanna, Reels 04–06/12, banco de fotos.
+- Decisão de 16/12: concurso cultural cancelado de vez (não faremos mais promoção, concurso ou sorteio). Sobre amigo oculto, só a enquete dos stories de 17/12 ("Qual desses você queria no amigo oculto?"). Consultas e análises de dados só aos domingos de manhã; plano da semana no domingo à tarde (14h41).
