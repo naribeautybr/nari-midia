@@ -43,6 +43,8 @@
 Uma mensagem com todos os ajustes · dizer o número da peça · mudança visual testada em 1 amostra · entregar só o ZIP · uma conversa nova por lote, começando por este arquivo.
 
 ## Em andamento (atualizar ao fim de cada lote)
+- Decisão de 19/12: PROIBIDO em toda a operação concurso, sorteio, promoção, prêmio, premiação ("Prêmios Nari"), brinde, giveaway, ganhador, desconto e cupom (regras/sem-concurso-promocao-premio-brinde). Publicadores travam post com esses temas.
+- Domingo: análises de manhã → plano semanal às 12h41 (parte do que já está aprovado; nunca sobrescreve plano aprovado, grava em semana-<data>) → CEO apresenta pautas e sugestões às 13h47 (regras/ceo-apresenta-plano-semana).
 - Decisões de 12/12: resposta de preço/onde comprar = convite para o direct com entrega imediata em Manaus e Belém (nari-copy e tarefa de comentários); 5 kits de Natal aprovados; selo POUCAS UNIDADES vale para todos os produtos; pautas do Espião e do radar entram no plano de 14–20/12.
 - Plano semanal 14–20/12 chega no domingo 13/12 até 10h com prévia visual (Estrategista Editorial).
 - Semana 51: ORBIS trocado pelo Dr.Althea Cleansing Balm em s51-r03 e s51-r07 (aprovado 10/12); s51-r01 Aestura ainda precisa de recorte limpo.
