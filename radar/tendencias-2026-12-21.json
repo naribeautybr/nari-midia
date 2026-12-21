@@ -1,0 +1,465 @@
+{
+ "data": "2026-12-21",
+ "fonte": "Google Trends (pytrends) + Google News RSS",
+ "trends": {
+  "skincare coreano": {
+   "ultimas4semanas": 24.8,
+   "anteriores4": 22.2,
+   "pico": 100
+  },
+  "protetor solar coreano": {
+   "ultimas4semanas": 15.8,
+   "anteriores4": 19.0,
+   "pico": 67
+  },
+  "sérum coreano": {
+   "ultimas4semanas": 0.0,
+   "anteriores4": 3.0,
+   "pico": 8
+  },
+  "máscara facial coreana": {
+   "ultimas4semanas": 0.0,
+   "anteriores4": 2.8,
+   "pico": 7
+  },
+  "skincare masculino": {
+   "ultimas4semanas": 4.0,
+   "anteriores4": 7.2,
+   "pico": 10
+  },
+  "PDRN": {
+   "ultimas4semanas": 36.5,
+   "anteriores4": 35.8,
+   "pico": 68
+  },
+  "niacinamida": {
+   "ultimas4semanas": 39.5,
+   "anteriores4": 41.0,
+   "pico": 64
+  },
+  "centella": {
+   "ultimas4semanas": 22.5,
+   "anteriores4": 21.2,
+   "pico": 34
+  },
+  "retinal": {
+   "ultimas4semanas": 31.8,
+   "anteriores4": 30.2,
+   "pico": 100
+  },
+  "ácido tranexâmico": {
+   "ultimas4semanas": 17.2,
+   "anteriores4": 18.0,
+   "pico": 25
+  },
+  "Anua": {
+   "ultimas4semanas": 8.8,
+   "anteriores4": 7.5,
+   "pico": 14
+  },
+  "Medicube": {
+   "ultimas4semanas": 80.5,
+   "anteriores4": 74.5,
+   "pico": 100
+  },
+  "Beauty of Joseon": {
+   "ultimas4semanas": 3.8,
+   "anteriores4": 2.8,
+   "pico": 10
+  },
+  "COSRX": {
+   "ultimas4semanas": 2.2,
+   "anteriores4": 1.5,
+   "pico": 3
+  },
+  "Skin1004": {
+   "ultimas4semanas": 4.8,
+   "anteriores4": 4.0,
+   "pico": 8
+  },
+  "Hada Labo": {
+   "ultimas4semanas": 50.5,
+   "anteriores4": 49.0,
+   "pico": 100
+  },
+  "Bioré protetor": {
+   "ultimas4semanas": 24.0,
+   "anteriores4": 21.8,
+   "pico": 59
+  },
+  "Skin Aqua": {
+   "ultimas4semanas": 31.0,
+   "anteriores4": 29.2,
+   "pico": 81
+  },
+  "Tsubaki shampoo": {
+   "ultimas4semanas": 34.2,
+   "anteriores4": 34.5,
+   "pico": 78
+  },
+  "Aestura": {
+   "ultimas4semanas": 2.5,
+   "anteriores4": 7.0,
+   "pico": 9
+  }
+ },
+ "relacionadas_em_alta": {
+  "PDRN": [
+   {
+    "query": "pads de mentol com pdrn",
+    "value": 15700
+   },
+   {
+    "query": "pdrn cicatribem",
+    "value": 400
+   },
+   {
+    "query": "medicube pdrn pink collagen volume multi balm 10g",
+    "value": 300
+   },
+   {
+    "query": "skinceuticals",
+    "value": 170
+   },
+   {
+    "query": "pads pdrn",
+    "value": 110
+   },
+   {
+    "query": "pdrn collagen volume balm",
+    "value": 60
+   },
+   {
+    "query": "abib pdrn",
+    "value": 60
+   },
+   {
+    "query": "medicube pdrn pink collagen volume multi balm",
+    "value": 50
+   }
+  ],
+  "niacinamida": [
+   {
+    "query": "cerave, gel de limpeza facial para pele oleosa, com ácido hialurônico e niacinamida",
+    "value": 17350
+   },
+   {
+    "query": "niacinamida 4–5%",
+    "value": 130
+   },
+   {
+    "query": "niacinamida clareia a pele",
+    "value": 50
+   }
+  ],
+  "centella": [
+   {
+    "query": "creme anti inflamatório com centella asiatica",
+    "value": 350
+   },
+   {
+    "query": "cha de centella asiatica",
+    "value": 250
+   },
+   {
+    "query": "antiinflamatório com centella",
+    "value": 110
+   },
+   {
+    "query": "anti inflamatório com centella",
+    "value": 90
+   },
+   {
+    "query": "anti inflamatório centella",
+    "value": 60
+   },
+   {
+    "query": "oleo de limpeza centella",
+    "value": 60
+   },
+   {
+    "query": "centella asiatica chá",
+    "value": 60
+   },
+   {
+    "query": "creme com centella",
+    "value": 50
+   }
+  ],
+  "retinal": [
+   {
+    "query": "medicube vita a retinal volume booster",
+    "value": 16000
+   },
+   {
+    "query": "retinal shot celimax para que serve",
+    "value": 190
+   },
+   {
+    "query": "retinal dual cream",
+    "value": 110
+   },
+   {
+    "query": "retinal shot dual cream",
+    "value": 110
+   },
+   {
+    "query": "retinal celimax preço",
+    "value": 110
+   },
+   {
+    "query": "retinal shot tightening dual cream",
+    "value": 100
+   },
+   {
+    "query": "pdrn",
+    "value": 80
+   },
+   {
+    "query": "numbuzin",
+    "value": 70
+   }
+  ],
+  "ácido tranexâmico": [
+   {
+    "query": "ácido tranexâmico como tomar para cortar menstruação",
+    "value": 110
+   },
+   {
+    "query": "ácido tranexâmico com niacinamida",
+    "value": 80
+   },
+   {
+    "query": "ácido tranexâmico 250 mg para que serve",
+    "value": 60
+   },
+   {
+    "query": "ácido tranexâmico 500mg",
+    "value": 50
+   }
+  ],
+  "Anua": [
+   {
+    "query": "cosrx bha blackhead power liquid",
+    "value": 3000
+   },
+   {
+    "query": "anua pdrn hyaluronic acid hydrating capsule mist",
+    "value": 1750
+   },
+   {
+    "query": "anua azelaic acid 10 hyaluron redness soothing serum",
+    "value": 120
+   },
+   {
+    "query": "anya",
+    "value": 110
+   },
+   {
+    "query": "acido azelaico anua",
+    "value": 90
+   },
+   {
+    "query": "acido azelaico",
+    "value": 50
+   }
+  ],
+  "Medicube": [
+   {
+    "query": "desodorante medicube",
+    "value": 150
+   },
+   {
+    "query": "medicube zero pore pad mild",
+    "value": 120
+   },
+   {
+    "query": "medicube eye patch",
+    "value": 100
+   },
+   {
+    "query": "sephora",
+    "value": 60
+   },
+   {
+    "query": "medicube pdrn pink collagen volume multi balm",
+    "value": 60
+   },
+   {
+    "query": "medicube age r booster pro x2",
+    "value": 50
+   },
+   {
+    "query": "mascara facial medicube",
+    "value": 50
+   },
+   {
+    "query": "numbuzin",
+    "value": 50
+   }
+  ],
+  "Beauty of Joseon": [
+   {
+    "query": "cosrx bha blackhead power liquid",
+    "value": 4000
+   }
+  ],
+  "Skin1004": [
+   {
+    "query": "round lab 1025 dokdo cleanser",
+    "value": 145900
+   },
+   {
+    "query": "purito oat-in calming gel cream",
+    "value": 2850
+   },
+   {
+    "query": "celimax",
+    "value": 80
+   }
+  ],
+  "Hada Labo": [
+   {
+    "query": "hada labo shirojyun",
+    "value": 40
+   }
+  ],
+  "Skin Aqua": [
+   {
+    "query": "skin aqua super moisture milk",
+    "value": 130
+   },
+   {
+    "query": "skin aqua milk",
+    "value": 70
+   },
+   {
+    "query": "protetor solar skin aqua super moisture",
+    "value": 50
+   }
+  ],
+  "Aestura": [
+   {
+    "query": "aestura creme",
+    "value": 170
+   }
+  ]
+ },
+ "noticias": {
+  "skincare coreano": [
+   {
+    "titulo": "Glass Skin: Como Adotar o Skincare Coreano de Forma Eficiente - Terra",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNEJEV2NTb0p3b2ZIcy1SOC1MUWZBbkVpc20xS3JhLVloQ3ByNXBCZjNJb2VSb0ROR0tld28wVENWc0ZKbVF6UXFQUF9LcnRVSkxrdnZER2JOWkNCT2dBYlVITFUyTnJ6c0FtWkpvbUJTcmNVTTBObjdJRUtmclI5aTg4dmNpbHhsMG51NVkzNjFsY0Y0Vm9EWi1JbmJTZEVLY1FtYUtLS0lHd2lXYi1IQVMtUlpwRXgxTVlvc3NKQjZwZW9hTmlhNEl1UU44dGtpTWNucDcxRGdUeWNnOVE?oc=5",
+    "data": "Thu, 17 Dec 2026 15:20:00 GMT"
+   },
+   {
+    "titulo": "K-beauty no Brasil: importação sobe 49,6% em um ano, mostra ABIHPEC - TV Sim Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV0RBdjRnYkZ0QXhkVVpUX1kwcE5tRnhPcFFueWdCWVNRaFRNcU4wbEZOSnR5T0EwY3lSRU1JWHViQzVWdFhRQkJfX0cydzZRcTJ2d3ZpU1NJbGlwNk13OFBXaHQ0ZnZoVGp1X0Jza0liNFRraTdweGMyVG5MRGNtRUttaXQwTUp3Qlo1djlxdl9qVy1YWjhiVDdqQlIwRmkyQVVTREdUaWU2bUtzR0w4ZVIyNTN5TExLUzhB?oc=5",
+    "data": "Sun, 20 Dec 2026 20:07:30 GMT"
+   },
+   {
+    "titulo": "K-beauty 3.0: o que mudou nos últimos 25 anos e quais as tendências do momento? - Gshow",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQV1ZpTlQ1SXMtNWdxTnJvSmZJVzU5cUJJR0dabWNTdnlNRUVUb01QTTAtMk1jSGtGeldBUmVLUURoNnBTdHRoVjlmRTBDSDJzQVdxYV90VWdQekZ2aDBQYWJHX0RTSEFYT3NjdEFJbzhnLXNKd0x1UGlWaElfOU5nZGxVT3M3V0FZWWtLcG5HNUVtQk5WWkdoQmJjZWRuN1Q5aU41Zmo2ekViMW4xUnU5bDlMRUxMSjNNM3ZrdlZOY0ZNa2FyS1JRVzkzM19vQjNl0gHfAUFVX3lxTE1UY2ZYTExoNnNvN3dURkVNVF9RZW9WcWJHd2ZURVRiRkI4S2U3VkROVVJvRmpXalNBcWx3YTBtb1VlZUNidjRaZWs0Q3FrUTUyY0F6VnhJb0lFM1FsWkhrOXZQVnRhamJNNDN4a19fNlVkXzhiTEYwSlg1d09Vcnd0NkRQY2hPTjhOOVI1TzViYmJOcS10VGlRd2UtdXMyQnpMd2N3Mmxxek9GYkoxVEVpeHozT19EZUd6aHVDc0Exc2JQVDkxVzBnVXBoRnpoUzY1a25IOXhSVjdzbHdITms?oc=5",
+    "data": "Tue, 15 Dec 2026 06:00:00 GMT"
+   },
+   {
+    "titulo": "Qual é o segredo do cabelo de Marina Ruy Barbosa? Atriz revela! - João Bidu",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYmJ3WHNXc0VsNHBZWXdvYU05dVV4WXlGTFBKTmFOS3V0S1V0d2FJMXMwQUs4RWRlRUZCcFM4LW5wSzF6ZGpFZHQzb1ExX2k3UloxOFFvdDBKbHA1bGNtd3ZiaWJMNXJ0XzRlaTJMUElNNkR1VGFoR1JoZUtzNXBRZ3FMZ2JFQzJSMTB4N2l4ekVzU0c2aG9vUHRtU2pWSDI2VUVoektnWVBDLWhlNGc?oc=5",
+    "data": "Thu, 17 Dec 2026 18:15:00 GMT"
+   },
+   {
+    "titulo": "\"Pela primeira vez na vida consegui uniformizar o tom da pele\": esta máscara de noite coreana ficou viral nas redes sociais - versa - lifestyle",
+    "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPZW8tSjRYb0xCOTFKeGNTOG1oSnlCY2xrTm43SEdfanFVNzRwc3BQUjJxaUNIa3NmbDc1TTVSZmlNWW1lT21weDJGQ0xMWXV0Q0YtTGFTSFlxc1d6c1RuYnJvVnFmQjg4bkYwS2NyWUFBTzFqVC15dnp2NWRhUUhlOGNWOENaQmRYcEI4V3RaMTM3S1hOaC1tLTl6UnFGcnJ1bVktczkzakxJZ0tZU2VSWjZIbHhWMUJmWkpmYXZILUxleFRiZDluVnFfVGR1TVYtMW1WVXlyT0lqTEhnMEJhVXh1WUVFU0l4bE5kUXdvTXhFZDNjUEdtcXJhemlYVkZXN05RajFvVlNXeEtkT3pPZFpxT3Vqb1JtaXNMVXY4S3FKc1ZQdlhGZEVuSEdIMFU?oc=5",
+    "data": "Mon, 14 Dec 2026 17:06:00 GMT"
+   },
+   {
+    "titulo": "Marca baiana lança coleção de acessórios com opções para o Natal - A TARDE",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdE54Q1p2dldiSzZwVTA2OFBJeDNDT0RHS3E0ajB5ZmFJNGNRQlF6WUZSRXdpdWNzazZGWHJzMlB0a2xDNXE0OG4wbVhSNElFeFdWZ2pTUWszbU12WFE1dU5Hcm5oVm1jaUlwU184bW9kdXZobVgwMVBSajZkRjRJUVNTWk1XME1vYnRrcWRpY3B0N0xfNHIxNGdjbzBBaWEzemdsYi1yOGtpUmNIYnBN0gG3AUFVX3lxTFBLOTRsNW1DOU42T2doX0hBWXFsWVktT29XRjg5OElJdlRna1gwcHQ1aTRVX0RYS29raENiRkxRSlg5OUI5cUN6aGh1LU5LS0s0S3lxRXRkSEdHdjdiODRhUEliVDdnZmNHVFRseW1tTkpNZElRdEVMTUdSSDlQcnBYU3l1YTZ0czZDVE9aaTZfcWVIOWNaMWR5Z0NsTE5OblM5LWNURGw5T1BodUQ3UnBIZHBNeDN0TQ?oc=5",
+    "data": "Tue, 15 Dec 2026 07:46:53 GMT"
+   }
+  ],
+  "k-beauty Brasil": [
+   {
+    "titulo": "K-beauty no Brasil: importação sobe 49,6% em um ano, mostra ABIHPEC - TV Sim Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV0RBdjRnYkZ0QXhkVVpUX1kwcE5tRnhPcFFueWdCWVNRaFRNcU4wbEZOSnR5T0EwY3lSRU1JWHViQzVWdFhRQkJfX0cydzZRcTJ2d3ZpU1NJbGlwNk13OFBXaHQ0ZnZoVGp1X0Jza0liNFRraTdweGMyVG5MRGNtRUttaXQwTUp3Qlo1djlxdl9qVy1YWjhiVDdqQlIwRmkyQVVTREdUaWU2bUtzR0w4ZVIyNTN5TExLUzhB?oc=5",
+    "data": "Sun, 20 Dec 2026 20:07:30 GMT"
+   },
+   {
+    "titulo": "Impulso mapeia 2,6 milhões de clientes de K-Beauty no varejo com salto de 73,3% em vendas - Brasil Inovador",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTVlMbXNUZlc0NGVDaDNuRjBXNUFoeXpPcGt3N0RqblZXSGMwRjZRM1hPOG1OeE5FTGVkZnpKS3FFb0Y1Uk4yRV9sdjhaeFpZZ183NVVYazR1SEMzR0w2NnRUWnRoMXJtMGhuVC1mN1JPNTJfc0JsMXJ1NF9kbmx3clVuY1JEdEMzTGV3OFBjOFozaWIxZVdYeHpzcURiUUJBdTRPb3h6eEpZTVpnRmdPNlExMXNQSWpw?oc=5",
+    "data": "Sat, 19 Dec 2026 15:45:10 GMT"
+   },
+   {
+    "titulo": "K-beauty 3.0: o que mudou nos últimos 25 anos e quais as tendências do momento? - Gshow",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQV1ZpTlQ1SXMtNWdxTnJvSmZJVzU5cUJJR0dabWNTdnlNRUVUb01QTTAtMk1jSGtGeldBUmVLUURoNnBTdHRoVjlmRTBDSDJzQVdxYV90VWdQekZ2aDBQYWJHX0RTSEFYT3NjdEFJbzhnLXNKd0x1UGlWaElfOU5nZGxVT3M3V0FZWWtLcG5HNUVtQk5WWkdoQmJjZWRuN1Q5aU41Zmo2ekViMW4xUnU5bDlMRUxMSjNNM3ZrdlZOY0ZNa2FyS1JRVzkzM19vQjNl0gHfAUFVX3lxTE1UY2ZYTExoNnNvN3dURkVNVF9RZW9WcWJHd2ZURVRiRkI4S2U3VkROVVJvRmpXalNBcWx3YTBtb1VlZUNidjRaZWs0Q3FrUTUyY0F6VnhJb0lFM1FsWkhrOXZQVnRhamJNNDN4a19fNlVkXzhiTEYwSlg1d09Vcnd0NkRQY2hPTjhOOVI1TzViYmJOcS10VGlRd2UtdXMyQnpMd2N3Mmxxek9GYkoxVEVpeHozT19EZUd6aHVDc0Exc2JQVDkxVzBnVXBoRnpoUzY1a25IOXhSVjdzbHdITms?oc=5",
+    "data": "Tue, 15 Dec 2026 06:00:00 GMT"
+   },
+   {
+    "titulo": "Renner estreia em outlet no Nordeste de olho no efeito digital - E-Commerce Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeEg5aEpiaGtDT1gxckhZU3RiLS1qcjllNl9oWHlBbklTbXN2MFVKMmJybVdveXViMUNreXBpYWNVbW8yV1VNOWZwYVV5MkdMSVp2dXBvNDN3WDhYY2dIVk9UcTNqSkZNd0p0YXJQbFRsUDZ0TkZjNDl5WkRFNFpfVUxldWRFWm1RU1ZkZ2ctRDY4WUZUamJPeTVJbjl1SFZla1VDMVNoY1Utdw?oc=5",
+    "data": "Tue, 15 Dec 2026 18:37:14 GMT"
+   },
+   {
+    "titulo": "Marcas internacionais ampliam presença no mercado brasileiro de beleza em 2026, segundo Luiza Souza - Times Brasil | CNBC",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdzRUTmZvMGdYd3N0Ym80UkFSb01zYy02VThDd3FJQzJMbUdWMzBLdzlZTmJNLW44NFZNYkN5bWRtZFJtVkd2ajJHdVJoSlJpWmpQTkZvTXRPTU51Z0dCdnBMV2piUW82em5yWThQelQ3VWdmUW5tVjIzYlB2TEJNcFJXd3dqc1hIdk8ybkZXQ2l4Vzg5cXVEaFpfTU1YNlZXb3FKcnM1LU1kV1Q1QUZ3NmRRMG5WSmN0UjI4YXlSUkFiLVlCMVVneEwxbW81RU5CdlUtMEpxTDNyeVZa?oc=5",
+    "data": "Thu, 17 Dec 2026 16:49:00 GMT"
+   },
+   {
+    "titulo": "Asian Beauty: 5 dicas para farmácias aproveitarem o avanço da beleza asiática - Guia da Farmácia",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVEpTTjhJbzVMX2t3VnBOMHhuT2w4UlljcEdNQ0REQ1FPUHV3M1VXVkpEcXJ0Nk04NHVEQjVrdjFBei0xUDBNWDZfWUQxYWtiRFRQQmNCcnBOWEFoMDBpNVhBRGVjalNkTEEwYzdOeGtKMFJhbUdCTG9oTjJabXR5SWdSNTNZbTRyTjBhVnJZanlSdEwzakF6cVhzT0JNcmRCQjlVcTF0eU9KUjQ?oc=5",
+    "data": "Wed, 16 Dec 2026 19:00:51 GMT"
+   }
+  ],
+  "skincare japonês": [
+   {
+    "titulo": "Head Spa: por que o ritual japonês que chamou atenção de Kim Kardashian virou tendência? - O GLOBO",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOY0JXdHFWOVV4SktGQTZLTXZ0RlpyZHhCSWpDMHlUc2dOLVRIdUdpTS15eDdFNEt3ODJTa3VCQllxNzhJMHJDWFVBMG1sbUpJZW9jS3FFY0doU1pmeXE0bkRCZEVZeElMaDZaY2ViSGM5R0tPTFFNaGhkTy1MdkZLNE1YYUNYdS0xOFh1bUZWNUFpSWVmY1hKWXlCQlVDNnZZanZCTnJpTHdvM0cxYXJPOHdHMjBfS3M3RUlCa3phR2lrdXp1eVM2MThVOUdEVkJoVTBDWkpRRdIB5gFBVV95cUxObnRDMnlZcUh0Z0ZjQ0djeXRyRkc5eDBYY0xZcGZkOUlaUEk4YUxTdXZ1NklWVkxJSW5ZTWNHTWQzR3BNM1FldnpjaldpdkdFcGNPQmJaLUdnS2JpTnVBN1Z5V0pvMVNjQlEzMGpFTzI1NHprWHpBNi1MWnhqOFFzRDBuZFhlNzA3Y0VNU1NsTUh1eFdLX3lWaWs3bUIySWFVYU00cHUyRVljdUJzQXpTMXZieHJGN21uVm9MeDZnR29BTDlzVjVJNEtKTmsyMlNCU1ZMQndBUU52bGFISjBKNkxVUWotdw?oc=5",
+    "data": "Thu, 17 Dec 2026 06:15:00 GMT"
+   },
+   {
+    "titulo": "Lanternas solares de uma empresa japonesa chegam aos serviços de saúde atingidos pelas enchentes no Nepal. - IPC Digital",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeHY0YnZCYlY5a054Tkw5V253Z0NLUlhhNWVaZDl2VjZxSXZNZjR4dkNMbmlhQy1XQi1SN1EzQjloSGFWdlRraklZQTZyRGV1cGdUTjRUVGtZeTEyUGRWTkUwMWZrVERrODNVZ0pHeHZ3VmdfSHphMk5mUS1xWlVySWRKWXVGakZvSGN2NkJPV3d3OU16RDR5ZXhPOXJEbzVLWm15STAwZ3EtbWpyd3VOZElRRUs0bEZobFpzRy1KQm9WTkFMVEdoS01nVFJBWnZYSXc?oc=5",
+    "data": "Thu, 17 Dec 2026 18:23:51 GMT"
+   },
+   {
+    "titulo": "Uzbequistão planeja preparar mais de 10 mil trabalhadores para enviar ao Japão até 2030 - Alternativa Online",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWFA0WURjTGZ0RmduWFlPSFhGbi1QSDBmalBTbEJ5U000RFFURDBKb0JualRRZmlBckFHcktPdFlYalA2V2tsQnlvX2o1ZEp5N3ZBeDNlME9JSk9RWmlvUHNvSUtUSFl3TlM2M3dRazZua2JMVTgwX1JQZTdzZHp5djBZems2bHZLWUE1eHB4R0dRMlJ2UndZXzhXX2dLc0JjTzlBcTc2MElVZDZIa0wxWW9WNXZzX1BGeTZXU0dLM3JoY1BVTjVwOXNZRUMtQQ?oc=5",
+    "data": "Sun, 20 Dec 2026 08:37:19 GMT"
+   }
+  ],
+  "cosmético coreano Anvisa": [],
+  "protetor solar coreano": [
+   {
+    "titulo": "Glass Skin: Como Adotar o Skincare Coreano de Forma Eficiente - Terra",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNEJEV2NTb0p3b2ZIcy1SOC1MUWZBbkVpc20xS3JhLVloQ3ByNXBCZjNJb2VSb0ROR0tld28wVENWc0ZKbVF6UXFQUF9LcnRVSkxrdnZER2JOWkNCT2dBYlVITFUyTnJ6c0FtWkpvbUJTcmNVTTBObjdJRUtmclI5aTg4dmNpbHhsMG51NVkzNjFsY0Y0Vm9EWi1JbmJTZEVLY1FtYUtLS0lHd2lXYi1IQVMtUlpwRXgxTVlvc3NKQjZwZW9hTmlhNEl1UU44dGtpTWNucDcxRGdUeWNnOVE?oc=5",
+    "data": "Thu, 17 Dec 2026 15:20:00 GMT"
+   },
+   {
+    "titulo": "K-beauty no Brasil: importação sobe 49,6% em um ano, mostra ABIHPEC - TV Sim Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV0RBdjRnYkZ0QXhkVVpUX1kwcE5tRnhPcFFueWdCWVNRaFRNcU4wbEZOSnR5T0EwY3lSRU1JWHViQzVWdFhRQkJfX0cydzZRcTJ2d3ZpU1NJbGlwNk13OFBXaHQ0ZnZoVGp1X0Jza0liNFRraTdweGMyVG5MRGNtRUttaXQwTUp3Qlo1djlxdl9qVy1YWjhiVDdqQlIwRmkyQVVTREdUaWU2bUtzR0w4ZVIyNTN5TExLUzhB?oc=5",
+    "data": "Sun, 20 Dec 2026 20:07:30 GMT"
+   },
+   {
+    "titulo": "Clima para amanhã em Belo Horizonte: tarde de chuva fraca interrompe calor de até 30°C - Portal do Holanda",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOT0pYMDVnZXVpVUM5WjlJNlB6VkZxYzkzUGN5dEMxUHo2UkxEWi1pQXRNbDVZOGE1Uk1yVGlXbW5JNXRmQ2FYZUZXbWJBNFVySGhqeHpPZFpadDlJckx6ZkVtRVIxUmtIQ2psZ19HdmFReDN5U01tOWJzNXdDTGJvTUFReWFDS3FJNWhwR1FPQlJhZVNhdGZUUW9EMUxkWk4waVBndE9pVUM1ZjNFSnRBZFpmWDVGXzJ3c2RaNE9jOFJXN0NtSGpCTzk3d2dGZ1c3V1IybldB?oc=5",
+    "data": "Fri, 18 Dec 2026 18:22:00 GMT"
+   },
+   {
+    "titulo": "O sérum coreano associado a Georgina Rodríguez já está à venda em Portugal e custa menos de 20 euros - SAPO",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWS1KSnd3enNyekl2M1IzM21PelFwTU15d2Jpa3RWUU1zMmtrNUZzNWNkQzRjdHZDTWgzNHVJMkdiblR2UGR6TnVCMmtwdFpVQlZqUUVmU0tOT2hFNUhpVUV3SXlybWg2Z1RKTU8yRVd6dHJrZkFpRjlvTkprX0x1T1RPVy1sZFE3ZGc1YzE5TlEwQkFjSURNSDluWEduRW84MnNSOUZjZXZYZl9VWUYxWGUyRnhjZnJId3BPMWwxYks2ZTRTa2ZkTGEzMVNxMWdndTNNQUFrUEpGcTROZUhwOGpB?oc=5",
+    "data": "Wed, 16 Dec 2026 19:00:00 GMT"
+   },
+   {
+    "titulo": "Clima para amanhã em Belém: pancadas de chuva à tarde interrompem o sol entre nuvens - Portal do Holanda",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTTRFTzExQmlHNUlKZkRFSzhWLV95cVhmNmp0QXo1aDE3aWh0LW1OOTNxR2FfUWJ6d1NNQm1qSmhyWEtYVnZJamc5MlBHR1FXWmpzLXJJV0xvdk92R04zRjhNTXFhSjBQclpjc1AtRHoxakVBMmpsTDZ5QVNZWkJvUERoVXR5bzhFSmJ6UElTTndMdnJ5QjVDMkFqWDhyd2pCY1B1NUdsSDBmUGoya0Z2OWptV0RTM3d6WFU4V2NnNC1wUQ?oc=5",
+    "data": "Thu, 17 Dec 2026 19:12:00 GMT"
+   },
+   {
+    "titulo": "Clima para amanhã em Manaus: chuva forte pela manhã dá lugar a sol entre nuvens - Portal do Holanda",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbnQxMEN5cWlYREdoUEFyX2dvdEZPQ0M2c0ItZ0xSN3lIQUJzbEY0UVdZc08tVHQ5SXZUSmFUMGZCalFTUE9nSTFscDRldjhZWlZ5bVpIUnY1Y240UUpPSHRUaFdzaUxTTzRMWTZMTzBHbEpTWEw4Qm1vMjQzWDRia0NWOXo3Skp3bUYyRGMzUEhNZUNIcnlZSENaQzhaRkZvQmkyTklnVHNPOTk2YVEzMmN4ZVJNM0FJNHRBSFVGMA?oc=5",
+    "data": "Tue, 15 Dec 2026 19:12:00 GMT"
+   }
+  ]
+ },
+ "erros": []
+}
