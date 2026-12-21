@@ -9,6 +9,7 @@ Objetivo: tirar do Claude o trabalho mecânico (publicar, medir, renovar acesso)
 | Publicar os posts aprovados | `.github/workflows/publicar-instagram.yml` | 12h28, 17h58 e 20h28 |
 | Métricas da semana | `.github/workflows/metricas-instagram.yml` | domingo 7h47 |
 | Renovar o token do Instagram | `.github/workflows/renovar-token.yml` | dia 1 de cada mês |
+| Caixa de entrada: ler comentários e enviar respostas aprovadas | `.github/workflows/caixa-instagram.yml` | a cada 3 h e a cada mudança em `caixa/envios.json` |
 
 Os três ficam **desligados até existir o segredo `IG_TOKEN`**. Sem ele, só registram "ainda não ativado".
 
@@ -32,3 +33,10 @@ Os três ficam **desligados até existir o segredo `IG_TOKEN`**. Sem ele, só re
 1. Hoje (feito): publicadores do Claude só nos horários com post e com modelo mais leve.
 2. Token configurado → teste de métricas → teste de publicação com 1 post.
 3. Passou → desligar os 2 publicadores do Claude; a exportação da fila (posts aprovados + arquivos para o repositório) vira um passo curto, uma vez por semana, depois da aprovação do plano.
+
+## Caixa de entrada (alternativa grátis ao Windsor)
+
+- Precisa que o `IG_TOKEN` seja gerado de novo com `instagram_business_manage_comments` e `instagram_business_manage_messages`.
+- Leitura: `caixa/entrada.json` (comentários dos últimos 3 dias; dado público do perfil). **Directs não são gravados neste repositório público**; leitura de direct só quando existir o repositório privado.
+- Envio: a Community Manager acrescenta em `caixa/envios.json` só o que a cliente aprovou: `{tipo: comentario|direct|ocultar, alvo, texto, cartao: "r-...", aprovadoEm, ultimaMensagemEm (direct)}`. O script recusa item sem aprovação, com tema proibido (concurso, sorteio, promoção, prêmio, brinde, desconto, cupom, preço) ou direct fora da janela de 24 h.
+- Facebook (comentários da Página) continua fora: precisa de outro token da Meta.
