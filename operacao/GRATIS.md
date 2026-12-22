@@ -40,3 +40,19 @@ Os três ficam **desligados até existir o segredo `IG_TOKEN`**. Sem ele, só re
 - Leitura: `caixa/entrada.json` (comentários dos últimos 3 dias; dado público do perfil). **Directs não são gravados neste repositório público**; leitura de direct só quando existir o repositório privado.
 - Envio: a Community Manager acrescenta em `caixa/envios.json` só o que a cliente aprovou: `{tipo: comentario|direct|ocultar, alvo, texto, cartao: "r-...", aprovadoEm, ultimaMensagemEm (direct)}`. O script recusa item sem aprovação, com tema proibido (concurso, sorteio, promoção, prêmio, brinde, desconto, cupom, preço) ou direct fora da janela de 24 h.
 - Facebook (comentários da Página) continua fora: precisa de outro token da Meta.
+
+## TikTok direto (sem Windsor)
+
+Arquivos: `.github/workflows/tiktok.yml`, `.github/scripts/tiktok.py`, fila em `agenda/fila-tiktok.json`, registro em `agenda/publicados-tiktok.json`, páginas em `docs/` (início, termos, privacidade e retorno da autorização).
+
+Regra do TikTok: enquanto o app não passa na auditoria, conteúdo publicado direto sai privado (só você vê) e a conta precisa estar privada. Por isso começamos no modo **rascunho**: o vídeo chega na caixa/rascunhos do app do TikTok da Nari e você toca em publicar. Depois da auditoria, criar a variável `TIKTOK_MODO` = `direto` (Settings → Secrets and variables → Actions → Variables) e ele publica sozinho.
+
+Passo a passo (feito pelo Gelcimar; o Claude nunca vê chave secreta nem token):
+1. GitHub → repositório nari-midia → **Settings → Pages** → Source "Deploy from a branch", branch `main`, pasta `/docs` → Save. O site fica em https://naribeautybr.github.io/nari-midia/
+2. developers.tiktok.com → entrar com a conta do TikTok da Nari → **Manage apps → Connect an app**. Nome "Nari Beauty Publicador", categoria de ferramenta de criação, site, termos e privacidade apontando para as páginas acima.
+3. Adicionar os produtos **Login Kit** e **Content Posting API** (ligar "Direct Post"). Escopos: `user.info.basic`, `video.upload`, `video.publish`.
+4. Em Login Kit, redirect URI: `https://naribeautybr.github.io/nari-midia/tiktok-retorno.html`
+5. Copiar **Client key** e **Client secret** para os segredos do GitHub: `TIKTOK_CLIENT_KEY` e `TIKTOK_CLIENT_SECRET`. Ter também o `GH_PAT` (ver Instagram, passo 6) para o token se renovar sozinho.
+6. Mandar ao Claude só a Client key (ela aparece no link de autorização, não é secreta). Ele monta o link de autorização; você abre logado no TikTok da Nari, autoriza, e a página de retorno mostra um código.
+7. GitHub → **Actions → TikTok da Nari (gratuito) → Run workflow**, colar o código e rodar. Pronto: conectado.
+8. Para a auditoria (tirar do modo rascunho): no portal do TikTok, enviar o app para revisão com um vídeo curto mostrando o fluxo (aprovação → envio → post). O Claude prepara o roteiro e o texto do pedido.

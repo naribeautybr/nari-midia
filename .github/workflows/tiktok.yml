@@ -1,0 +1,41 @@
+name: TikTok da Nari (gratuito)
+# Envia os vídeos aprovados de agenda/fila-tiktok.json. Horários de Belém 12h28, 17h58 e 20h28.
+# "Conectar": rode manualmente com o código que aparece na página de retorno, depois de autorizar o app.
+on:
+  schedule:
+    - cron: '28 15 * * *'
+    - cron: '58 20 * * *'
+    - cron: '28 23 * * *'
+  workflow_dispatch:
+    inputs:
+      codigo:
+        description: 'Código de autorização do TikTok (só para conectar; deixe vazio para enviar a fila)'
+        required: false
+permissions:
+  contents: write
+concurrency: tiktok-nari
+jobs:
+  tiktok:
+    runs-on: ubuntu-latest
+    env:
+      TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+      TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+      TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+      TIKTOK_MODO: ${{ vars.TIKTOK_MODO || 'rascunho' }}
+      GH_TOKEN: ${{ secrets.GH_PAT }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Conectar
+        if: ${{ github.event.inputs.codigo != '' && github.event.inputs.codigo != null }}
+        env:
+          CODIGO: ${{ github.event.inputs.codigo }}
+        run: python3 .github/scripts/tiktok.py trocar-codigo "$CODIGO"
+      - name: Enviar fila
+        if: ${{ github.event.inputs.codigo == '' || github.event.inputs.codigo == null }}
+        run: python3 .github/scripts/tiktok.py publicar
+      - name: Registrar
+        if: always()
+        run: |
+          git config user.name "nari-bot"; git config user.email "nari-bot@users.noreply.github.com"
+          git add agenda/publicados-tiktok.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "TikTok: envios registrados" && git push)
