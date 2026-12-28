@@ -1,0 +1,474 @@
+{
+ "data": "2026-12-28",
+ "fonte": "Google Trends (pytrends) + Google News RSS",
+ "trends": {
+  "skincare coreano": {
+   "ultimas4semanas": 24.2,
+   "anteriores4": 20.5,
+   "pico": 97
+  },
+  "protetor solar coreano": {
+   "ultimas4semanas": 22.2,
+   "anteriores4": 20.0,
+   "pico": 100
+  },
+  "sérum coreano": {
+   "ultimas4semanas": 0.0,
+   "anteriores4": 4.8,
+   "pico": 11
+  },
+  "máscara facial coreana": {
+   "ultimas4semanas": 6.2,
+   "anteriores4": 0.0,
+   "pico": 9
+  },
+  "skincare masculino": {
+   "ultimas4semanas": 0.0,
+   "anteriores4": 0.0,
+   "pico": 11
+  },
+  "PDRN": {
+   "ultimas4semanas": 48.0,
+   "anteriores4": 47.2,
+   "pico": 65
+  },
+  "niacinamida": {
+   "ultimas4semanas": 58.5,
+   "anteriores4": 56.8,
+   "pico": 100
+  },
+  "centella": {
+   "ultimas4semanas": 33.5,
+   "anteriores4": 30.8,
+   "pico": 50
+  },
+  "retinal": {
+   "ultimas4semanas": 45.8,
+   "anteriores4": 42.2,
+   "pico": 71
+  },
+  "ácido tranexâmico": {
+   "ultimas4semanas": 30.8,
+   "anteriores4": 27.5,
+   "pico": 37
+  },
+  "Anua": {
+   "ultimas4semanas": 8.2,
+   "anteriores4": 7.0,
+   "pico": 13
+  },
+  "Medicube": {
+   "ultimas4semanas": 70.2,
+   "anteriores4": 69.5,
+   "pico": 100
+  },
+  "Beauty of Joseon": {
+   "ultimas4semanas": 3.2,
+   "anteriores4": 3.0,
+   "pico": 7
+  },
+  "COSRX": {
+   "ultimas4semanas": 2.0,
+   "anteriores4": 1.5,
+   "pico": 5
+  },
+  "Skin1004": {
+   "ultimas4semanas": 4.0,
+   "anteriores4": 3.5,
+   "pico": 9
+  },
+  "Hada Labo": {
+   "ultimas4semanas": 32.5,
+   "anteriores4": 34.5,
+   "pico": 100
+  },
+  "Bioré protetor": {
+   "ultimas4semanas": 21.0,
+   "anteriores4": 18.0,
+   "pico": 54
+  },
+  "Skin Aqua": {
+   "ultimas4semanas": 31.0,
+   "anteriores4": 26.2,
+   "pico": 72
+  },
+  "Tsubaki shampoo": {
+   "ultimas4semanas": 27.0,
+   "anteriores4": 24.5,
+   "pico": 54
+  },
+  "Aestura": {
+   "ultimas4semanas": 3.8,
+   "anteriores4": 3.8,
+   "pico": 6
+  }
+ },
+ "relacionadas_em_alta": {
+  "skincare coreano": [
+   {
+    "query": "hidrabene",
+    "value": 25200
+   },
+   {
+    "query": "skin care coreano",
+    "value": 40
+   }
+  ],
+  "PDRN": [
+   {
+    "query": "pads de mentol com pdrn",
+    "value": 20850
+   },
+   {
+    "query": "hidrabene",
+    "value": 450
+   },
+   {
+    "query": "pdrn cicatribem",
+    "value": 400
+   },
+   {
+    "query": "cicatribem",
+    "value": 400
+   },
+   {
+    "query": "ghk-cu",
+    "value": 190
+   },
+   {
+    "query": "ghk cu",
+    "value": 150
+   },
+   {
+    "query": "ghkcu",
+    "value": 140
+   },
+   {
+    "query": "mascara fino",
+    "value": 130
+   }
+  ],
+  "niacinamida": [
+   {
+    "query": "sérum hidratante corporal para pele com tom irregular 48h de hidratação regenerativa dove dermo renovador niacinamida redutor de marcas escurecidas clinicamente comprovado 380ml",
+    "value": 7700
+   },
+   {
+    "query": "cerave, gel de limpeza facial para pele oleosa, com ácido hialurônico e niacinamida",
+    "value": 350
+   },
+   {
+    "query": "niacinamida 4%",
+    "value": 90
+   },
+   {
+    "query": "hidratante corporal dove niacinamida",
+    "value": 50
+   }
+  ],
+  "centella": [
+   {
+    "query": "cha de centella asiatica",
+    "value": 300
+   },
+   {
+    "query": "creme anti inflamatório com centella asiatica",
+    "value": 120
+   },
+   {
+    "query": "oleo de limpeza centella",
+    "value": 70
+   },
+   {
+    "query": "madagascar centella ampoule para que serve",
+    "value": 70
+   },
+   {
+    "query": "creme anti inflamatório com centella",
+    "value": 60
+   },
+   {
+    "query": "anti inflamatório com centella",
+    "value": 50
+   },
+   {
+    "query": "antiinflamatório com centella",
+    "value": 40
+   },
+   {
+    "query": "tonico centella",
+    "value": 40
+   }
+  ],
+  "retinal": [
+   {
+    "query": "medicube vita a retinal volume booster",
+    "value": 200
+   },
+   {
+    "query": "retinal shot celimax para que serve",
+    "value": 190
+   },
+   {
+    "query": "retinal dual cream",
+    "value": 90
+   },
+   {
+    "query": "pdrn",
+    "value": 80
+   },
+   {
+    "query": "retinal shot tightening dual cream",
+    "value": 70
+   },
+   {
+    "query": "retinal shot dual cream",
+    "value": 70
+   },
+   {
+    "query": "retinal shot tightening booster",
+    "value": 60
+   },
+   {
+    "query": "celimax retinal shot tightening booster",
+    "value": 50
+   }
+  ],
+  "ácido tranexâmico": [
+   {
+    "query": "ácido tranexâmico outro nome",
+    "value": 23300
+   },
+   {
+    "query": "ácido tranexâmico como tomar para cortar menstruação",
+    "value": 250
+   }
+  ],
+  "Anua": [
+   {
+    "query": "anua taylor joy",
+    "value": 4500
+   },
+   {
+    "query": "anua rice 70 intensive moisturizing milk",
+    "value": 1450
+   },
+   {
+    "query": "anua collagen retinol refining gua sha cream",
+    "value": 250
+   },
+   {
+    "query": "anua spray pdrn",
+    "value": 120
+   },
+   {
+    "query": "anua collagen retinol",
+    "value": 70
+   },
+   {
+    "query": "anua cleasing oil",
+    "value": 60
+   },
+   {
+    "query": "anua acido azelaico",
+    "value": 60
+   },
+   {
+    "query": "anua creme",
+    "value": 50
+   }
+  ],
+  "Medicube": [
+   {
+    "query": "desodorante medicube",
+    "value": 80
+   },
+   {
+    "query": "medicube txa niacinamide 15 serum",
+    "value": 80
+   },
+   {
+    "query": "medicube age r booster pro x2",
+    "value": 70
+   },
+   {
+    "query": "dr althea 345",
+    "value": 70
+   },
+   {
+    "query": "sephora",
+    "value": 60
+   },
+   {
+    "query": "medicube zero pore pad mild",
+    "value": 60
+   },
+   {
+    "query": "medicube mascara facial",
+    "value": 50
+   },
+   {
+    "query": "mascara facial medicube",
+    "value": 50
+   }
+  ],
+  "COSRX": [
+   {
+    "query": "cosrx the peptide collagen hydrogel eye patch",
+    "value": 17050
+   },
+   {
+    "query": "cosrx eye patches",
+    "value": 12700
+   },
+   {
+    "query": "mucina de caracol cosrx",
+    "value": 110
+   },
+   {
+    "query": "medicube",
+    "value": 60
+   }
+  ],
+  "Skin1004": [
+   {
+    "query": "acido azelaico skin1004",
+    "value": 52900
+   }
+  ],
+  "Hada Labo": [
+   {
+    "query": "hada labo face wash",
+    "value": 133100
+   },
+   {
+    "query": "hada labo shirojyun premium lotion",
+    "value": 110
+   },
+   {
+    "query": "hada labo shirojyun premium",
+    "value": 70
+   },
+   {
+    "query": "hada labo shirojyun",
+    "value": 50
+   },
+   {
+    "query": "cleasing oil hada labo",
+    "value": 50
+   }
+  ],
+  "Skin Aqua": [
+   {
+    "query": "protetor solar skin aqua super moisture",
+    "value": 100
+   },
+   {
+    "query": "skin aqua super moisture milk",
+    "value": 70
+   },
+   {
+    "query": "skin aqua milk",
+    "value": 50
+   }
+  ]
+ },
+ "noticias": {
+  "skincare coreano": [
+   {
+    "titulo": "Skincare coreano vira tendência para 2027 em Goiânia e aposta na união de produtos e lasers - Jornal Opção",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeFRBNDcxRUxkNVJIdFhfRzhqdTZ6WEM0d0w1bHE0X0Rub09qOFRpWEpxQUY1Y0lhaTFHckx1ZU1ScHlEdjI5N2FqMjQ2MGlmaDRXQmllQ1JmSnJkbWxIekJ1RERrQ1E4WFFuUVllU3ZYYkd2cFFZQ0h1RGtLa0FoOHJTQTZnUW9zTHFWaXZ0WTkxMlZFWmRHY3RVZ2lsYzhtU3c0UWxvMDdMQ2RWb0dDYzg1QkpzdEl0WFExMVFaMUZadEtnS0tPVFNBUWk2UUZUdUhldWhxS1Y?oc=5",
+    "data": "Tue, 22 Dec 2026 13:51:00 GMT"
+   },
+   {
+    "titulo": "Indústria coreana da beleza vira referência para o mercado brasileiro - VEJA",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaHdaeU5RV191Z1JfX3dkdE5kV3FpUFV1MVlUQUVBOTNxVUlySUR2RnZrXzl6aU9WNnVxX1hNSXQzOTBQSDJ3UldSdzR1cmtmZi04dnpheF9GaG52TjZmZ3Qwd3psRDgtVVVZNEVBVllVcENjbmhZV1hqUGNEY1k0M0owa3lrNUgyaFBES05MTm5iY1VHcVkteWxXWDIwdlZUZzY0ZzB1aXc?oc=5",
+    "data": "Wed, 23 Dec 2026 08:00:38 GMT"
+   },
+   {
+    "titulo": "Calor em Belém: veja cuidados para evitar desidratação e insolação - DOL",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU1VneUt6N3E3TlJHM2g4cC1sVFlyUmdYQ2VIM0Vtd2RpcDRNWXNiMzl3Q242MHlndlJTZ0NwZG1CQVNWZ1BubU9haDJHV3hOWTZERU96V2FiMHBlUWw3NDF4alZfbFV2TUZUUFFuTDltNThsTUVaQi1MaFhxdC03dEJYaHdyc2hUa1lobGRMMjR1VnpVLTJnZFJfQUw1RklUNjNNR1k0ME5DeUxwT2fSAbYBQVVfeXFMTWJ1SUloaGF5cVk5VGJvcU0yOUhkZTlMNjkwUWZURFJqa0xCbmZ3R25TSTdhdkZSblU3enU1Q3JHZHVfOXBXSHNZNk9GaHdnVENrenVlX3ZOZ2g4cEFFMkcyQmkwT1p4R2hjX09RQmk2SWk1djNHOEdybUowS0hkNEtMM1puWWpaWW5icC1uS1k4dDV1MXoyUFo2SEJlTlY0NTNhX0NlNTIwYlVNdFFHUmpSaEN6Tmc?oc=5",
+    "data": "Sat, 26 Dec 2026 15:08:24 GMT"
+   },
+   {
+    "titulo": "Um dos produtos favoritos para o cabelo das espanholas está no Continente por 6 euros - versa - lifestyle",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMzJPSEFsajJ5YVl3Vk1TR1hCWWlZakRqazItMUhXU3p1ektoWUNITEFOZUlvZWc4bGpjYndDenJUS2xMZGJWdTVJdVp2OFkyU0lPU0Y4dnRQNVpFVDFOM2VmXzJsNU5JVjZhbFEzWkU1S1RxZ3lEYkpIZk5BU3phNWZ4SGRQaXVCY25nbk9yYU1XakN3U0FoY1BlOGFKTEVnR1ZLSzlsdUN5LXBXMjFaR21RNllyN2ZsUlZkZnVENXpXS24zY01UZGt1SXlMUlQ0X0JDQlF1YUN6VVZ6WW5FUXA3dlVVZkw0?oc=5",
+    "data": "Tue, 22 Dec 2026 16:02:00 GMT"
+   },
+   {
+    "titulo": "Vacinação contra covid está atrasada para 95% de idosos e gestantes - DOL",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSnZaaFNOa0hzZUphMEMwcEVzalZDc1pVdWFmelZLaWFzcEtXRXVmN1RzaWRYS0lULV9BLTJZeUN4YlNRMlhocUhKM1gtNHl1MzltVmpoTy00aEhucVN3NVFMVllqcWFnNUxsajYwNEFOWTlWWUpvT1JtWlZOTVRLd3pTNE5fSXRFOHl0VVcwNmlTcE1YWXVmQW5KVE5WMFcwUWVMSmlDZk9NUjJJbmdj0gG3AUFVX3lxTE1fMUlmQ3dvX2dsclVhWmc1UDZiMEp3YTNmVmZxSWs5b0FXd1NQYlNlMDEzaVV6MzRSaTRPblI4Q2Nvb1VBejAxUGhhNDlqZmdkenM0YW5oT3UwLUNTRW5SMU4zWmlNR2RpT2NrS0poSi0tVmFQdUJLWng2cmhfTkZ6SU12b3YyekNNQ29FWHdXd3Z4M1VXQVlEc0NTYlFBSzlSME5YNTY1NzhrQ2lpaWtRZHpxN3Z1MA?oc=5",
+    "data": "Thu, 24 Dec 2026 20:25:49 GMT"
+   },
+   {
+    "titulo": "O NorteShopping tem uma nova loja de cosmética coreana e está cheia das marcas mais virais. Saiba tudo sobre a Mitso - MAGG",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNanRTT2JWWFlWX1lqclItRm1mdzNROGJVRHBWbU9YdmItOGF0N0NraHMzbHBTak1PTzc3aFU0U21tdjNRbVdUSmxsYklGUUN6V0lnZFItMV9ma1pUaEh0dmtQMUVDbHlHb0IwUWY3c2JtLWd5UHBoSnhETi1WREQtTk9icG5DbzZvaU14TkJvbnJlMG9hSFpOUHJ2UjBpTDVtMGs1dExPM29PazhhdHFNel8tekoxYnJOTXh0WV9JRXRKZE02S1VYdTlNdDNvQWtZWjFqcU5ZcGtiV0VkNjVmQWZvX3Y4TGs?oc=5",
+    "data": "Sun, 27 Dec 2026 18:00:00 GMT"
+   }
+  ],
+  "k-beauty Brasil": [
+   {
+    "titulo": "Mônica Bergamo: Vendas de produtos coreanos de beleza crescem 73,3% em um ano, aponta pesquisa - Folha de S.Paulo",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeHFFNWtEU0pTNXpOeVg0WEg0UUVvcEtBRGFqWDNNbjdoN0JKUUFZS1ZLUlAwUlZtOFB2aG9jV1hPZ3VoNHhXUUtxV0dJbW4wdGg0UWdPZUk4aVozMTNhbTRTTDZCa3EyUk5iUmpiOHNBcmRZMnVSamlOLUVLblphNDNoZFdFd2NiZ1pZUWlBbkJwRjd6ZWR2cWVsSGtTSTl0VWdqVTN1ZUxEUHI4eHVubC12cjhZU3ROZUg1QmxfbTJWYkxjNG1LZHMyUkxjZ3c3OWRtcXYxaEQ?oc=5",
+    "data": "Tue, 22 Dec 2026 22:30:00 GMT"
+   },
+   {
+    "titulo": "K-beauty cresce 73,3% e encontra 2,6 milhões de consumidores no Brasil - A Crítica",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQN3F4TVludXRFZEJGbEpSejJYOC0ybzhjRkRQZU9razFhb1UzUXo2VVpfM2N0STR4NVo2Yk9PbTZkVDRkTWZObUR0SWRNckoxWVZOSHFsd25tcHVKYl9uVEt2OHJaVDVOc2lmOXhwMG00M0FnZDc3aFBkdV9LTHpYQXl1akZrbVRodF85LXBWMVVFLU1hMzhWUFdmdUFxN29xRlBfdFhLR0VsWjhT?oc=5",
+    "data": "Sun, 27 Dec 2026 18:46:09 GMT"
+   },
+   {
+    "titulo": "Vendas de K-Beauty crescem 73,3% em um ano - Panorama Farmacêutico",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcEhfdzNKMTdybmRLX1lOcU1xdzgtWkxrV3laNEFyQW1uVjd5ek9hOXdhUU9aOHFLckhtNDhhWlE4eTJZNm45TnJmZXdSWUlQSFFkRnpUc29xU2x5NnptVlFoZ0tRVkMycl8xZUU5WG15RXNJTGpCZDhjV0V1MHdZT3ZmRQ?oc=5",
+    "data": "Wed, 23 Dec 2026 14:00:00 GMT"
+   },
+   {
+    "titulo": "K-pop, k-drama, BLs e mais: Eventos de cultura asiática no Brasil em 2027 - Omelete",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWnNqVkUwR1dSdEhqemdGSnVOYmRaUDdVTDhLYUhxQ0RhVmdfMEZnZ0UxU2hNeGxjMVd5a0ctcFhLSGV2WVNiWHFZcmlvaE93MEZ1OGNhdUlvaDN6cXpzUEVPa0ZfdUc0SUdSX3NlcWQ5WDJ2V1dfWW1aN0Vqbmg5VW9qTVJVOE9NS3kyTWxNRERERFVtNm5ZbzJ3?oc=5",
+    "data": "Mon, 28 Dec 2026 17:13:00 GMT"
+   },
+   {
+    "titulo": "Quais foram os 5 K-dramas que dominaram o Top 10 da Netflix Brasil em 2026? - Recreio",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOM1FtNFN6YUcyckNYYS1lNHdrVXhrbGEzXzFFQk9ZQlpkNERyUUhJY01nN1A0YXhDODJCdmVNa1V2bkpPX3VaUXF3UnRqOEI0RE8zZGdaa0l3SGI5SFpvOHBnSlI5WUhNcG8zcEpYREVSb1ppQU9oU0xsRjZqVEw1a0dXQnpReHktQW9EZGRKc2t0N3gyaEdyZU1aa2R5NFh2R3pmYnZIYjRpaFhnUnF6UnhBZExDbWVhRTMzOVpOYTBGZUdLVkE?oc=5",
+    "data": "Mon, 21 Dec 2026 22:24:39 GMT"
+   },
+   {
+    "titulo": "Inspiração coreana: testamos hidratante de R$ 35 da Ricca com gel e esferas - UOL",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPY1dpNmZQMkd6WGFfX1FDVVBlVnlNQ0hia1BTZ241SUUySVhGYUU2Y3BmX1hhaUttZ3BmeDNRc3JWY1dCd0dYbHBtMzl2V1JnMkJKaWtzdlBfZndlNkJwaTdXaEVrOGplbDNxdmg2Z2U3eEdWRVN1bVFDcDNVNktad0dmT09yNzc3emlLMzU5MWRZTXlmeWlDZWZnU25SekFPWEhFd2RrWDY4bkk2VEpWZ2ljazlNam1qMm52aUFEQldRTWpkMnRaYjRKVWFBam1CZXN3?oc=5",
+    "data": "Mon, 28 Dec 2026 08:30:00 GMT"
+   }
+  ],
+  "skincare japonês": [
+   {
+    "titulo": "Preparados para tudo: policiais falam até japonês para receber turistas no verão em SC - Jornal Razão",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaUx6YVBwM3R5OWZwMUo2Wk83YW5McDJKRXNma25GZlg3ejdFUmdQcVQ0dlZVazNGcHJrcm9vM0lLNk1JZXVzSEw4YWxSa1RhYUVwOHJkbW16bWYwOU5NbFpOeGo1NGd1TklNSXVTYThsWG11LVlER3VyYWtNRGRkMUJIM0NrSlhjejRF?oc=5",
+    "data": "Sun, 27 Dec 2026 23:54:31 GMT"
+   }
+  ],
+  "cosmético coreano Anvisa": [
+   {
+    "titulo": "Anvisa determina recolhimento de esmalte, produto capilar e saneante; veja as marcas - Portal N10",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQnZZUE9HSjRic3pkRkN0elprMWRKOURMeWdHdFhpdzJUTnBfOUFHMWNvR18xZGNaUzM5Z3V2b3Y1dnBEdmlpOWZDV01yRXM2Mi0xMFFseVFuTlM2WUo2S2FhckhaVnpMSTdLZ2J3Z2U2a19MbDIzSXluMmVtZjlWN2RKcE1qalI4NnllRkRib0U4aHRxY2w4YmpqZFMyRUtGOHEwX0tVZTF2U1RLMmdvNkZmZUMxZ1MyQ21Wa1BmUQ?oc=5",
+    "data": "Fri, 25 Dec 2026 18:20:24 GMT"
+   }
+  ],
+  "protetor solar coreano": [
+   {
+    "titulo": "Indústria coreana da beleza vira referência para o mercado brasileiro - VEJA",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaHdaeU5RV191Z1JfX3dkdE5kV3FpUFV1MVlUQUVBOTNxVUlySUR2RnZrXzl6aU9WNnVxX1hNSXQzOTBQSDJ3UldSdzR1cmtmZi04dnpheF9GaG52TjZmZ3Qwd3psRDgtVVVZNEVBVllVcENjbmhZV1hqUGNEY1k0M0owa3lrNUgyaFBES05MTm5iY1VHcVkteWxXWDIwdlZUZzY0ZzB1aXc?oc=5",
+    "data": "Wed, 23 Dec 2026 08:00:38 GMT"
+   },
+   {
+    "titulo": "Calor em Belém: veja cuidados para evitar desidratação e insolação - DOL",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU1VneUt6N3E3TlJHM2g4cC1sVFlyUmdYQ2VIM0Vtd2RpcDRNWXNiMzl3Q242MHlndlJTZ0NwZG1CQVNWZ1BubU9haDJHV3hOWTZERU96V2FiMHBlUWw3NDF4alZfbFV2TUZUUFFuTDltNThsTUVaQi1MaFhxdC03dEJYaHdyc2hUa1lobGRMMjR1VnpVLTJnZFJfQUw1RklUNjNNR1k0ME5DeUxwT2fSAbYBQVVfeXFMTWJ1SUloaGF5cVk5VGJvcU0yOUhkZTlMNjkwUWZURFJqa0xCbmZ3R25TSTdhdkZSblU3enU1Q3JHZHVfOXBXSHNZNk9GaHdnVENrenVlX3ZOZ2g4cEFFMkcyQmkwT1p4R2hjX09RQmk2SWk1djNHOEdybUowS0hkNEtMM1puWWpaWW5icC1uS1k4dDV1MXoyUFo2SEJlTlY0NTNhX0NlNTIwYlVNdFFHUmpSaEN6Tmc?oc=5",
+    "data": "Sat, 26 Dec 2026 15:08:24 GMT"
+   },
+   {
+    "titulo": "Skincare coreano: 5 passos para conquistar a ‘pele de vidro’ no verão - Revista Ana Maria",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdE9MbHozaVdXc1llWDlmSGUtTTlnQWpaMmxQd1NCZjFTcW5ZeW9Ndl9Jam5sSFhjd2tQUUh6TVNrSXRBTlluQVdLZ09Wa05HaWlsdVBsMER2dkE1ZnhCLVpIaVBrbmdGX0w5R3BJNmlkeWI4Y2NaNzBOVXktYTV0TWdlRFQ3aWxWWllsM0VSZi1xVkh5czRZLVdPdkFCZEMzYTJpSi02N2lJQW5ETG5wNi03Uks?oc=5",
+    "data": "Wed, 23 Dec 2026 13:30:06 GMT"
+   }
+  ]
+ },
+ "erros": []
+}
