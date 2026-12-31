@@ -3,3 +3,7 @@ nari-afrohouse-120|30|42|afro house, amapiano, groovy, uplifting, bright, log dr
 nari-poplofi-120|30|7|modern pop, upbeat, playful, finger snaps, plucked synth, bell, punchy kick, 120 bpm, instrumental, tiktok, glossy production
 nari-bossahouse-120|30|21|bossa nova house, brazilian, nylon guitar, soft house beat, rhodes, chill, sunny, 120 bpm, instrumental, elegant
 # rodada 2 2026-12-06
+# piano e violoncelo 2026-12-31
+piano-celo-60-a|32|11|neoclassical, felt piano, solo cello, warm strings, cinematic, minimal, intimate, elegant, slow, 60 bpm, instrumental, studio recording, natural reverb
+piano-celo-60-b|32|58|modern classical, soft grand piano, expressive cello melody, hopeful, luxury film score, gentle swell, 60 bpm, instrumental, high fidelity
+piano-celo-60-c|32|73|ambient cinematic, felt piano arpeggio, warm pad, cello, uplifting, slow build, tender, 72 bpm, instrumental, polished mix
