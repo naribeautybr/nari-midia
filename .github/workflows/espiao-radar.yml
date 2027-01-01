@@ -1,0 +1,31 @@
+name: Espião e novidades (gratuito)
+# Toda segunda 6h10 (Belém): notícias do nicho (sem token) e posts de perfis de referência (precisa do segredo IG_TOKEN).
+on:
+  schedule:
+    - cron: '10 9 * * 1'
+  push:
+    paths: ['radar/perfis.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: espiao-radar
+jobs:
+  espiao:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q feedparser
+      - name: Notícias e novidades
+        continue-on-error: true
+        run: python3 .github/scripts/noticias.py
+      - name: Espião de perfis
+        continue-on-error: true
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: python3 .github/scripts/espiao.py
+      - name: Registrar
+        run: |
+          git config user.name "nari-bot"
+          git config user.email "nari-bot@users.noreply.github.com"
+          git add radar
+          git diff --cached --quiet || (git commit -m "Espião e novidades da semana" && git pull --rebase -q && git push)
