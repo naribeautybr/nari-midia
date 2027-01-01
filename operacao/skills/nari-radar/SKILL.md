@@ -17,7 +17,7 @@ Dizer, com exemplos verificáveis, o que está funcionando agora no nicho: temas
 
 ## Passos
 1. Leia `radar-config` e as pautas publicadas nas últimas 4 semanas (`approvals` com `publishedAt`).
-2. **Base grátis primeiro:** leia `radar/tendencias-<data mais recente>.md` (Google Trends Brasil e Google News, gerado toda segunda 06h pelo GitHub Actions) e use os termos em alta como sinais. Se faltar um termo, acrescente em `radar/termos.txt` (o push dispara nova coleta).
+2. **Base grátis primeiro:** leia `radar/noticias-<data mais recente>.md` (novidades e lançamentos por RSS), `radar/espiao-<data mais recente>.md` (posts dos perfis de `radar/perfis.txt`, com destaque a partir de 3x a mediana; se não existir, o token ainda não foi ativado) e `radar/tendencias-<data mais recente>.md` (Google Trends Brasil e Google News, gerado toda segunda 06h pelo GitHub Actions) e use os termos em alta como sinais. Se faltar um termo, acrescente em `radar/termos.txt` (o push dispara nova coleta).
 3. **Outliers dos últimos 7 dias**, no máximo 12 chamadas pagas por execução:
    - (a) K-beauty e J-beauty, produtos e ativos, Brasil;
    - (b) skincare masculino, Brasil;

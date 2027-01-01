@@ -56,3 +56,14 @@ Passo a passo (feito pelo Gelcimar; o Claude nunca vê chave secreta nem token):
 6. Mandar ao Claude só a Client key (ela aparece no link de autorização, não é secreta). Ele monta o link de autorização; você abre logado no TikTok da Nari, autoriza, e a página de retorno mostra um código.
 7. GitHub → **Actions → TikTok da Nari (gratuito) → Run workflow**, colar o código e rodar. Pronto: conectado.
 8. Para a auditoria (tirar do modo rascunho): no portal do TikTok, enviar o app para revisão com um vídeo curto mostrando o fluxo (aprovação → envio → post). O Claude prepara o roteiro e o texto do pedido.
+
+## Espião e novidades (gratuito)
+
+Arquivos: `.github/workflows/espiao-radar.yml`, `.github/scripts/noticias.py`, `.github/scripts/espiao.py`, lista em `radar/perfis.txt`. Roda toda segunda 6h10 (Belém), ao mudar `radar/perfis.txt` e sob demanda (Actions → Espião e novidades → Run workflow).
+
+- **Novidades** (`radar/noticias-<data>.md`): funciona já, sem token (Google News RSS).
+- **Espião de perfis** (`radar/espiao-<data>.md`): precisa de token. Só lê contas comerciais ou de criador.
+  - Opção A: o mesmo segredo `IG_TOKEN` da caixa e dos publicadores. Teste rodando o workflow uma vez e lendo `radar/espiao-<data>.md`.
+  - Opção B, se a A devolver erro no Business Discovery: gerar um token de login do Facebook (app Meta com `instagram_basic` e `pages_read_engagement`), salvar como segredo `FB_TOKEN` e criar a variável `IG_USER_ID` (Settings → Secrets and variables → Actions → Variables) com o ID da conta @naribeautybr.
+- Para incluir ou tirar um perfil, edite `radar/perfis.txt` (um @ por linha).
+- O Radar e o Espião do Claude leem esses arquivos antes de qualquer busca paga.

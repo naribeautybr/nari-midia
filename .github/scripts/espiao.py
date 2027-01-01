@@ -1,16 +1,19 @@
 """Espião grátis: lê posts públicos de perfis comerciais/criadores pela API oficial (Business Discovery).
 Lê radar/perfis.txt e grava radar/espiao-AAAA-MM-DD.json e .md. Sem IG_TOKEN, não faz nada."""
 import json, os, sys, statistics, datetime as dt, urllib.parse, urllib.request
-TOKEN = os.environ.get("IG_TOKEN", "").strip(); VER = os.environ.get("IG_API_VERSION", "v26.0")
-HOST = os.environ.get("IG_GRAPH_HOST", "graph.instagram.com")
+VER = os.environ.get("IG_API_VERSION", "v26.0")
+# Opção A: IG_TOKEN (login do Instagram). Opção B: FB_TOKEN (login do Facebook) + IG_USER_ID, se a A não liberar o Business Discovery.
+FB = os.environ.get("FB_TOKEN", "").strip(); TOKEN = os.environ.get("IG_TOKEN", "").strip(); IG_FIXO = os.environ.get("IG_USER_ID", "").strip()
+if FB and IG_FIXO: TOKEN, HOST = FB, "graph.facebook.com"
+else: HOST = os.environ.get("IG_GRAPH_HOST", "graph.instagram.com")
 API = f"https://{HOST}/{VER}/"
 def chamar(path, **p):
     p["access_token"] = TOKEN
     try:
         with urllib.request.urlopen(API + path + "?" + urllib.parse.urlencode(p), timeout=60) as r: return json.loads(r.read())
     except urllib.error.HTTPError as e: return {"erro": f"{e.code} {e.read().decode()[:160]}"}
-if not TOKEN: print("Sem IG_TOKEN: espião grátis ainda não ativado."); sys.exit(0)
-me = chamar("me", fields="user_id,username"); ig = me.get("user_id") or me.get("id")
+if not TOKEN: print("Sem IG_TOKEN/FB_TOKEN: espião grátis ainda não ativado."); sys.exit(0)
+me = {} if IG_FIXO else chamar("me", fields="user_id,username"); ig = IG_FIXO or me.get("user_id") or me.get("id")
 if not ig: print("Falha ao ler a conta:", me); sys.exit(0)
 perfis = [l.strip().lstrip("@") for l in open("radar/perfis.txt", encoding="utf-8") if l.strip() and not l.startswith("#")]
 corte = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=14); saida, erros = [], []

@@ -22,6 +22,8 @@ jobs:
         continue-on-error: true
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          FB_TOKEN: ${{ secrets.FB_TOKEN }}
+          IG_USER_ID: ${{ vars.IG_USER_ID }}
         run: python3 .github/scripts/espiao.py
       - name: Registrar
         run: |
